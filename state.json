@@ -13,166 +13,6 @@
   "2026-11-26": 9
  },
  "episode_log": {
-  "2026-10-28": [
-   {
-    "date": "2026-10-28",
-    "item_ids": [
-     "22aba48f2af1546b",
-     "a9950b98713a13a6",
-     "c41bd2f59e2b326c",
-     "0c3bd6fa2fe8a7eb"
-    ],
-    "key": "ep:2026-10-28:on-device-efficient-ml-4-new-papers",
-    "kind": "topic",
-    "sources": [
-     {
-      "added": "2026-10-28",
-      "hits": 2,
-      "id": "arxiv:2610.37336",
-      "item_ids": [
-       "22aba48f2af1546b"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2610.37336",
-      "score": 2.5045,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "CoS-VQ: Coordinated Shared-Scale Vector Quantization for Large Language Models",
-      "topic": "On-device & efficient ML",
-      "url": "https://arxiv.org/pdf/2610.37336"
-     },
-     {
-      "added": "2026-10-28",
-      "hits": 2,
-      "id": "arxiv:2610.37266",
-      "item_ids": [
-       "a9950b98713a13a6"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2610.37266",
-      "score": 2.4936,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "Watermark Basins: Black-Box Detection of Distilled LLMs",
-      "topic": "On-device & efficient ML",
-      "url": "https://arxiv.org/pdf/2610.37266"
-     },
-     {
-      "added": "2026-10-27",
-      "hits": 2,
-      "id": "arxiv:2610.34890",
-      "item_ids": [
-       "c41bd2f59e2b326c"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2610.34890",
-      "score": 2.3829,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "AIPC: Evidence-Guided Agent Workflows for PyTorch Project Deployment",
-      "topic": "On-device & efficient ML",
-      "url": "https://arxiv.org/pdf/2610.34890"
-     },
-     {
-      "added": "2026-10-22",
-      "hits": 2,
-      "id": "arxiv:2610.28947",
-      "item_ids": [
-       "0c3bd6fa2fe8a7eb"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2610.28947",
-      "score": 2.2809,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "Is 2:4 Sparsity Still Worth It? Semi-Structured Sparsity versus Quantization in LLM Inference",
-      "topic": "On-device & efficient ML",
-      "url": "https://arxiv.org/pdf/2610.28947"
-     }
-    ],
-    "title": "On-device & efficient ML: 4 new papers",
-    "topic": "On-device & efficient ML"
-   },
-   {
-    "date": "2026-10-28",
-    "item_ids": [
-     "ccdcae5827c6090a",
-     "99aeabb66db69fbc",
-     "c4b179312b61a759",
-     "c0ddb9ca166f56a2"
-    ],
-    "key": "ep:2026-10-28:ai-agents-tool-use-2-new-papers-2-more",
-    "kind": "topic",
-    "sources": [
-     {
-      "added": "2026-10-28",
-      "hits": 2,
-      "id": "ccdcae5827c6090a",
-      "item_ids": [
-       "ccdcae5827c6090a"
-      ],
-      "kind": "article",
-      "page": "https://blog.bytebytego.com/p/how-uber-built-a-gateway-for-ai-agents",
-      "score": 3.5199,
-      "section": "swe",
-      "source": "ByteByteGo newsletter",
-      "title": "How Uber Built A Gateway For AI Agents To Access Tools",
-      "topic": "AI agents & tool use",
-      "url": "https://blog.bytebytego.com/p/how-uber-built-a-gateway-for-ai-agents"
-     },
-     {
-      "added": "2026-10-27",
-      "hits": 2,
-      "id": "99aeabb66db69fbc",
-      "item_ids": [
-       "99aeabb66db69fbc"
-      ],
-      "kind": "article",
-      "page": "https://www.geekwire.com/2026/seattle-startup-avante-raises-30m-to-bring-ai-agents-to-corporate-benefits-teams/",
-      "score": 3.3475,
-      "section": "tech",
-      "source": "GeekWire",
-      "title": "Seattle startup Avante raises $30M to bring AI agents to corporate benefits teams",
-      "topic": "AI agents & tool use",
-      "url": "https://www.geekwire.com/2026/seattle-startup-avante-raises-30m-to-bring-ai-agents-to-corporate-benefits-teams/"
-     },
-     {
-      "added": "2026-10-28",
-      "hits": 2,
-      "id": "arxiv:2610.37319",
-      "item_ids": [
-       "c4b179312b61a759"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2610.37319",
-      "score": 2.502,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "AnalogScout: Simulation-Efficient PVT-Aware Analog Sizing with LLM Agents",
-      "topic": "AI agents & tool use",
-      "url": "https://arxiv.org/pdf/2610.37319"
-     },
-     {
-      "added": "2026-10-27",
-      "hits": 1,
-      "id": "arxiv:2610.35023",
-      "item_ids": [
-       "c0ddb9ca166f56a2"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2610.35023",
-      "score": 2.0948,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "BellowsKV: One Latent for Many Layers, Expanded on Demand",
-      "topic": "AI agents & tool use",
-      "url": "https://arxiv.org/pdf/2610.35023"
-     }
-    ],
-    "title": "AI agents & tool use: 2 new papers + 2 more",
-    "topic": "AI agents & tool use"
-   }
-  ],
   "2026-10-29": [
    {
     "date": "2026-10-29",
@@ -4757,6 +4597,166 @@
     "title": "On-device & efficient ML: 4 new papers",
     "topic": "On-device & efficient ML"
    }
+  ],
+  "2026-11-28": [
+   {
+    "date": "2026-11-28",
+    "item_ids": [
+     "e106828d0d7c582c",
+     "d0a9990adb79a934",
+     "ef8096d74f5dfd33",
+     "92f4aa2f18321e5f"
+    ],
+    "key": "ep:2026-11-28:ai-agents-tool-use-2-new-papers-2-more",
+    "kind": "topic",
+    "sources": [
+     {
+      "added": "2026-11-26",
+      "hits": 2,
+      "id": "e106828d0d7c582c",
+      "item_ids": [
+       "e106828d0d7c582c"
+      ],
+      "kind": "article",
+      "page": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5VndRVUtYbVJNbjZOaHFBcTEzZ2xrNkJxaWljeVUwLTZYaWY2TFZaNWNROUFESTFZTnBwOWU4SWNrYzFaMDZHWUNiX0ZVYWI3c3NLSjRqWndFX0VqRm12enYybUkwTG1pU0hKa2lBX3ZFNWNubUtB?oc=5",
+      "score": 3.0353,
+      "section": "ai",
+      "source": "AI2 blog",
+      "title": "Where scientists draw the line on AI agents - Allen Institute for Artificial Intelligence",
+      "topic": "AI agents & tool use",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5VndRVUtYbVJNbjZOaHFBcTEzZ2xrNkJxaWljeVUwLTZYaWY2TFZaNWNROUFESTFZTnBwOWU4SWNrYzFaMDZHWUNiX0ZVYWI3c3NLSjRqWndFX0VqRm12enYybUkwTG1pU0hKa2lBX3ZFNWNubUtB?oc=5"
+     },
+     {
+      "added": "2026-11-26",
+      "hits": 2,
+      "id": "arxiv:2611.34534",
+      "item_ids": [
+       "d0a9990adb79a934"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2611.34534",
+      "score": 2.2149,
+      "section": "swe",
+      "source": "arXiv \u2014 distributed systems",
+      "title": "D\u00e9j\u00e0Vu: Plurality Consensus by First Repetition",
+      "topic": "AI agents & tool use",
+      "url": "https://arxiv.org/pdf/2611.34534"
+     },
+     {
+      "added": "2026-11-24",
+      "hits": 2,
+      "id": "ef8096d74f5dfd33",
+      "item_ids": [
+       "ef8096d74f5dfd33"
+      ],
+      "kind": "article",
+      "page": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+      "score": 2.4278,
+      "section": "tech",
+      "source": "Hacker News",
+      "title": "LLM agents work for their parent companies, not for you",
+      "topic": "AI agents & tool use",
+      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/"
+     },
+     {
+      "added": "2026-11-24",
+      "hits": 2,
+      "id": "arxiv:2611.31118",
+      "item_ids": [
+       "92f4aa2f18321e5f"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2611.31118",
+      "score": 1.942,
+      "section": "swe",
+      "source": "arXiv \u2014 distributed systems",
+      "title": "TideSand: Performance-Accurate Sandbox Multiplexing for LLM Agents",
+      "topic": "AI agents & tool use",
+      "url": "https://arxiv.org/pdf/2611.31118"
+     }
+    ],
+    "title": "AI agents & tool use: 2 new papers + 2 more",
+    "topic": "AI agents & tool use"
+   },
+   {
+    "date": "2026-11-28",
+    "item_ids": [
+     "542edbe6b68e2242",
+     "5eafce13b18112c8",
+     "58602874e39ce26a",
+     "c501c6b363996f7b"
+    ],
+    "key": "ep:2026-11-28:distributed-systems-databases-4-new-papers",
+    "kind": "topic",
+    "sources": [
+     {
+      "added": "2026-11-24",
+      "hits": 2,
+      "id": "arxiv:2611.28607",
+      "item_ids": [
+       "542edbe6b68e2242"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2611.28607",
+      "score": 1.8263,
+      "section": "pool",
+      "source": "arXiv \u2014 efficient / on-device / audio ML",
+      "title": "BitShare: Sensitivity-Aware Binning and Bit Sharing for Compacting LLM Weight Storage",
+      "topic": "Distributed systems & databases",
+      "url": "https://arxiv.org/pdf/2611.28607"
+     },
+     {
+      "added": "2026-11-24",
+      "hits": 1,
+      "id": "arxiv:2611.30445",
+      "item_ids": [
+       "5eafce13b18112c8"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2611.30445",
+      "score": 1.7804,
+      "section": "lab",
+      "source": "arXiv \u2014 your lab's area",
+      "title": "Implicit Neural Representation for 3D Radio Map Compression in Low-Altitude Environments",
+      "topic": "Distributed systems & databases",
+      "url": "https://arxiv.org/pdf/2611.30445"
+     },
+     {
+      "added": "2026-11-24",
+      "hits": 2,
+      "id": "arxiv:2611.30815",
+      "item_ids": [
+       "58602874e39ce26a"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2611.30815",
+      "score": 1.6161,
+      "section": "swe",
+      "source": "arXiv \u2014 distributed systems",
+      "title": "Which $\\Diamond \\mathcal{P}$ Algorithm is Suitable for You? An Empirical Benchmark on Real Network Traces",
+      "topic": "Distributed systems & databases",
+      "url": "https://arxiv.org/pdf/2611.30815"
+     },
+     {
+      "added": "2026-11-25",
+      "hits": 5,
+      "id": "arxiv:2611.31468",
+      "item_ids": [
+       "c501c6b363996f7b"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2611.31468",
+      "score": 1.4504,
+      "section": "swe",
+      "source": "arXiv \u2014 distributed systems",
+      "title": "Pearl: TEE-Enabled Fair Ordering with Minimal Replication",
+      "topic": "Distributed systems & databases",
+      "url": "https://arxiv.org/pdf/2611.31468"
+     }
+    ],
+    "title": "Distributed systems & databases: 4 new papers",
+    "topic": "Distributed systems & databases"
+   }
   ]
  },
  "pod_pool": {
@@ -4855,38 +4855,6 @@
    "title": "17 million lines of AI slop just cracked a 167-year-old math problem...",
    "topic": "LLM reasoning & test-time compute",
    "url": "https://www.youtube.com/watch?v=Jatwf_XOncE"
-  },
-  "37d45fd9714becbf": {
-   "added": "2026-11-20",
-   "hits": 2,
-   "id": "37d45fd9714becbf",
-   "item_ids": [
-    "37d45fd9714becbf"
-   ],
-   "kind": "video",
-   "page": "https://www.youtube.com/watch?v=rMaMe32qQkA",
-   "score": 1.9694,
-   "section": "watch",
-   "source": "Fireship",
-   "title": "If you\u2019ve deployed anything since 2015, I have bad news...",
-   "topic": "AI agents & tool use",
-   "url": "https://www.youtube.com/watch?v=rMaMe32qQkA"
-  },
-  "4ae683aa8267df8b": {
-   "added": "2026-11-20",
-   "hits": 2,
-   "id": "4ae683aa8267df8b",
-   "item_ids": [
-    "4ae683aa8267df8b"
-   ],
-   "kind": "article",
-   "page": "https://www.theverge.com/gadgets/1037749/microsd-express-card-nintendo-switch-2-black-friday-2026-deal-sale",
-   "score": 1.0967,
-   "section": "tech",
-   "source": "The Verge",
-   "title": "Multiplying your Switch 2\u2019s storage costs less than usual right now",
-   "topic": "Distributed systems & databases",
-   "url": "https://www.theverge.com/gadgets/1037749/microsd-express-card-nintendo-switch-2-black-friday-2026-deal-sale"
   },
   "5094532b4e2e63d2": {
    "added": "2026-11-23",
@@ -5063,246 +5031,6 @@
    "title": "Can Anthropic afford to put safety first?",
    "topic": "Interpretability & safety",
    "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure"
-  },
-  "arxiv:2611.24999": {
-   "added": "2026-11-20",
-   "hits": 1,
-   "id": "arxiv:2611.24999",
-   "item_ids": [
-    "6ec7e83ef4a3ec87"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.24999",
-   "score": 1.0184,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction",
-   "topic": "AI agents & tool use",
-   "url": "https://arxiv.org/pdf/2611.24999"
-  },
-  "arxiv:2611.25231": {
-   "added": "2026-11-20",
-   "hits": 1,
-   "id": "arxiv:2611.25231",
-   "item_ids": [
-    "5e9b9dcef7b61319"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.25231",
-   "score": 0.6736,
-   "section": "swe",
-   "source": "arXiv \u2014 distributed systems",
-   "title": "Release-Bound Withdrawal Authorization for Bitcoin Custody",
-   "topic": "Distributed systems & databases",
-   "url": "https://arxiv.org/pdf/2611.25231"
-  },
-  "arxiv:2611.25526": {
-   "added": "2026-11-20",
-   "hits": 2,
-   "id": "arxiv:2611.25526",
-   "item_ids": [
-    "6a41ba8706f1ee2d"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.25526",
-   "score": 1.4042,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "MATE: Mobile Agent Trustworthy Execution for Safe and Efficient Mobile Control",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2611.25526"
-  },
-  "arxiv:2611.25538": {
-   "added": "2026-11-20",
-   "hits": 1,
-   "id": "arxiv:2611.25538",
-   "item_ids": [
-    "670a117ee68848d1"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.25538",
-   "score": 1.7183,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Towards Autoregressive Neural Network Parameter Generation",
-   "topic": "LLM reasoning & test-time compute",
-   "url": "https://arxiv.org/pdf/2611.25538"
-  },
-  "arxiv:2611.25569": {
-   "added": "2026-11-20",
-   "hits": 1,
-   "id": "arxiv:2611.25569",
-   "item_ids": [
-    "e4d37561f71390a2"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.25569",
-   "score": 1.0966,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "UMelCodec: An Ultra-Low-Bitrate and Lightweight Mel-Domain Neural Speech Codec",
-   "topic": "Distributed systems & databases",
-   "url": "https://arxiv.org/pdf/2611.25569"
-  },
-  "arxiv:2611.25570": {
-   "added": "2026-11-20",
-   "hits": 1,
-   "id": "arxiv:2611.25570",
-   "item_ids": [
-    "b75a682d8db8d9fa"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.25570",
-   "score": 1.0967,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Reinforcement-Aligned Probabilistic Weather Forecasting with Discrete Tokens",
-   "topic": "LLM reasoning & test-time compute",
-   "url": "https://arxiv.org/pdf/2611.25570"
-  },
-  "arxiv:2611.25717": {
-   "added": "2026-11-20",
-   "hits": 2,
-   "id": "arxiv:2611.25717",
-   "item_ids": [
-    "b14d6d174439c11f"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.25717",
-   "score": 2.0643,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "VR-SparseQuant: Accurate FP4 Quantization with 2:4 Sparsity on Vera Rubin",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2611.25717"
-  },
-  "arxiv:2611.25789": {
-   "added": "2026-11-20",
-   "hits": 2,
-   "id": "arxiv:2611.25789",
-   "item_ids": [
-    "3ae6fc23e1f0af29"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.25789",
-   "score": 1.436,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "From Attention to Semantics: Detecting and Mitigating Sound Event Hallucinations in Large Audio-Language Models",
-   "topic": "Training & scaling",
-   "url": "https://arxiv.org/pdf/2611.25789"
-  },
-  "arxiv:2611.25800": {
-   "added": "2026-11-20",
-   "hits": 2,
-   "id": "arxiv:2611.25800",
-   "item_ids": [
-    "c47321dc660c04a1"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.25800",
-   "score": 1.7881,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "Personalized Privacy-Aware MARL Offloading in the Edge-Cloud Continuum",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2611.25800"
-  },
-  "arxiv:2611.26020": {
-   "added": "2026-11-20",
-   "hits": 1,
-   "id": "arxiv:2611.26020",
-   "item_ids": [
-    "44bb69af5ce1a32d"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.26020",
-   "score": 1.4638,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "FrontierReplay: Split-Free Exact Prefix Caching for Hybrid Language Models",
-   "topic": "Training & scaling",
-   "url": "https://arxiv.org/pdf/2611.26020"
-  },
-  "arxiv:2611.26084": {
-   "added": "2026-11-20",
-   "hits": 1,
-   "id": "arxiv:2611.26084",
-   "item_ids": [
-    "6b6bbd12a968caea"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.26084",
-   "score": 1.7981,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "RL Can Only Reinforce What It Sees Succeed",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2611.26084"
-  },
-  "arxiv:2611.26157": {
-   "added": "2026-11-20",
-   "hits": 2,
-   "id": "arxiv:2611.26157",
-   "item_ids": [
-    "bc4f1d657ced4dd0"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.26157",
-   "score": 1.8068,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "NariQ: Sub-3-Bit Quantization for Long-Horizon Agentic Tasks",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2611.26157"
-  },
-  "arxiv:2611.26268": {
-   "added": "2026-11-20",
-   "hits": 2,
-   "id": "arxiv:2611.26268",
-   "item_ids": [
-    "a0c418e6dda133dc"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.26268",
-   "score": 0.7454,
-   "section": "swe",
-   "source": "arXiv \u2014 distributed systems",
-   "title": "Accelerating Mixture of Block Attention via Dynamic Routing, KV-Centric Execution and Runtime Pipelining",
-   "topic": "Training & scaling",
-   "url": "https://arxiv.org/pdf/2611.26268"
-  },
-  "arxiv:2611.26358": {
-   "added": "2026-11-20",
-   "hits": 2,
-   "id": "arxiv:2611.26358",
-   "item_ids": [
-    "03c4c81c2c8b845b"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.26358",
-   "score": 1.8314,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Beam Model Technical Report",
-   "topic": "LLM reasoning & test-time compute",
-   "url": "https://arxiv.org/pdf/2611.26358"
-  },
-  "arxiv:2611.26567": {
-   "added": "2026-11-20",
-   "hits": 1,
-   "id": "arxiv:2611.26567",
-   "item_ids": [
-    "03f498d324f39683"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.26567",
-   "score": 2.968,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "Efficient and Variation-Tolerant Tree Inference via Compact and Scalable Mapping in Analog CAMs",
-   "topic": "Interpretability & safety",
-   "url": "https://arxiv.org/pdf/2611.26567"
   },
   "arxiv:2611.26731": {
    "added": "2026-11-23",
@@ -5816,22 +5544,6 @@
    "topic": "LLM serving & ML infrastructure",
    "url": "https://arxiv.org/pdf/2611.28571"
   },
-  "arxiv:2611.28607": {
-   "added": "2026-11-24",
-   "hits": 2,
-   "id": "arxiv:2611.28607",
-   "item_ids": [
-    "542edbe6b68e2242"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.28607",
-   "score": 1.8263,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "BitShare: Sensitivity-Aware Binning and Bit Sharing for Compacting LLM Weight Storage",
-   "topic": "Distributed systems & databases",
-   "url": "https://arxiv.org/pdf/2611.28607"
-  },
   "arxiv:2611.28671": {
    "added": "2026-11-24",
    "hits": 2,
@@ -6120,22 +5832,6 @@
    "topic": "On-device & efficient ML",
    "url": "https://arxiv.org/pdf/2611.30404"
   },
-  "arxiv:2611.30445": {
-   "added": "2026-11-24",
-   "hits": 1,
-   "id": "arxiv:2611.30445",
-   "item_ids": [
-    "5eafce13b18112c8"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.30445",
-   "score": 1.7804,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "Implicit Neural Representation for 3D Radio Map Compression in Low-Altitude Environments",
-   "topic": "Distributed systems & databases",
-   "url": "https://arxiv.org/pdf/2611.30445"
-  },
   "arxiv:2611.30455": {
    "added": "2026-11-24",
    "hits": 2,
@@ -6184,22 +5880,6 @@
    "topic": "On-device & efficient ML",
    "url": "https://arxiv.org/pdf/2611.30587"
   },
-  "arxiv:2611.30815": {
-   "added": "2026-11-24",
-   "hits": 2,
-   "id": "arxiv:2611.30815",
-   "item_ids": [
-    "58602874e39ce26a"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.30815",
-   "score": 1.6161,
-   "section": "swe",
-   "source": "arXiv \u2014 distributed systems",
-   "title": "Which $\\Diamond \\mathcal{P}$ Algorithm is Suitable for You? An Empirical Benchmark on Real Network Traces",
-   "topic": "Distributed systems & databases",
-   "url": "https://arxiv.org/pdf/2611.30815"
-  },
   "arxiv:2611.31112": {
    "added": "2026-11-24",
    "hits": 2,
@@ -6215,22 +5895,6 @@
    "title": "Look Back, Draft Ahead: Corrective Prefix Attention for Parallel Speculative Decoding",
    "topic": "Training & scaling",
    "url": "https://arxiv.org/pdf/2611.31112"
-  },
-  "arxiv:2611.31118": {
-   "added": "2026-11-24",
-   "hits": 2,
-   "id": "arxiv:2611.31118",
-   "item_ids": [
-    "92f4aa2f18321e5f"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.31118",
-   "score": 1.942,
-   "section": "swe",
-   "source": "arXiv \u2014 distributed systems",
-   "title": "TideSand: Performance-Accurate Sandbox Multiplexing for LLM Agents",
-   "topic": "AI agents & tool use",
-   "url": "https://arxiv.org/pdf/2611.31118"
   },
   "arxiv:2611.31161": {
    "added": "2026-11-24",
@@ -6263,22 +5927,6 @@
    "title": "Is 4 Bits Enough for EEG Sleep Staging? A Subject-Level Benchmark of MXFP4, NVFP4 and FP8",
    "topic": "Wireless & acoustic sensing",
    "url": "https://arxiv.org/pdf/2611.31436"
-  },
-  "arxiv:2611.31468": {
-   "added": "2026-11-25",
-   "hits": 5,
-   "id": "arxiv:2611.31468",
-   "item_ids": [
-    "c501c6b363996f7b"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.31468",
-   "score": 1.4504,
-   "section": "swe",
-   "source": "arXiv \u2014 distributed systems",
-   "title": "Pearl: TEE-Enabled Fair Ordering with Minimal Replication",
-   "topic": "Distributed systems & databases",
-   "url": "https://arxiv.org/pdf/2611.31468"
   },
   "arxiv:2611.31527": {
    "added": "2026-11-25",
@@ -6728,22 +6376,6 @@
    "topic": "Interpretability & safety",
    "url": "https://arxiv.org/pdf/2611.34241"
   },
-  "arxiv:2611.34534": {
-   "added": "2026-11-26",
-   "hits": 2,
-   "id": "arxiv:2611.34534",
-   "item_ids": [
-    "d0a9990adb79a934"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.34534",
-   "score": 2.2149,
-   "section": "swe",
-   "source": "arXiv \u2014 distributed systems",
-   "title": "D\u00e9j\u00e0Vu: Plurality Consensus by First Repetition",
-   "topic": "AI agents & tool use",
-   "url": "https://arxiv.org/pdf/2611.34534"
-  },
   "arxiv:2611.34563": {
    "added": "2026-11-26",
    "hits": 2,
@@ -6824,22 +6456,6 @@
    "topic": "LLM reasoning & test-time compute",
    "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/"
   },
-  "e106828d0d7c582c": {
-   "added": "2026-11-26",
-   "hits": 2,
-   "id": "e106828d0d7c582c",
-   "item_ids": [
-    "e106828d0d7c582c"
-   ],
-   "kind": "article",
-   "page": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5VndRVUtYbVJNbjZOaHFBcTEzZ2xrNkJxaWljeVUwLTZYaWY2TFZaNWNROUFESTFZTnBwOWU4SWNrYzFaMDZHWUNiX0ZVYWI3c3NLSjRqWndFX0VqRm12enYybUkwTG1pU0hKa2lBX3ZFNWNubUtB?oc=5",
-   "score": 3.0353,
-   "section": "ai",
-   "source": "AI2 blog",
-   "title": "Where scientists draw the line on AI agents - Allen Institute for Artificial Intelligence",
-   "topic": "AI agents & tool use",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5VndRVUtYbVJNbjZOaHFBcTEzZ2xrNkJxaWljeVUwLTZYaWY2TFZaNWNROUFESTFZTnBwOWU4SWNrYzFaMDZHWUNiX0ZVYWI3c3NLSjRqWndFX0VqRm12enYybUkwTG1pU0hKa2lBX3ZFNWNubUtB?oc=5"
-  },
   "e2ee4ad335699ba8": {
    "added": "2026-11-25",
    "hits": 2,
@@ -6871,22 +6487,6 @@
    "title": "The loneliest peptide party in New York",
    "topic": "Training & scaling",
    "url": "https://www.theverge.com/column/1041761/optimizer-peptide-parties-afterglow"
-  },
-  "ef8096d74f5dfd33": {
-   "added": "2026-11-24",
-   "hits": 2,
-   "id": "ef8096d74f5dfd33",
-   "item_ids": [
-    "ef8096d74f5dfd33"
-   ],
-   "kind": "article",
-   "page": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-   "score": 2.4278,
-   "section": "tech",
-   "source": "Hacker News",
-   "title": "LLM agents work for their parent companies, not for you",
-   "topic": "AI agents & tool use",
-   "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/"
   },
   "fb7a1ad02384f987": {
    "added": "2026-11-24",
@@ -7158,14 +6758,19 @@
   "arxiv:2611.27477": "2026-11-23",
   "arxiv:2611.27810": "2026-11-25",
   "arxiv:2611.27973": "2026-11-23",
+  "arxiv:2611.28607": "2026-11-28",
   "arxiv:2611.28791": "2026-11-24",
   "arxiv:2611.28883": "2026-11-24",
   "arxiv:2611.29012": "2026-11-25",
   "arxiv:2611.30171": "2026-11-25",
+  "arxiv:2611.30445": "2026-11-28",
   "arxiv:2611.30774": "2026-11-24",
+  "arxiv:2611.30815": "2026-11-28",
   "arxiv:2611.30956": "2026-11-24",
   "arxiv:2611.31043": "2026-11-24",
+  "arxiv:2611.31118": "2026-11-28",
   "arxiv:2611.31331": "2026-11-26",
+  "arxiv:2611.31468": "2026-11-28",
   "arxiv:2611.32545": "2026-11-25",
   "arxiv:2611.32755": "2026-11-27",
   "arxiv:2611.32873": "2026-11-27",
@@ -7179,6 +6784,7 @@
   "arxiv:2611.33898": "2026-11-26",
   "arxiv:2611.34402": "2026-11-27",
   "arxiv:2611.34462": "2026-11-26",
+  "arxiv:2611.34534": "2026-11-28",
   "arxiv:2611.34615": "2026-11-26",
   "arxiv:2611.34754": "2026-11-27",
   "arxiv:2611.34945": "2026-11-27",
@@ -7197,8 +6803,10 @@
   "classic:https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf": "2026-11-05",
   "classic:https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf": "2026-10-29",
   "d8e7926e4b161bd6": "2026-11-11",
+  "e106828d0d7c582c": "2026-11-28",
   "e2117a1184bb4bd9": "2026-11-11",
-  "e813585790afea0f": "2026-10-29"
+  "e813585790afea0f": "2026-10-29",
+  "ef8096d74f5dfd33": "2026-11-28"
  },
  "resolved": {
   "pod:Acquired": "https://feeds.transistor.fm/acquired",
@@ -7227,6 +6835,7 @@
   "0322d2a0d024b300": "2026-11-15",
   "0370ac841af69112": "2026-11-18",
   "03f498d324f39683": "2026-11-20",
+  "040dc1c2ba3f686d": "2026-11-28",
   "04166be7021276fc": "2026-11-22",
   "046340afda369c72": "2026-11-22",
   "04da227b0cee83ba": "2026-11-19",
@@ -7247,7 +6856,6 @@
   "0c06dab31b513709": "2026-11-18",
   "0e1757ea348de84d": "2026-11-18",
   "0e66c05c9fb4e33f": "2026-11-12",
-  "0f3be83e732000c1": "2026-11-06",
   "0f44156ddbf8ac5c": "2026-11-21",
   "0f5706e428f14c2c": "2026-11-20",
   "0f77776f7c503aee": "2026-11-13",
@@ -7270,7 +6878,6 @@
   "190619a69a1b2dac": "2026-11-25",
   "1907843157ebea64": "2026-11-18",
   "195905a09dfcaa6d": "2026-11-25",
-  "1998324d7ee0b420": "2026-11-06",
   "1b98f5994fabd855": "2026-11-25",
   "1bbf9834e4f0909f": "2026-11-16",
   "1c0b952580f906f8": "2026-11-27",
@@ -7290,6 +6897,7 @@
   "2009e41a12fc8ecd": "2026-11-27",
   "2052fac71c2c77ca": "2026-11-26",
   "20b6ee8299ce3721": "2026-11-12",
+  "21cc5e750b4bfd32": "2026-11-28",
   "22179845f339cd7c": "2026-11-16",
   "222a3317cded8e05": "2026-11-20",
   "22a579222d70bb64": "2026-11-24",
@@ -7325,7 +6933,6 @@
   "2f08475970e4a5cb": "2026-11-14",
   "2f2bf8dc9501110c": "2026-11-12",
   "2f3e3028b5a9d2c9": "2026-11-16",
-  "30079b4e57078a0e": "2026-11-06",
   "316a0bd4c3164ef6": "2026-11-27",
   "31d777bedd56f55a": "2026-11-23",
   "32376d81c4104232": "2026-11-25",
@@ -7337,7 +6944,6 @@
   "35eb1824f5c6cbfa": "2026-11-13",
   "36cf899b1962ca45": "2026-11-16",
   "370bd57ddc704d23": "2026-11-23",
-  "370d05ada10cc99d": "2026-11-06",
   "37d2d254530adb10": "2026-11-07",
   "37d45fd9714becbf": "2026-11-20",
   "381628060ea95e20": "2026-11-22",
@@ -7356,11 +6962,11 @@
   "3b869b1138e3a082": "2026-11-12",
   "3ba3829b130ffd48": "2026-11-19",
   "3bb538d72e2f82fa": "2026-11-15",
+  "3bec4e1dcdb06cdd": "2026-11-28",
   "3c9e48426fad08c1": "2026-11-07",
   "3ca87c5cace62b1e": "2026-11-19",
   "3e1919c777ea2db3": "2026-11-15",
   "3e5b2568e6ed00a1": "2026-11-12",
-  "3f14546ab309d299": "2026-11-06",
   "3f45aeb55af77405": "2026-11-20",
   "40b3469495104d52": "2026-11-11",
   "414a3d20a21cfd6b": "2026-11-10",
@@ -7372,16 +6978,15 @@
   "42dff77a0e8391b4": "2026-11-09",
   "42e7a5332044a61d": "2026-11-10",
   "42f4b87e28eb5db4": "2026-11-27",
+  "42f8ff418476e850": "2026-11-28",
   "44594ff62c563b30": "2026-11-18",
   "44d231d9ee488f2d": "2026-11-19",
   "44f6d57a797b432e": "2026-11-24",
   "4528633d1b15a335": "2026-11-24",
   "45e1e19ee7511dc9": "2026-11-25",
   "45e99b0eb38b3a28": "2026-11-11",
-  "469571222ddbbda8": "2026-11-06",
   "46f209ffe513ebb9": "2026-11-19",
   "4754af7e4867f3a6": "2026-11-15",
-  "47595e2862bb4afd": "2026-11-06",
   "4766c254790f5422": "2026-11-13",
   "4802e16531eabf86": "2026-11-14",
   "48186df8d2fe43bd": "2026-11-27",
@@ -7397,13 +7002,13 @@
   "4e13f51fc1cbf2be": "2026-11-14",
   "4e355cb4e936318e": "2026-11-14",
   "4e4604912c9cb3f0": "2026-11-11",
-  "4eb0c6cd699e68b8": "2026-11-06",
   "4f4de17ab998f9fa": "2026-11-22",
   "50829a585ef8975a": "2026-11-26",
   "5094532b4e2e63d2": "2026-11-23",
   "5160b5ae7d53bab4": "2026-11-16",
   "51748b8b2f104688": "2026-11-26",
   "5176039615b7b3af": "2026-11-16",
+  "51e0eb9f7901e876": "2026-11-28",
   "527cc08f4e73a304": "2026-11-24",
   "531ea9dc8e630947": "2026-11-17",
   "53b632b4ea42a152": "2026-11-19",
@@ -7427,6 +7032,7 @@
   "5df2b711ba207b21": "2026-11-24",
   "5e7233372d877ff9": "2026-11-19",
   "5e83451d029e3415": "2026-11-14",
+  "5f1e3dbf82ddfb29": "2026-11-28",
   "5f3cf69d28e1e9ce": "2026-11-07",
   "5f56e3bc15cffa8d": "2026-11-13",
   "5f5faf4419adbc8f": "2026-11-15",
@@ -7435,13 +7041,12 @@
   "614deb4d3d087081": "2026-11-12",
   "61a095678127ccf1": "2026-11-21",
   "62adf22b6c55c2da": "2026-11-07",
+  "62b1bfed833162e4": "2026-11-28",
   "62d043f2c9fa3c90": "2026-11-22",
   "62d6b023e1f9f404": "2026-11-10",
   "6334b4f0dff90073": "2026-11-13",
   "6399bd505e43288a": "2026-11-16",
-  "64dad8c4818376f5": "2026-11-06",
   "64f11cc42feb5246": "2026-11-27",
-  "6507804cb9a8fdb1": "2026-11-06",
   "667b97f6158615df": "2026-11-21",
   "66ec954f3129b8cf": "2026-11-18",
   "6813d62fd92533cd": "2026-11-07",
@@ -7449,7 +7054,6 @@
   "693ce7b8936612eb": "2026-11-25",
   "69537f532714faf4": "2026-11-20",
   "6a1cb5713cf365c2": "2026-11-13",
-  "6a56f303083dfa6a": "2026-11-06",
   "6b1c4ab3d056003c": "2026-11-25",
   "6b30b33472969a8e": "2026-11-09",
   "6b80c444d334bb44": "2026-11-17",
@@ -7457,12 +7061,14 @@
   "6c0e4155f1f4be1d": "2026-11-11",
   "6c265f6b8d49da68": "2026-11-17",
   "6e090bb95c89cabb": "2026-11-18",
+  "6f0a257a8665a3e9": "2026-11-28",
   "6f1bbb35ce553921": "2026-11-14",
   "6f801c818c041a41": "2026-11-19",
   "6fc8c039af460fdf": "2026-11-18",
   "6fffe9822efcef75": "2026-11-26",
   "7066f202a884aec0": "2026-11-20",
   "70b1bc29fc3c3a28": "2026-11-24",
+  "7152baf8dca78216": "2026-11-28",
   "721a46d2c0033626": "2026-11-21",
   "72284a47c9d975a2": "2026-11-17",
   "726b56f3872b7d89": "2026-11-20",
@@ -7485,14 +7091,12 @@
   "79cb4c669107ae2a": "2026-11-27",
   "7b069e0257bdb532": "2026-11-24",
   "7b35cd257176f92f": "2026-11-17",
-  "7b69296aec775fbc": "2026-11-06",
   "7b8728be7bfd677e": "2026-11-22",
   "7bb9a69c31fb33a4": "2026-11-13",
   "7c1769739d070ca9": "2026-11-27",
   "7c37480e5f494a78": "2026-11-18",
   "7cb82db587857928": "2026-11-07",
   "7ebea4ca1036d75c": "2026-11-12",
-  "7f44b3aaf0a4480c": "2026-11-06",
   "7f4b45a191e84280": "2026-11-07",
   "80a7173f8db2c112": "2026-11-13",
   "80bc5e36ce6e345b": "2026-11-14",
@@ -7504,6 +7108,7 @@
   "81d2157c2dbc3c5d": "2026-11-26",
   "82112d9b6cbe13a9": "2026-11-10",
   "825fbb2132d434ae": "2026-11-12",
+  "8274f8a509a38a4d": "2026-11-28",
   "82ffb684477a84ac": "2026-11-21",
   "8326162da905b380": "2026-11-15",
   "8433ae49482a0e15": "2026-11-09",
@@ -7512,6 +7117,7 @@
   "86481580c3775f5c": "2026-11-11",
   "873635b90e3192ea": "2026-11-20",
   "876ff38562b771a5": "2026-11-13",
+  "8850a83cf6f1a9b2": "2026-11-28",
   "8879475e62b3793a": "2026-11-07",
   "88fd94911510aedf": "2026-11-17",
   "89be881d1fa256dc": "2026-11-13",
@@ -7519,6 +7125,7 @@
   "8a1a535b42589a34": "2026-11-24",
   "8a8a2e734ba8ccf3": "2026-11-07",
   "8a905dcf11d7f2f4": "2026-11-23",
+  "8b58cb566a2af149": "2026-11-28",
   "8ba15d24fbd06ea0": "2026-11-11",
   "8bc07deb0c8ad96d": "2026-11-25",
   "8c14f3064e3aae2c": "2026-11-13",
@@ -7564,6 +7171,7 @@
   "a59a85731799a827": "2026-11-08",
   "a67e4808fe94719f": "2026-11-19",
   "a6ed11bc3ec6b497": "2026-11-17",
+  "a841d25e346f7244": "2026-11-28",
   "a8ddb52076acfe0e": "2026-11-16",
   "a8f771cea26e5530": "2026-11-18",
   "a909c419b8fadbae": "2026-11-17",
@@ -7582,14 +7190,12 @@
   "adeaf6f455ee06a4": "2026-11-26",
   "adfd5f78088cb0c5": "2026-11-07",
   "ae3c6c28ceab44c4": "2026-11-11",
-  "ae7da127018dce5f": "2026-11-06",
   "aea45130f82e84be": "2026-11-20",
   "af0bdb2c13d16d2e": "2026-11-23",
   "af17318c693b84ad": "2026-11-21",
   "af19957a97c276aa": "2026-11-17",
   "b0707a4672c1c2ea": "2026-11-11",
   "b0aaddbfb1a8927d": "2026-11-11",
-  "b18e8924e9aae138": "2026-11-06",
   "b1a6cd1567f54c4d": "2026-11-08",
   "b1b01a7d9b09c957": "2026-11-13",
   "b2982d30c3500929": "2026-11-09",
@@ -7620,8 +7226,6 @@
   "be81354d8a302a35": "2026-11-14",
   "beb0c5ea9fcad0b7": "2026-11-23",
   "becc96a01bcee941": "2026-11-09",
-  "bf02e9c15840d840": "2026-11-06",
-  "bf12c6e05c441cf1": "2026-11-06",
   "bf96c1c6ac1d8172": "2026-11-07",
   "c0212b2cac20aad8": "2026-11-09",
   "c079b83df8606442": "2026-11-10",
@@ -7641,6 +7245,7 @@
   "c7c801f91e25b992": "2026-11-26",
   "c7d6180c559ce607": "2026-11-17",
   "c7e5de5fee49fb0c": "2026-11-25",
+  "c82336863a2d98b0": "2026-11-28",
   "c8321eecfefe0a98": "2026-11-27",
   "c86bedfd75e97ca5": "2026-11-24",
   "c94df194a3808837": "2026-11-10",
@@ -7649,6 +7254,7 @@
   "c989db0d32fd28d8": "2026-11-21",
   "c9ed943998b68e16": "2026-11-12",
   "ca14ffd310aa4154": "2026-11-11",
+  "ca745ae0b2995641": "2026-11-28",
   "cb0e6cce33e54e51": "2026-11-13",
   "cb34a4e4588859f0": "2026-11-27",
   "cb776082c8bb3207": "2026-11-17",
@@ -7664,7 +7270,6 @@
   "cfb460a2700c1424": "2026-11-26",
   "d00a63bd81f37f09": "2026-11-09",
   "d096a8a420fb437e": "2026-11-13",
-  "d09844d43af410b4": "2026-11-06",
   "d0a9990adb79a934": "2026-11-26",
   "d0b83026be95e613": "2026-11-16",
   "d14fac5804e6adb9": "2026-11-13",
@@ -7682,7 +7287,6 @@
   "d62fbfe2fc04f838": "2026-11-07",
   "d646fd74ccb318d1": "2026-11-09",
   "d74c8db696ea1ece": "2026-11-07",
-  "d7e5673410ae7412": "2026-11-06",
   "d84376d2a58bfec8": "2026-11-21",
   "d88a057603d409d8": "2026-11-17",
   "d8af7bf4960ec9b9": "2026-11-22",
@@ -7692,10 +7296,8 @@
   "d9cebdb351c4ccb5": "2026-11-23",
   "d9d758bd0a167fc5": "2026-11-26",
   "d9df04d03d8dd322": "2026-11-11",
-  "dab63348f0c77269": "2026-11-06",
   "db84efd9f966004c": "2026-11-15",
   "dc54cd1e24ad7f3b": "2026-11-09",
-  "dc7207a48081bdf4": "2026-11-06",
   "dd8c26cd70853dc2": "2026-11-26",
   "de1b04aef2180495": "2026-11-15",
   "de478ea7a63aa850": "2026-11-25",
@@ -7704,7 +7306,6 @@
   "df7a239c476fd0af": "2026-11-14",
   "dfd41805582ca791": "2026-11-09",
   "dfe20d543056095c": "2026-11-09",
-  "e002de5a7ffcad49": "2026-11-06",
   "e106828d0d7c582c": "2026-11-26",
   "e10b6b9196df21e8": "2026-11-12",
   "e1b8549665716eae": "2026-11-10",
@@ -7724,7 +7325,9 @@
   "ea31779570350428": "2026-11-12",
   "ea797d19362d97f7": "2026-11-11",
   "ea810501b5f84a8b": "2026-11-10",
+  "ebb62b1c7c426038": "2026-11-28",
   "ebc1d416786ba303": "2026-11-18",
+  "ebe62d4739cc3809": "2026-11-28",
   "ec7ce4dbca8dfdf7": "2026-11-09",
   "ed44bd78a8597043": "2026-11-08",
   "ed9b0b4df2be6ad6": "2026-11-09",
@@ -7747,11 +7350,9 @@
   "f1eea0a2781af6aa": "2026-11-09",
   "f21872f6d44c7506": "2026-11-16",
   "f2420287fbe25b3c": "2026-11-14",
-  "f2d1947babb32aef": "2026-11-06",
   "f31db582746fc52f": "2026-11-22",
   "f34369ec1fb0f562": "2026-11-11",
   "f55bfd9f01725b6c": "2026-11-22",
-  "f63a3f48c9818883": "2026-11-06",
   "f63f4cad14680799": "2026-11-26",
   "f67a5ae71b6ef2be": "2026-11-14",
   "f67afdfb7fcb1291": "2026-11-11",
@@ -7760,11 +7361,13 @@
   "f762b19c78201cdc": "2026-11-17",
   "f7bfd04d60285012": "2026-11-18",
   "f803527ef6471535": "2026-11-08",
+  "f8079a7cdc647c91": "2026-11-28",
   "f808aeb9e618d050": "2026-11-12",
   "f8937822d5ed3bf8": "2026-11-14",
   "f89cd0c3d555933e": "2026-11-17",
   "f93ea93941f60201": "2026-11-20",
   "f980aaaf1222c80e": "2026-11-18",
+  "f99c3cf0c651f189": "2026-11-28",
   "f9b6523275e5273d": "2026-11-12",
   "fa83fdb0fd348a52": "2026-11-19",
   "fb7a1ad02384f987": "2026-11-24",
@@ -7774,23 +7377,22 @@
   "fd2811614640e90d": "2026-11-21",
   "fd3efd63d803fd4f": "2026-11-21",
   "fd55bcaf9c9946f4": "2026-11-23",
-  "fd661e28d5d63140": "2026-11-06",
   "fe44b1178bdbaa57": "2026-11-19",
-  "feac1dd32690477d": "2026-11-06",
   "ff4da9032d2d0257": "2026-11-21",
   "ff915f70f4b7a674": "2026-11-24"
  },
- "series_idx": 5,
+ "series_idx": 6,
  "series_log": {
   "2026-10-24": 0,
   "2026-10-31": 1,
   "2026-11-07": 2,
   "2026-11-14": 3,
-  "2026-11-21": 4
+  "2026-11-21": 4,
+  "2026-11-28": 5
  },
  "topic_log": {
-  "AI agents & tool use": "2026-11-25",
-  "Distributed systems & databases": "2026-11-16",
+  "AI agents & tool use": "2026-11-28",
+  "Distributed systems & databases": "2026-11-28",
   "Hearables & on-device audio AI": "2026-11-25",
   "Interpretability & safety": "2026-11-13",
   "LLM reasoning & test-time compute": "2026-11-22",
