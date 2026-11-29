@@ -1,0 +1,647 @@
+{
+ "ctx": {
+  "date_long": "Sunday, November 29, 2026",
+  "weekday": "Sunday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "CPI | OpenAI Accuses Apple of Trade-Secret Theft as AI Rivalry Escalates - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUG4xcFVTU0taY1dnUTlQUzdFQTJQUmE0alQyOURMSndFbG55cU9VMm5RWTFneFppOWVfV2h4c1QtRUJnanZaVFVObjBWeHA2b053QlMxVUFxQUhKdEpNTXh0RkFGaU9RbkRJMllXeUJDdGl1VTg0OFNYRTZKcXVob0R3VFZwTWk1ODA0elFyZk81azdLZGxPanp4U2QzclJnNEE?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-11-29 16:51:25+00:00",
+      "summary": "CPI | OpenAI Accuses Apple of Trade-Secret Theft as AI Rivalry Escalates \u00a0\u00a0 PYMNTS.com",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 1.2188,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "3156bc561c7f2663"
+     },
+     {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-11-29 21:00:57+00:00",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.09,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "138146cb02a7ee9e"
+     },
+     {
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-11-29 17:36:28+00:00",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 0.9795,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "a67e5e66e075ca1e"
+     },
+     {
+      "title": "Liverpool held by Everton, Brighton lose at home, Bournemouth win again - The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY3FhMHo1amItSnM3T21kRnU3Vms5UmFWSzJESzFyZy1OYXhFRkZTcFRiV3g2UzBDTmR5QTFYcTVfSEk2MDRmd1NTLTV3R1o1d0hBWW13MEtqWEl0eXB2eUU2aFZjZi1ibFB4UFRBSmQ1SUF6UjJJNW9DTVFQR04tRmI4dUpDeHlVNV9MWk4xclVheXJseVZIRU9faEdGMkdLcVFicDN5bVFjTHF0TWtxeUpUSE9IRmFQck9xWDRrR2NFdw?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-11-29 18:52:27+00:00",
+      "summary": "Liverpool held by Everton, Brighton lose at home, Bournemouth win again \u00a0\u00a0 The Standard (HK)",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 0.9258,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "82f12c8e14be0f7b"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-11-29 10:46:31+00:00",
+      "summary": "544 points \u00b7 275 comments on HN",
+      "duration_min": null,
+      "popularity": 544.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50686688",
+       "ago": "10h ago"
+      },
+      "score": 1.8402,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "319c1a1713244bb2"
+     },
+     {
+      "title": "Why I can't sell you a \u20ac1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-11-29 18:35:02+00:00",
+      "summary": "392 points \u00b7 174 comments on HN",
+      "duration_min": null,
+      "popularity": 392.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50690685",
+       "ago": "2h ago"
+      },
+      "score": 1.4095,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "d588bc5d93c03d18"
+     },
+     {
+      "title": "Etzioni on AI: What AI can\u2019t do (yet)",
+      "url": "https://www.geekwire.com/2026/etzioni-on-ai-what-ai-cant-do-yet/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-11-29 16:17:21+00:00",
+      "summary": "Oren Etzioni lays out nine things AI still can't do, from booking the hotel it found to telling a good joke or admitting what it doesn't know. He labels each limit temporary or fundamental, and argues that one, self-replication, should stay. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.1984,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "6b589edbfee8e524"
+     },
+     {
+      "title": "Week in Review: Most popular stories on GeekWire for the week of Nov. 22, 2026",
+      "url": "https://www.geekwire.com/2026/geekwire-weekly-roundup-2026-11-22/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-11-29 16:00:02+00:00",
+      "summary": "See the technology stories that people were reading on GeekWire for the week of Nov. 22, 2026. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.1882,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "ba6188615b851386"
+     },
+     {
+      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-11-29 16:30:00+00:00",
+      "summary": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They\u2019re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can read more of my thoughts here, but [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 1.0336,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "6208597f5ba1ce39"
+     },
+     {
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-11-29 17:17:00+00:00",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn\u2019t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don\u2019t even know how long we\u2019ll have to wait to play Grand Theft Auto VI. There [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 0.9523,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "0fc6e1b13a12f268"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Evaluating Strategies for Multimodal Bidirectional Interactions between Pedestrians and AVs",
+      "url": "https://arxiv.org/abs/2611.33581",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-11-25 00:46:57+00:00",
+      "summary": "Autonomous Vehicles (AVs) share spaces with Vulnerable Road Users (VRUs) in encounters where driver cues are absent. This can leave people uncertain whether the vehicle has noticed them and understood their request. Existing research has studied how AVs communicate with pedestrians through external human-machine interfaces. This work investigates\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.33581",
+       "arxiv_id": "2611.33581",
+       "authors": "Andr\u00e9 Cl\u00e9rigo, Maximilian Schrapel, Pedro Rito, Susana Sargento et al.",
+       "ago": "4d ago"
+      },
+      "score": 1.5642,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "bfc89860cc4fcc14"
+     },
+     {
+      "title": "DBFM: Dual-Band Flow Matching for ECG Super-Resolution",
+      "url": "https://arxiv.org/abs/2611.32375",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-11-24 10:41:58+00:00",
+      "summary": "Long-term ECG monitoring is increasingly supported by wearable and portable devices, where limited power and transmission capacity motivate acquisition at lower sampling rates. ECG super-resolution (SR) aims to reconstruct high-sampling-rate signals from low-sampling-rate recordings for clinical analysis. A recent diffusion-based approach,\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.32375",
+       "arxiv_id": "2611.32375",
+       "authors": "Fan-Yi Hsu, Kuan-Chen Wang, I Chiu, Kai-Chun Liu et al.",
+       "ago": "5d ago"
+      },
+      "score": 1.4883,
+      "why": "",
+      "also_sections": [],
+      "ago": "5d ago",
+      "id": "9ed3d764a3dabb6d"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
+      "url": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-11-29 17:26:33+00:00",
+      "summary": "Our biggest sale of the year is live!",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 1.1693,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "656d81b8019889ce"
+     },
+     {
+      "title": "Pearl: TEE-Enabled Fair Ordering with Minimal Replication",
+      "url": "https://arxiv.org/abs/2611.31468",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-11-23 19:38:58+00:00",
+      "summary": "Recent research has investigated fair transaction ordering in blockchain consensus. An orthogonal line of work has demonstrated that equipping replicas with trusted execution environments (TEEs) enables more efficient consensus protocols with only $2f{+}1$ replicas. In this work, we bridge these two areas and demonstrate that two key\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.31468",
+       "arxiv_id": "2611.31468",
+       "authors": "Vian Robotin, J\u00e9r\u00e9mie Decouchant, Shaokang Xie, Dakai Kang et al.",
+       "ago": "6d ago"
+      },
+      "score": 0.9753,
+      "why": "",
+      "also_sections": [],
+      "ago": "6d ago",
+      "id": "c501c6b363996f7b"
+     },
+     {
+      "title": "Which $\\Diamond \\mathcal{P}$ Algorithm is Suitable for You? An Empirical Benchmark on Real Network Traces",
+      "url": "https://arxiv.org/abs/2611.30815",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-11-23 15:07:14+00:00",
+      "summary": "Unreliable failure detectors (UFDs) are a fundamental abstraction for dependability and fault tolerance in distributed systems, supporting core distributed algorithms, such as consensus. Yet selecting a suitable detector remains difficult because existing implementations are evaluated under different environments, workloads, parameterizations,\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.30815",
+       "arxiv_id": "2611.30815",
+       "authors": "Yenan Wang, Jens Kollberg, Elad Michael Schiller, Carla Fabiana Chiasserini",
+       "ago": "6d ago"
+      },
+      "score": 0.9623,
+      "why": "",
+      "also_sections": [],
+      "ago": "6d ago",
+      "id": "58602874e39ce26a"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "How Fossil Fuel Companies Keep Your Energy Costs High | Jon Powers | TED",
+      "url": "https://www.youtube.com/watch?v=-Kv_5EUjGaE",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-11-29 16:00:09+00:00",
+      "summary": "Solar energy and storage are the fastest, cheapest ways to add electricity to the grid. So why are small towns across the US pausing or banning these projects? Clean energy entrepreneur Jon Powers shows how fossil fuel companies are waging\u2026",
+      "duration_min": null,
+      "popularity": 27.534,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/-Kv_5EUjGaE/hqdefault.jpg",
+       "ago": "5h ago"
+      },
+      "score": 1.313,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "343e732d1269238d"
+     }
+    ]
+   },
+   {
+    "id": "newsletters",
+    "title": "\ud83d\udcec Sunday newsletter catch-up",
+    "items": [
+     {
+      "title": "\ud83e\udde0 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn\u2019t enough, learning from agent traces, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "source": "Lenny's Newsletter",
+      "section": "newsletters",
+      "kind": "article",
+      "published": "2026-11-28 21:00:32+00:00",
+      "summary": "Community Wisdom 307",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "24h ago"
+      },
+      "score": 1.8461,
+      "why": "",
+      "also_sections": [],
+      "ago": "24h ago",
+      "id": "f9d2d1350117c2e6"
+     },
+     {
+      "title": "Coding is solved\u2014now what do we do? | Simon Willison",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "source": "Lenny's Newsletter",
+      "section": "newsletters",
+      "kind": "article",
+      "published": "2026-11-29 13:31:32+00:00",
+      "summary": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 1.1393,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "ac63da5907c901c5"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-11-29:llm-serving-ml-infrastructure-4-new-papers",
+    "label": "Topic episode \u00b7 LLM serving & ML infrastructure",
+    "title": "LLM serving & ML infrastructure: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Joule is FLOP: Optimizing Tensor-Core Kernels Beyond Latency Hiding at the GPU Power Wall",
+      "url": "https://arxiv.org/abs/2611.32440",
+      "kind": "paper"
+     },
+     {
+      "title": "Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s",
+      "url": "https://arxiv.org/abs/2611.32057",
+      "kind": "paper"
+     },
+     {
+      "title": "When Does Decomposition Help? Empirical Study on Workload-Architecture Affinity in LLM Inference Serving",
+      "url": "https://arxiv.org/abs/2611.29104",
+      "kind": "paper"
+     },
+     {
+      "title": "PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency",
+      "url": "https://arxiv.org/abs/2611.30205",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-11-29:llm-reasoning-test-time-compute-3-new-papers-1-mor",
+    "label": "Topic episode \u00b7 LLM reasoning & test-time compute",
+    "title": "LLM reasoning & test-time compute: 3 new papers + 1 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "Fix How It Acts, Not How It Thinks: Surgical Fine-Tuning of Frontier LLMs",
+      "url": "https://arxiv.org/abs/2611.32064",
+      "kind": "paper"
+     },
+     {
+      "title": "Verifiable Social Reasoning for LLM Assistants",
+      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+      "kind": "article"
+     },
+     {
+      "title": "CTRL: Concurrent Training and Rollout for LLM Reinforcement Learning via GPU Co-Residency",
+      "url": "https://arxiv.org/abs/2611.27119",
+      "kind": "paper"
+     },
+     {
+      "title": "Do Language Models Know Which Words Steer Their Reasoning?",
+      "url": "https://arxiv.org/abs/2611.27317",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 18,
+  "read_min": 51,
+  "listen_min": 15,
+  "generated": "1:17 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "LLM serving & ML infrastructure",
+   "title": "LLM serving & ML infrastructure: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2611.32440",
+     "item_ids": [
+      "e2dc4720e3e2b771"
+     ],
+     "title": "Joule is FLOP: Optimizing Tensor-Core Kernels Beyond Latency Hiding at the GPU Power Wall",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2611.32440",
+     "page": "https://arxiv.org/abs/2611.32440",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 2,
+     "score": 1.8768,
+     "added": "2026-11-25"
+    },
+    {
+     "id": "arxiv:2611.32057",
+     "item_ids": [
+      "583f3b6a4dceb0c9"
+     ],
+     "title": "Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2611.32057",
+     "page": "https://arxiv.org/abs/2611.32057",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 2,
+     "score": 1.824,
+     "added": "2026-11-25"
+    },
+    {
+     "id": "arxiv:2611.29104",
+     "item_ids": [
+      "8a1a535b42589a34"
+     ],
+     "title": "When Does Decomposition Help? Empirical Study on Workload-Architecture Affinity in LLM Inference Serving",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2611.29104",
+     "page": "https://arxiv.org/abs/2611.29104",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 4,
+     "score": 1.7825,
+     "added": "2026-11-24"
+    },
+    {
+     "id": "arxiv:2611.30205",
+     "item_ids": [
+      "fcce1b731b96fb60"
+     ],
+     "title": "PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2611.30205",
+     "page": "https://arxiv.org/abs/2611.30205",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 3,
+     "score": 1.7195,
+     "added": "2026-11-24"
+    }
+   ],
+   "date": "2026-11-29",
+   "key": "ep:2026-11-29:llm-serving-ml-infrastructure-4-new-papers",
+   "item_ids": [
+    "e2dc4720e3e2b771",
+    "583f3b6a4dceb0c9",
+    "8a1a535b42589a34",
+    "fcce1b731b96fb60"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "LLM reasoning & test-time compute",
+   "title": "LLM reasoning & test-time compute: 3 new papers + 1 more",
+   "sources": [
+    {
+     "id": "arxiv:2611.32064",
+     "item_ids": [
+      "cd2fc0e9ed066858"
+     ],
+     "title": "Fix How It Acts, Not How It Thinks: Surgical Fine-Tuning of Frontier LLMs",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2611.32064",
+     "page": "https://arxiv.org/abs/2611.32064",
+     "topic": "LLM reasoning & test-time compute",
+     "hits": 1,
+     "score": 2.3398,
+     "added": "2026-11-25"
+    },
+    {
+     "added": "2026-11-25",
+     "hits": 2,
+     "id": "e2ee4ad335699ba8",
+     "item_ids": [
+      "e2ee4ad335699ba8"
+     ],
+     "kind": "article",
+     "page": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+     "score": 2.2021,
+     "section": "ai",
+     "source": "Google Research blog",
+     "title": "Verifiable Social Reasoning for LLM Assistants",
+     "topic": "LLM reasoning & test-time compute",
+     "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/"
+    },
+    {
+     "added": "2026-11-23",
+     "hits": 2,
+     "id": "arxiv:2611.27119",
+     "item_ids": [
+      "d7747a2908445518"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.27119",
+     "score": 1.7968,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "CTRL: Concurrent Training and Rollout for LLM Reinforcement Learning via GPU Co-Residency",
+     "topic": "LLM reasoning & test-time compute",
+     "url": "https://arxiv.org/pdf/2611.27119"
+    },
+    {
+     "added": "2026-11-23",
+     "hits": 3,
+     "id": "arxiv:2611.27317",
+     "item_ids": [
+      "5e8196d15fd3697e"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.27317",
+     "score": 1.5866,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Do Language Models Know Which Words Steer Their Reasoning?",
+     "topic": "LLM reasoning & test-time compute",
+     "url": "https://arxiv.org/pdf/2611.27317"
+    }
+   ],
+   "date": "2026-11-29",
+   "key": "ep:2026-11-29:llm-reasoning-test-time-compute-3-new-papers-1-mor",
+   "item_ids": [
+    "cd2fc0e9ed066858",
+    "e2ee4ad335699ba8",
+    "d7747a2908445518",
+    "5e8196d15fd3697e"
+   ]
+  }
+ ]
+}
