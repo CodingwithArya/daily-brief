@@ -1,0 +1,836 @@
+{
+ "ctx": {
+  "date_long": "Monday, November 30, 2026",
+  "weekday": "Monday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-11-30 20:10:35+00:00",
+      "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 1.4268,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "b7f685edd14b354e"
+     },
+     {
+      "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-11-30 15:01:00+00:00",
+      "summary": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "12h ago"
+      },
+      "score": 1.2456,
+      "why": "",
+      "also_sections": [],
+      "ago": "12h ago",
+      "id": "52c4dd23beaee77c"
+     },
+     {
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-01 03:34:54+00:00",
+      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0901,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "c557528e102c344c"
+     },
+     {
+      "title": "Australian state pauses Anthropic's big data centre application until 2027 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd2doUW9FZHY0WkFrQ1BkYUxraDlWbzJlOElUZUpPbUwwa3A2SWdOSUtfNzVlOFJETUlWX3pfRU1RalN1Vjdrdmo0VUs4dzhZMm9CM0FqX2RWbTI0N20xcmlZVWVvaklVVjRvdExzVEVyUnk0Q1F3c0hZMXoxZHZ3NkNLbHFyd043QUkxN1RSV2d2WHoxeUNfenNOQjlsR1VyRFVZem1JSnd1NTYxdGl5Z2lYaS1mVEVHc2pxYlRZT3R6QUJGY0RF?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-11-30 08:16:10+00:00",
+      "summary": "Australian state pauses Anthropic's big data centre application until 2027 \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.0693,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "ad81e20c649747a1"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Stripe acquires ArchAstro, a Seattle AI startup led by a former exec at the payments giant",
+      "url": "https://www.geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-01 00:53:57+00:00",
+      "summary": "The startup, which emerged from stealth in June with $6.2 million and backing from top Stripe execs, built AI tools that help software teams review and ship code written by coding agents. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 2.8045,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "00e51d75462c8395"
+     },
+     {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-11-30 22:55:32+00:00",
+      "summary": "383 points \u00b7 240 comments on HN",
+      "duration_min": null,
+      "popularity": 383.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50707834",
+       "ago": "4h ago"
+      },
+      "score": 2.058,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "cca000f6b00f20ea"
+     },
+     {
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-11-30 12:24:47+00:00",
+      "summary": "829 points \u00b7 415 comments on HN",
+      "duration_min": null,
+      "popularity": 829.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50698903",
+       "ago": "15h ago"
+      },
+      "score": 2.011,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "9527fb677aa5b88f"
+     },
+     {
+      "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets",
+      "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-11-30 08:04:34+00:00",
+      "summary": "Amazon Web Services is launching its own AI-native documents, spreadsheets and slides inside AWS Quick, where people and AI agents work in the same file. Quick Docs comes out in preview in December, followed by Quick Sheets and Quick Slides in January. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.8225,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "554738758c2f8dbd"
+     },
+     {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-11-30 20:13:36+00:00",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 1.397,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "75b8ecfe3cd0ba82"
+     },
+     {
+      "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-11-30 23:06:28+00:00",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 1.1385,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "aee7a0c119df9bdc"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open | Ai2 - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95UWt6bmJLTjR0THFhQXAzaWtfSzZ5dHdKSklXLXdfbTk0LURwTmtNMlN1YmhXeUVHaE96Zlp6QjV0cldPM2Fv?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-11-30 17:49:06+00:00",
+      "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open | Ai2 \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 3.3676,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "d29e7781a9cac870"
+     },
+     {
+      "title": "One week, four new tools to help researchers study and build AI - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FQnZqVGR5SzBkTnRyWk5KT2dXMGlpbFExQVNpOWRuNmxJVS11LVpnQ1IxZFdHZ2RUelJPT0dGQ2MwQlpReUVVdjNZMWt4RDZpSkNR?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-11-30 17:49:07+00:00",
+      "summary": "One week, four new tools to help researchers study and build AI \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 2.4696,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "308b8b76a73e19c0"
+     },
+     {
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-11-30 19:57:27+00:00",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic ,\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 1.8435,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "db581b8852cf9a62"
+     },
+     {
+      "title": "Finding and fixing an 18-year-old vulnerability in server firmware - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-11-30 17:22:46+00:00",
+      "summary": "Finding and fixing an 18-year-old vulnerability in server firmware \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 1.5873,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "86dc2f4d8b57c1d2"
+     },
+     {
+      "title": "My recent talks on the state of post-training & open models",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "source": "Interconnects (Nathan Lambert",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-11-30 14:15:28+00:00",
+      "summary": "Some things I\u2019ve spent a lot of time on in the last few months.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "13h ago"
+      },
+      "score": 1.1884,
+      "why": "",
+      "also_sections": [],
+      "ago": "13h ago",
+      "id": "fc5f805c35b9ff79"
+     },
+     {
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-11-30 22:02:40+00:00",
+      "summary": "November 30, 2026 \u2014 What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.058,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "022ac7a78f7e051c"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Efficient and Reliable Sound Bubble Extraction for Hearables",
+      "url": "https://arxiv.org/abs/2611.38867",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-11-28 14:36:31+00:00",
+      "summary": "In multi-talker conditions, listeners have limited ability to attend to speakers based on distance. Recent hearable devices with sound bubble can preserve speech inside a user-specified spatial radius while suppressing speech outside. However, these systems have high computational cost and can mistakenly suppress speech inside the selected radius\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.38867",
+       "arxiv_id": "2611.38867",
+       "authors": "Shulin He, Tongtao Ling, Pengjie Shen, Yuxuan Ma et al.",
+       "ago": "2d ago"
+      },
+      "score": 2.8846,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "58811ee74124ff84"
+     },
+     {
+      "title": "Perturbation-Informed Deep Control Filter Generation for Active Noise Control in Hearables",
+      "url": "https://arxiv.org/abs/2611.38537",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-11-28 05:15:50+00:00",
+      "summary": "Active noise control (ANC) hearables, such as headphones and earphones, operate under diverse acoustic conditions where noise spectra vary and acoustic paths are influenced by source direction, wearing conditions, and individual ear anatomy. Adaptive ANC can track these variations but requires iterative convergence. Existing learning-based\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.38537",
+       "arxiv_id": "2611.38537",
+       "authors": "Boxiang Wang, Zhengding Luo, Dongyuan Shi, Junwei Ji et al.",
+       "ago": "2d ago"
+      },
+      "score": 2.7521,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "eaa311c92517dc72"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "Airbnb\u2019s Same-Day Bug Fix Pipeline for Prod LLMs",
+      "url": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-11-30 16:30:57+00:00",
+      "summary": "In this article, we\u2019ll look at how the Airbnb engineering team built such a solution.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 2.0035,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "2d89a39c99c5d384"
+     },
+     {
+      "title": "Presage: Server-Aware Configuration and Predictive Scheduling for LLM Agent Serving",
+      "url": "https://arxiv.org/abs/2611.36851",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-11-27 03:44:56+00:00",
+      "summary": "LLM agents execute queries as workflows of dependent inference and tool stages, with different agent and model choices yielding different answer quality and resource demands. The latency of a configuration changes with server load and model residency, while uncertain stage durations and stage dependencies obscure which agents will finish soon and\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.36851",
+       "arxiv_id": "2611.36851",
+       "authors": "Botao Zhu, Xiaoyi Fan, Yifei Zhu",
+       "ago": "4d ago"
+      },
+      "score": 1.5899,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "87e8f446421d37c0"
+     },
+     {
+      "title": "Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving",
+      "url": "https://arxiv.org/abs/2611.36233",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-11-26 15:23:43+00:00",
+      "summary": "In tool-interleaved large language model (LLM) serving, workflows alternate inference with external tool execution. Delays across dependent calls accumulate in end-to-end job completion time (JCT). Retaining key-value (KV) state during tool waits can avoid recomputing earlier context, but occupies GPU memory that other workflows need to proceed.\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.36233",
+       "arxiv_id": "2611.36233",
+       "authors": "Longji Yao, Xuan Mo, Jialun Li, Weigang Wu",
+       "ago": "4d ago"
+      },
+      "score": 1.512,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "67cd4e05c0958769"
+     },
+     {
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-01 01:04:14+00:00",
+      "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 1.3739,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "ca5d3e830d7812c0"
+     },
+     {
+      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-11-30 17:01:05+00:00",
+      "summary": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It\u2019s only one dimension of improving an image. Each pixel also needs\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 1.0236,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "3a45bd27d1751efd"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "376 | Sergiu Pasca on What We Can Learn from Artificial Brain Organoids",
+      "url": "https://preposterousuniverse.com/podcast/2026/11/30/376-sergiu-pasca-on-what-we-can-learn-from-artificial-brain-organoids/",
+      "source": "Sean Carroll's Mindscape",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-11-30 12:22:00+00:00",
+      "summary": "With eighty-six billion neurons, the human brain is a system of intimidating complexity. To better understand it, one natural strategy is to build up something like it, piece by piece. An \"organoid\" is an artificial organ, outside the body, developed from stem cells. Sergiu Pa\u015fca, a leading\u2026",
+      "duration_min": 75,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/1d1ac211-8392-45fe-82db-99fa7f77076e/sergiu_pasca.mp3?dest-id=5264190",
+       "ago": "15h ago"
+      },
+      "score": 0.7225,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "f9d854c9342e946a"
+     },
+     {
+      "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+      "url": "https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill",
+      "source": "Huberman Lab",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-11-30 09:00:00+00:00",
+      "summary": "Dr. Larry Cahill, PhD, is a Professor of Neurobiology and Behavior at the University of California, Irvine, and an expert on male versus female differences in memory formation and recall and on the roles that stress and hormones play in those differences. We discuss how men and women remember the\u2026",
+      "duration_min": 127,
+      "popularity": 0.0,
+      "weight": 0.7,
+      "extra": {
+       "audio": "https://traffic.megaphone.fm/SCIM9138229130.mp3",
+       "ago": "18h ago"
+      },
+      "score": 0.6188,
+      "why": "",
+      "also_sections": [],
+      "ago": "18h ago",
+      "id": "092033c84981118b"
+     },
+     {
+      "title": "Congress' Busy Week Ahead, Conservatives Win Spain Election, Record Holiday Spending",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6057832/congress-busy-week-ahead-conservatives-win-spain-election-record-holiday-spending",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-11-30 10:44:53+00:00",
+      "summary": "Congress returns from Thanksgiving with less than two weeks to avoid a government shutdown, as lawmakers also weigh new restrictions on stock trading by elected officials and prepare to question Nvidia CEO Jensen Huang over national security concerns. Spain\u2019s conservative People\u2019s Party won\u2026",
+      "duration_min": 14,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/b46fb749-0710-46f4-bec9-9e5cb9ceca8d/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=b46fb749-0710-46f4-bec9-9e5cb9ceca8d&feed=HMwRVgVt&t=podcast&e=nx-s1-6057832&p=510318&d=829&size=13270667",
+       "ago": "17h ago"
+      },
+      "score": 0.5636,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "afcbb05f789bee19"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "The biggest launch in gaming history has one major flaw...",
+      "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
+      "source": "Fireship",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-11-30 20:34:51+00:00",
+      "summary": "Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/ GTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive in. Want\u2026",
+      "duration_min": null,
+      "popularity": 559.499,
+      "weight": 1.2,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/Me_NU5PI8Vk/hqdefault.jpg",
+       "ago": "7h ago"
+      },
+      "score": 1.562,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "b26a9decd488d369"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-11-30:hearables-on-device-audio-ai-3-new-papers-1-more",
+    "label": "Topic episode \u00b7 Hearables & on-device audio AI",
+    "title": "Hearables & on-device audio AI: 3 new papers + 1 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "Efficient and Reliable Sound Bubble Extraction for Hearables",
+      "url": "https://arxiv.org/abs/2611.38867",
+      "kind": "paper"
+     },
+     {
+      "title": "Perturbation-Informed Deep Control Filter Generation for Active Noise Control in Hearables",
+      "url": "https://arxiv.org/abs/2611.38537",
+      "kind": "paper"
+     },
+     {
+      "title": "Nothing\u2019s ANC-equipped earbuds are on sale for less than $20 for Black Friday",
+      "url": "https://www.theverge.com/gadgets/1041717/nothing-cmf-buds-2a-earbuds-black-friday-2026-deal-sale",
+      "kind": "article"
+     },
+     {
+      "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
+      "url": "https://arxiv.org/abs/2611.36734",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-11-30:on-device-efficient-ml-4-new-papers",
+    "label": "Topic episode \u00b7 On-device & efficient ML",
+    "title": "On-device & efficient ML: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "HiCal: Offline Calibration for Hierarchical Scale Encoding in Accurate HiF4 Quantization",
+      "url": "https://arxiv.org/abs/2611.32624",
+      "kind": "paper"
+     },
+     {
+      "title": "Quantizing Diffusion LLMs under Parallel Decoding: Commitment Risk and the Parallelism Tax",
+      "url": "https://arxiv.org/abs/2611.30587",
+      "kind": "paper"
+     },
+     {
+      "title": "MobileGrail: Learning Compact Guardrails for On-Device deployable Mobile GUI Agent Safety",
+      "url": "https://arxiv.org/abs/2611.29847",
+      "kind": "paper"
+     },
+     {
+      "title": "NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding",
+      "url": "https://arxiv.org/abs/2611.39201",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 27,
+  "read_min": 69,
+  "listen_min": 231,
+  "generated": "7:51 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "Hearables & on-device audio AI",
+   "title": "Hearables & on-device audio AI: 3 new papers + 1 more",
+   "sources": [
+    {
+     "id": "arxiv:2611.38867",
+     "item_ids": [
+      "58811ee74124ff84"
+     ],
+     "title": "Efficient and Reliable Sound Bubble Extraction for Hearables",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2611.38867",
+     "page": "https://arxiv.org/abs/2611.38867",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 2.8846,
+     "added": "2026-11-30"
+    },
+    {
+     "id": "arxiv:2611.38537",
+     "item_ids": [
+      "eaa311c92517dc72"
+     ],
+     "title": "Perturbation-Informed Deep Control Filter Generation for Active Noise Control in Hearables",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2611.38537",
+     "page": "https://arxiv.org/abs/2611.38537",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 2.7521,
+     "added": "2026-11-30"
+    },
+    {
+     "added": "2026-11-27",
+     "hits": 2,
+     "id": "79cb4c669107ae2a",
+     "item_ids": [
+      "79cb4c669107ae2a"
+     ],
+     "kind": "article",
+     "page": "https://www.theverge.com/gadgets/1041717/nothing-cmf-buds-2a-earbuds-black-friday-2026-deal-sale",
+     "score": 1.6028,
+     "section": "tech",
+     "source": "The Verge",
+     "title": "Nothing\u2019s ANC-equipped earbuds are on sale for less than $20 for Black Friday",
+     "topic": "Hearables & on-device audio AI",
+     "url": "https://www.theverge.com/gadgets/1041717/nothing-cmf-buds-2a-earbuds-black-friday-2026-deal-sale"
+    },
+    {
+     "id": "arxiv:2611.36734",
+     "item_ids": [
+      "b45db5d05ad39f46"
+     ],
+     "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2611.36734",
+     "page": "https://arxiv.org/abs/2611.36734",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 1,
+     "score": 0.8109,
+     "added": "2026-11-30"
+    }
+   ],
+   "date": "2026-11-30",
+   "key": "ep:2026-11-30:hearables-on-device-audio-ai-3-new-papers-1-more",
+   "item_ids": [
+    "58811ee74124ff84",
+    "eaa311c92517dc72",
+    "79cb4c669107ae2a",
+    "b45db5d05ad39f46"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "On-device & efficient ML",
+   "title": "On-device & efficient ML: 4 new papers",
+   "sources": [
+    {
+     "added": "2026-11-25",
+     "hits": 2,
+     "id": "arxiv:2611.32624",
+     "item_ids": [
+      "4f05ad1a9c75ad71"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.32624",
+     "score": 2.4366,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "HiCal: Offline Calibration for Hierarchical Scale Encoding in Accurate HiF4 Quantization",
+     "topic": "On-device & efficient ML",
+     "url": "https://arxiv.org/pdf/2611.32624"
+    },
+    {
+     "added": "2026-11-24",
+     "hits": 2,
+     "id": "arxiv:2611.30587",
+     "item_ids": [
+      "f7f4fe765edf8fa4"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.30587",
+     "score": 2.4104,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Quantizing Diffusion LLMs under Parallel Decoding: Commitment Risk and the Parallelism Tax",
+     "topic": "On-device & efficient ML",
+     "url": "https://arxiv.org/pdf/2611.30587"
+    },
+    {
+     "added": "2026-11-24",
+     "hits": 4,
+     "id": "arxiv:2611.29847",
+     "item_ids": [
+      "113c94fa163bd3d5"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.29847",
+     "score": 2.2468,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "MobileGrail: Learning Compact Guardrails for On-Device deployable Mobile GUI Agent Safety",
+     "topic": "On-device & efficient ML",
+     "url": "https://arxiv.org/pdf/2611.29847"
+    },
+    {
+     "id": "arxiv:2611.39201",
+     "item_ids": [
+      "fd04414f31b7bda3"
+     ],
+     "title": "NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2611.39201",
+     "page": "https://arxiv.org/abs/2611.39201",
+     "topic": "On-device & efficient ML",
+     "hits": 2,
+     "score": 2.2002,
+     "added": "2026-11-30"
+    }
+   ],
+   "date": "2026-11-30",
+   "key": "ep:2026-11-30:on-device-efficient-ml-4-new-papers",
+   "item_ids": [
+    "4f05ad1a9c75ad71",
+    "f7f4fe765edf8fa4",
+    "113c94fa163bd3d5",
+    "fd04414f31b7bda3"
+   ]
+  }
+ ]
+}
