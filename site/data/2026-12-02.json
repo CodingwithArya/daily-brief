@@ -1,0 +1,782 @@
+{
+ "ctx": {
+  "date_long": "Wednesday, December 2, 2026",
+  "weekday": "Wednesday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-02 11:26:40+00:00",
+      "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0872,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "210321bc33341ab8"
+     },
+     {
+      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-02 11:20:30+00:00",
+      "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0836,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "23d33b42497f7f45"
+     },
+     {
+      "title": "Devyani in talks to buy indirect stake in Malaysian KFC, Pizza Hut operator, Reuters reports - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HaWJMRm9NU1RYa2tWZzdONGxRVkFrZDl2ZDgydnExS2VEMHgtdjhFU0JkMVVDaHlydlpPb2tIUGJadERYUUFxUHRRQ2VnNGN0eVE?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-02 11:12:58+00:00",
+      "summary": "Devyani in talks to buy indirect stake in Malaysian KFC, Pizza Hut operator, Reuters reports \u00a0\u00a0 Digg",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 0.9811,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "651bcb1c13e5fc7c"
+     },
+     {
+      "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-02 10:22:26+00:00",
+      "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 0.9551,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "419aec6fd7dd1efc"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "With \u2018Greenlight,\u2019 AWS is using math to keep AI agents from going rogue",
+      "url": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-01 17:06:43+00:00",
+      "summary": "AWS released a preview of Greenlight, which uses a branch of math called automated reasoning to check whether AI agents can break their rules, and blocks them if they try. AWS is also expanding its Continuum security service to find agents across a company's systems. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "18h ago"
+      },
+      "score": 1.8642,
+      "why": "",
+      "also_sections": [],
+      "ago": "18h ago",
+      "id": "00b2871e49fdd021"
+     },
+     {
+      "title": "Amazon\u2019s DuckDB bet takes shape as AWS rebuilds Athena data service around the popular database",
+      "url": "https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-01 16:45:05+00:00",
+      "summary": "AWS unveiled a preview of Amazon Athena powered by DuckDB, the popular open-source database whose creators joined AWS through the DuckLabs acquisition. A new add-on, DuckDB Scales, lets Athena split large queries across many computers. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.8501,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "67f2d04731916a98"
+     },
+     {
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-01 15:41:50+00:00",
+      "summary": "476 points \u00b7 351 comments on HN",
+      "duration_min": null,
+      "popularity": 476.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50716345",
+       "ago": "20h ago"
+      },
+      "score": 1.5481,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "d8c1c57edd927f6a"
+     },
+     {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-01 17:52:30+00:00",
+      "summary": "1535 points \u00b7 605 comments on HN",
+      "duration_min": null,
+      "popularity": 1535.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50718402",
+       "ago": "17h ago"
+      },
+      "score": 1.4442,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "982c31265ae3000c"
+     },
+     {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-01 19:17:08+00:00",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 0.9138,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "cdef79e1a209bba9"
+     },
+     {
+      "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-01 21:07:43+00:00",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "14h ago"
+      },
+      "score": 0.715,
+      "why": "",
+      "also_sections": [],
+      "ago": "14h ago",
+      "id": "5e53e110c5966edd"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments | Ai2 - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKdmxhWWFjUjlMNVJNaldBbGpsUHctLWN0dGYxZnhrNXg1TW5OUnFXMlpmSU9WLUlFcEx0aTJHS2NaYk5hbC1iSQ?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-01 16:24:08+00:00",
+      "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments | Ai2 \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 3.1718,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "b968b5b006655aeb"
+     },
+     {
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-02 00:02:51+00:00",
+      "summary": "December 1, 2026 \u2014 Amazon, the open frontier lab?",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 1.4246,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "43877257e4a7774b"
+     },
+     {
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-01 23:08:10+00:00",
+      "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "12h ago"
+      },
+      "score": 1.2648,
+      "why": "",
+      "also_sections": [],
+      "ago": "12h ago",
+      "id": "73e7a3b65b8764ba"
+     },
+     {
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-01 21:53:09+00:00",
+      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "13h ago"
+      },
+      "score": 1.0515,
+      "why": "",
+      "also_sections": [],
+      "ago": "13h ago",
+      "id": "f886a32ac1630bb4"
+     },
+     {
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier \u2014 Melvin Johnson & Omar Sanseviero",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-01 20:18:12+00:00",
+      "summary": "Google DeepMind\u2019s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "15h ago"
+      },
+      "score": 0.9934,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "8b8a419f005fcc4b"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
+      "url": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-01 16:30:38+00:00",
+      "summary": "In this article, we\u2019ll try to understand the design behind this approach.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.9044,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "bbd0a27e75c372d3"
+     },
+     {
+      "title": "Inside Ramp's AI Transformation",
+      "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "source": "The Pragmatic Engineer",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-01 16:17:11+00:00",
+      "summary": "Overview of seven key decisions that turned a finance company \u201cAI-native\u201d within two years. Could it be a blueprint for success in the AI era? Deepdive",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.2326,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "33b211b9deed5e33"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Uber\u2019s Approach to Running a Software Factory",
+      "url": "https://softwareengineeringdaily.com/podcasts/ubers-approach-to-running-a-software-factory/",
+      "source": "Software Engineering Daily",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-01 10:00:00+00:00",
+      "summary": "The tech industry is actively working out the best way to organize around agents to speed up software development. It\u2019s a challenging problem because agentic coding produces code far faster than classical SDLC practices were built to handle, and that mismatch creates friction at nearly every\u2026",
+      "duration_min": 74,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "audio": "https://media.transistor.fm/43f6c305/4a0bf228.mp3",
+       "ago": "25h ago"
+      },
+      "score": 1.6501,
+      "why": "",
+      "also_sections": [],
+      "ago": "25h ago",
+      "id": "058c4e4db1ccecfe"
+     },
+     {
+      "title": "#506 \u2013 Threat of Superintelligent AI and the Future of Human Civilization",
+      "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+      "source": "Lex Fridman Podcast",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-01 22:43:29+00:00",
+      "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening \u2764 Check out our sponsors:\u2026",
+      "duration_min": 228,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3",
+       "ago": "13h ago"
+      },
+      "score": 1.0089,
+      "why": "",
+      "also_sections": [],
+      "ago": "13h ago",
+      "id": "cfc5d84749783a21"
+     },
+     {
+      "title": "Brianna Dawson Spent $35,000 On Business Coaching: Was It Worth It?",
+      "url": "https://rss.com/podcasts/no-prior-auth/3341534",
+      "source": "No Priors",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-01 22:00:00+00:00",
+      "summary": "Got something to say to this podcast? Send a voicemail, and you might hear yourself on the next episode! Brianna Dawson says the numbers most psych NPs keep private: what her practice cost to launch (about $6\u20138K), what she\u2019s invested in coaching and courses since (roughly $50K, her tally), what\u2026",
+      "duration_min": 43,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "audio": "https://content.rss.com/episodes/381987/3341534/no-prior-auth/2026_11_21_20_28_15_7b54d203-0640-4002-9703-087696f97133.mp3",
+       "ago": "13h ago"
+      },
+      "score": 0.9463,
+      "why": "",
+      "also_sections": [],
+      "ago": "13h ago",
+      "id": "e19720b8730b00f3"
+     },
+     {
+      "title": "Nvidia CEO Jensen Huang's Testimony, California Storm, Warren Buffet Remembered",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061672/nvidia-ceo-jensen-huangs-testimony-california-storm-warren-buffet-remembered",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-02 10:59:26+00:00",
+      "summary": "Nvidia CEO Jensen Huang faced nearly twelve hours of questioning on Capitol Hill, as lawmakers signal their national security investigation could extend to members of the Trump administration. One person is presumed dead and dozens have been rescued after a slow-moving storm triggered widespread\u2026",
+      "duration_min": 13,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/dc0357f0-db57-4417-8eac-26d443908362/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=dc0357f0-db57-4417-8eac-26d443908362&feed=HMwRVgVt&t=podcast&e=nx-s1-6061672&p=510318&d=765&size=12256280",
+       "ago": "just now"
+      },
+      "score": 0.8766,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "81c673d6977e933c"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "DeepMind Just Showed Us What AI Was Made For",
+      "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+      "source": "Two Minute Papers",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-02 09:36:15+00:00",
+      "summary": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers \ud83d\udcdd The WeatherNext 3 paper is available here: https://deepmind.google/science/weathernext/ \ud83d\ude4f We would like to thank our generous Patreon supporters who make Two\u2026",
+      "duration_min": null,
+      "popularity": 8.942,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/qDpU-JsDfz4/hqdefault.jpg",
+       "ago": "2h ago"
+      },
+      "score": 1.6313,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "73334a09e24f5b45"
+     },
+     {
+      "title": "Something Is Very Wrong Inside Neptune",
+      "url": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
+      "source": "Kurzgesagt",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-01 15:11:25+00:00",
+      "summary": "Avoid your blindspots and get every side of every story at https://ground.news/nutshell. Subscribe for 40% off unlimited access. The LIMITED EDITION Celestial Triplets Pin Set just dropped on the kurzgesagt shop: https://shop.kgs.link/Triplets \u2728\u2026",
+      "duration_min": null,
+      "popularity": 3241.916,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
+       "ago": "20h ago"
+      },
+      "score": 1.4744,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "45f03c44a907fd39"
+     },
+     {
+      "title": "Why Are There Government Shutdowns?: Crash Course US Government #9",
+      "url": "https://www.youtube.com/watch?v=Sg0cEn2-EzQ",
+      "source": "CrashCourse",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-01 17:00:14+00:00",
+      "summary": "Why can\u2019t Congress get anything done? In this episode of Big Questions on U.S. Government, we\u2019ll look at why gridlock happens. We\u2019ll consider if the problem comes from how Congress is designed, and how much is magnified by polarization corrupting\u2026",
+      "duration_min": null,
+      "popularity": 49.01,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/Sg0cEn2-EzQ/hqdefault.jpg",
+       "ago": "18h ago"
+      },
+      "score": 1.1306,
+      "why": "",
+      "also_sections": [],
+      "ago": "18h ago",
+      "id": "cc7e6e214270503e"
+     },
+     {
+      "title": "Kids React to a Poop Scientist | Actually Possible | TED",
+      "url": "https://www.youtube.com/watch?v=up3yGEnyI1Q",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-01 16:00:08+00:00",
+      "summary": "Who better to imagine the future with than the kids who will inherit it? Ecologist and \u201cpoop scientist\u201d Ludmila Rattis teams up with two curious kids to get the scoop on poop, revealing how the stuff we call waste is actually what keeps life on\u2026",
+      "duration_min": null,
+      "popularity": 43.762,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/up3yGEnyI1Q/hqdefault.jpg",
+       "ago": "19h ago"
+      },
+      "score": 0.9549,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "49c13a10f5ee45d4"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-02:wireless-acoustic-sensing-4-new-papers",
+    "label": "Topic episode \u00b7 Wireless & acoustic sensing",
+    "title": "Wireless & acoustic sensing: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "DBFM: Dual-Band Flow Matching for ECG Super-Resolution",
+      "url": "https://arxiv.org/abs/2611.32375",
+      "kind": "paper"
+     },
+     {
+      "title": "When Should a Wearable Camera Record? EEG-Guided Context Capture Driven by a Sustained Brain State",
+      "url": "https://arxiv.org/abs/2611.36522",
+      "kind": "paper"
+     },
+     {
+      "title": "HandContextLLM: Task-Aware Evidence Selection for Continuous Hand-Task Understanding and Forecasting",
+      "url": "https://arxiv.org/abs/2611.36854",
+      "kind": "paper"
+     },
+     {
+      "title": "Is 4 Bits Enough for EEG Sleep Staging? A Subject-Level Benchmark of MXFP4, NVFP4 and FP8",
+      "url": "https://arxiv.org/abs/2611.31436",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-02:ai-agents-tool-use-2-new-papers-2-more",
+    "label": "Topic episode \u00b7 AI agents & tool use",
+    "title": "AI agents & tool use: 2 new papers + 2 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments | Ai2 - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKdmxhWWFjUjlMNVJNaldBbGpsUHctLWN0dGYxZnhrNXg1TW5OUnFXMlpmSU9WLUlFcEx0aTJHS2NaYk5hbC1iSQ?oc=5",
+      "kind": "article"
+     },
+     {
+      "title": "Stripe acquires ArchAstro, a Seattle AI startup led by a former exec at the payments giant",
+      "url": "https://www.geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant/",
+      "kind": "article"
+     },
+     {
+      "title": "Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking",
+      "url": "https://arxiv.org/abs/2611.36629",
+      "kind": "paper"
+     },
+     {
+      "title": "Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications",
+      "url": "https://arxiv.org/abs/2611.37505",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 25,
+  "read_min": 51,
+  "listen_min": 418,
+  "generated": "3:48 AM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "Wireless & acoustic sensing",
+   "title": "Wireless & acoustic sensing: 4 new papers",
+   "sources": [
+    {
+     "added": "2026-11-25",
+     "hits": 1,
+     "id": "arxiv:2611.32375",
+     "item_ids": [
+      "9ed3d764a3dabb6d"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.32375",
+     "score": 2.2967,
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "title": "DBFM: Dual-Band Flow Matching for ECG Super-Resolution",
+     "topic": "Wireless & acoustic sensing",
+     "url": "https://arxiv.org/pdf/2611.32375"
+    },
+    {
+     "added": "2026-11-30",
+     "hits": 2,
+     "id": "arxiv:2611.36522",
+     "item_ids": [
+      "bd76743712b73692"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.36522",
+     "score": 1.9953,
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "title": "When Should a Wearable Camera Record? EEG-Guided Context Capture Driven by a Sustained Brain State",
+     "topic": "Wireless & acoustic sensing",
+     "url": "https://arxiv.org/pdf/2611.36522"
+    },
+    {
+     "added": "2026-11-30",
+     "hits": 1,
+     "id": "arxiv:2611.36854",
+     "item_ids": [
+      "b3ee57b936bd324b"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.36854",
+     "score": 1.8846,
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "title": "HandContextLLM: Task-Aware Evidence Selection for Continuous Hand-Task Understanding and Forecasting",
+     "topic": "Wireless & acoustic sensing",
+     "url": "https://arxiv.org/pdf/2611.36854"
+    },
+    {
+     "added": "2026-11-25",
+     "hits": 1,
+     "id": "arxiv:2611.31436",
+     "item_ids": [
+      "effede12d55d28ce"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.31436",
+     "score": 1.6083,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Is 4 Bits Enough for EEG Sleep Staging? A Subject-Level Benchmark of MXFP4, NVFP4 and FP8",
+     "topic": "Wireless & acoustic sensing",
+     "url": "https://arxiv.org/pdf/2611.31436"
+    }
+   ],
+   "date": "2026-12-02",
+   "key": "ep:2026-12-02:wireless-acoustic-sensing-4-new-papers",
+   "item_ids": [
+    "9ed3d764a3dabb6d",
+    "bd76743712b73692",
+    "b3ee57b936bd324b",
+    "effede12d55d28ce"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "AI agents & tool use",
+   "title": "AI agents & tool use: 2 new papers + 2 more",
+   "sources": [
+    {
+     "id": "b968b5b006655aeb",
+     "item_ids": [
+      "b968b5b006655aeb"
+     ],
+     "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments | Ai2 - Allen Institute for Artificial Intelligence",
+     "kind": "article",
+     "section": "ai",
+     "source": "AI2 blog",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKdmxhWWFjUjlMNVJNaldBbGpsUHctLWN0dGYxZnhrNXg1TW5OUnFXMlpmSU9WLUlFcEx0aTJHS2NaYk5hbC1iSQ?oc=5",
+     "page": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKdmxhWWFjUjlMNVJNaldBbGpsUHctLWN0dGYxZnhrNXg1TW5OUnFXMlpmSU9WLUlFcEx0aTJHS2NaYk5hbC1iSQ?oc=5",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 3.1718,
+     "added": "2026-12-02"
+    },
+    {
+     "id": "00e51d75462c8395",
+     "item_ids": [
+      "00e51d75462c8395"
+     ],
+     "title": "Stripe acquires ArchAstro, a Seattle AI startup led by a former exec at the payments giant",
+     "kind": "article",
+     "section": "tech",
+     "source": "GeekWire",
+     "url": "https://www.geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant/",
+     "page": "https://www.geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant/",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 2.8045,
+     "added": "2026-11-30"
+    },
+    {
+     "added": "2026-11-30",
+     "hits": 2,
+     "id": "arxiv:2611.36629",
+     "item_ids": [
+      "2bd8ee85ac87fefd"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.36629",
+     "score": 2.3784,
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "title": "Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking",
+     "topic": "AI agents & tool use",
+     "url": "https://arxiv.org/pdf/2611.36629"
+    },
+    {
+     "added": "2026-11-30",
+     "hits": 4,
+     "id": "arxiv:2611.37505",
+     "item_ids": [
+      "46455ab7383a5e17"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.37505",
+     "score": 1.7755,
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "title": "Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications",
+     "topic": "AI agents & tool use",
+     "url": "https://arxiv.org/pdf/2611.37505"
+    }
+   ],
+   "date": "2026-12-02",
+   "key": "ep:2026-12-02:ai-agents-tool-use-2-new-papers-2-more",
+   "item_ids": [
+    "b968b5b006655aeb",
+    "00e51d75462c8395",
+    "2bd8ee85ac87fefd",
+    "46455ab7383a5e17"
+   ]
+  }
+ ]
+}
