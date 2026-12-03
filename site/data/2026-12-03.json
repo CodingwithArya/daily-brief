@@ -1,0 +1,889 @@
+{
+ "ctx": {
+  "date_long": "Thursday, December 3, 2026",
+  "weekday": "Thursday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-03 15:24:11+00:00",
+      "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.7721,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "69be80e069f95793"
+     },
+     {
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-02 20:42:41+00:00",
+      "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.1864,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "25832694682fe3cc"
+     },
+     {
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-03 15:17:53+00:00",
+      "summary": "Defenders of the Nobel Peace Prize believe J\u00f8rgen Watne Frydnes's departure could call into question the committee's independence.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0793,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "893f08f6f2faf765"
+     },
+     {
+      "title": "India's SpiceJet to operate no more than two flights on Thursday, source says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd1NKbFJTZlNkRHRGbWFkVmI4WWdOSjdaOHRKOFVJTUVFSjRoazVDVzRjV05PMjZSQ2oyT0MweVFENlNIVzgtTzNDbEhBaUlvNVBHQ0JjbkNkc3F0X0ZFVmpOMU1IZGZ3Vmp1ZFNZbWowWHNOMjZ5TXZ2aHFlaDZHdUczYy1LRE1rVktZQnM2Zk5NVjFUaVRFUExtWVZzNzNRWE5MVUt0eU4zcmt1M2Z0R19rWlAzMFlt?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-03 15:40:17+00:00",
+      "summary": "India's SpiceJet to operate no more than two flights on Thursday, source says \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 0.9931,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "58cdfb00c2222015"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "AWS brings Claude on-premises, racing Microsoft and Google for customers that can\u2019t use the cloud",
+      "url": "https://www.geekwire.com/2026/aws-brings-claude-on-premises-racing-microsoft-and-google-for-customers-that-cant-use-the-cloud/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-02 17:21:39+00:00",
+      "summary": "Amazon Web Services will run Anthropic's Claude AI models inside customers' own data centers, for banks, government agencies and others that must keep data on site. AWS also released a preview of Claude Managed Agents for Amazon Bedrock. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "22h ago"
+      },
+      "score": 2.0412,
+      "why": "",
+      "also_sections": [],
+      "ago": "22h ago",
+      "id": "d023a133e71fcf4e"
+     },
+     {
+      "title": "Amazon\u2019s Leo expansion in Seattle area aims to triple satellite output, even as hundreds wait to launch",
+      "url": "https://www.geekwire.com/2026/amazon-leo-triples-bet-satellites/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-03 00:57:34+00:00",
+      "summary": "Commercial service due to begin on a limited basis within weeks, and expanded facilities will build thousands of satellites for next-generation constellations. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "14h ago"
+      },
+      "score": 2.0272,
+      "why": "",
+      "also_sections": [],
+      "ago": "14h ago",
+      "id": "d6afc63d09d05c7d"
+     },
+     {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-02 20:28:54+00:00",
+      "summary": "807 points \u00b7 525 comments on HN",
+      "duration_min": null,
+      "popularity": 807.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50735572",
+       "ago": "19h ago"
+      },
+      "score": 1.8239,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "de23576704ff34f8"
+     },
+     {
+      "title": "I wish we\u2019d stop talking about how we\u2019re going to cure cancer",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-03 12:40:15+00:00",
+      "summary": "889 points \u00b7 438 comments on HN",
+      "duration_min": null,
+      "popularity": 889.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50744748",
+       "ago": "3h ago"
+      },
+      "score": 1.4228,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "1372fb104537e40b"
+     },
+     {
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-03 15:16:24+00:00",
+      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.1765,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "79ba6ee54a20a2fa"
+     },
+     {
+      "title": "Amazon just broke its own record for the largest launch contract in history",
+      "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-03 10:31:08+00:00",
+      "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 0.9487,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "4220ab6db23fc095"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning | Ai2 - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rTmNNVVBQSy1fbnhVTFJWX29rUGNqMS1PTkN1dTk1LTUzd2lvYUVGUEZYeFpXU2tjQ1J5V1VaMjJneXRrXzY0bHdn?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-02 16:40:13+00:00",
+      "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning | Ai2 \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "23h ago"
+      },
+      "score": 3.0973,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "7f7efdabac2f019d"
+     },
+     {
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FNndCdFRrYm1DNFZRRU1HUTFrTGI2YUs3c1FiQVBtcWxENlhvY3o5UnFBeW50eGJpMnVPWGNvWVlJNlRuWFY1YnRKYw?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-01 16:22:34+00:00",
+      "summary": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "1d ago"
+      },
+      "score": 2.6865,
+      "why": "",
+      "also_sections": [],
+      "ago": "1d ago",
+      "id": "a6f64d03a8775c60"
+     },
+     {
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-03 05:06:41+00:00",
+      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it\u2019s a big deal. No, we can\u2019t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. \u2014 Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 1.8961,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "ddca446dda758405"
+     },
+     {
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-03 06:03:43+00:00",
+      "summary": "December 2, 2026 \u2014 Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "9h ago"
+      },
+      "score": 1.8548,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "945a856223dbe30a"
+     },
+     {
+      "title": "\ud83d\udd2c Why LLMs May Get the Scientific Method Before They Get Biology \u2014 Sri Kosuri, Octant",
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-03 02:15:24+00:00",
+      "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "13h ago"
+      },
+      "score": 1.8097,
+      "why": "",
+      "also_sections": [],
+      "ago": "13h ago",
+      "id": "5c770522801698f6"
+     },
+     {
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "source": "Interconnects (Nathan Lambert",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-02 19:56:47+00:00",
+      "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.5981,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "ca736531097e2947"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "SGCT: Spherical GCN-Transformer for Acoustic Source Counting on Time series of Steered Response Functions",
+      "url": "https://arxiv.org/abs/2612.01279",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-01 08:43:48+00:00",
+      "summary": "Estimating the number of concurrent sound sources is a fundamental step for spatial audio processing, yet it remains challenging in highly reverberant environments. While recent deep learning methods utilize spherical microphone arrays, they predominantly rely on magnitude-only spatial power maps, discarding the phase information of the incident\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.01279",
+       "arxiv_id": "2612.01279",
+       "authors": "Bilal Onur Eskili, Huseyin Hacihabiboglu",
+       "ago": "2d ago"
+      },
+      "score": 3.2073,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "e17fbc6728b0fed1"
+     },
+     {
+      "title": "Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life",
+      "url": "https://arxiv.org/abs/2611.41402",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-11-30 15:29:35+00:00",
+      "summary": "Always-on wearable AI can support older adults' memory, but its continuous presence raises the question of when such support is worth its social and behavioral costs. We deployed Memoro 2, an always-on, audio-based AI memory agent, as a technology probe with 10 older adults aged 60 to 86 for 10 days in their own contexts. Memoro 2 supports memory\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.41402",
+       "arxiv_id": "2611.41402",
+       "authors": "Wazeer Zulfikar, Sally Ahmed, Manasi Vaidya, Samarth KJ et al.",
+       "ago": "3d ago"
+      },
+      "score": 3.1478,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "b579231f83c49fbe"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "How LLMs See a Picture",
+      "url": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-02 16:30:42+00:00",
+      "summary": "In this article, we\u2019ll look at how LLMs see a picture.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "23h ago"
+      },
+      "score": 1.8566,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "caea71644864d252"
+     },
+     {
+      "title": "How Ramp builds with AI",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "source": "The Pragmatic Engineer",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-02 16:56:36+00:00",
+      "summary": "Ramp\u2019s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "22h ago"
+      },
+      "score": 1.6892,
+      "why": "",
+      "also_sections": [],
+      "ago": "22h ago",
+      "id": "408e34ea7e7f5a65"
+     },
+     {
+      "title": "Feed the Hungriest Robot First, but Not All at Once: De-synchronising Uploads for Robot Fleets Sharing Wi-Fi and an Edge GPU",
+      "url": "https://arxiv.org/abs/2612.03963",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-02 15:00:02+00:00",
+      "summary": "Robot fleets that share an edge GPU must coordinate observation uploads with batched inference and buffered action execution. GPU batching can align the depletion times of robot action buffers, causing the next observations to be uploaded together. On a shared Wi-Fi channel, these bursts create correlated transfer delays that a fixed per-robot\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.03963",
+       "arxiv_id": "2612.03963",
+       "authors": "Yichiet Aun, Fan Li, Shengbang Zhou, Soung-Yue Liew",
+       "ago": "24h ago"
+      },
+      "score": 1.6861,
+      "why": "",
+      "also_sections": [],
+      "ago": "24h ago",
+      "id": "705808f624b7cdec"
+     },
+     {
+      "title": "HPC Navigator: A Researcher's App for Using Shared GPU Clusters with AI Agents",
+      "url": "https://arxiv.org/abs/2612.00960",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-01 04:50:07+00:00",
+      "summary": "Researchers without cluster expertise increasingly use AI agents to work on shared GPU clusters. An instruction file can teach an agent the cluster's rules, but cannot enforce them or show the researcher what the agent did. HPC Navigator is a researcher-facing application between agent and scheduler. It contains no AI: the agent interprets\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.00960",
+       "arxiv_id": "2612.00960",
+       "authors": "Sebastian Haan",
+       "ago": "2d ago"
+      },
+      "score": 1.6412,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "fb43a4eabb04feba"
+     },
+     {
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-03 12:13:29+00:00",
+      "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we\u2019ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 0.9757,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "81b772761ea6f931"
+     },
+     {
+      "title": "Varlock is joining Cloudflare",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-02 14:00:00+00:00",
+      "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "25h ago"
+      },
+      "score": 0.8464,
+      "why": "",
+      "also_sections": [],
+      "ago": "25h ago",
+      "id": "e23951d3f9719960"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Mobile App Security in the Age of AI Attacks",
+      "url": "https://softwareengineeringdaily.com/podcasts/mobile-app-security-in-the-age-of-ai-attacks/",
+      "source": "Software Engineering Daily",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-03 10:00:00+00:00",
+      "summary": "Although mobile apps are designed to run on specific devices, they almost inevitably end up running in environments their developers cannot control. Unlike code on a server, a published app can run on a rooted device or an emulator where an attacker is free to inspect it, tamper with it, and hook\u2026",
+      "duration_min": 39,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "audio": "https://media.transistor.fm/37e4175e/89567185.mp3",
+       "ago": "5h ago"
+      },
+      "score": 1.0011,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "a8c929ed7c9560a3"
+     },
+     {
+      "title": "SCOTUS AR-15 Bans, Sean Duffy On Capitol Hill, Nvidia CEO Public Hearing",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6063343/scotus-ar-15-bans-sean-duffy-on-capitol-hill-nvidia-ceo-public-hearing",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-03 11:11:50+00:00",
+      "summary": "The Supreme Court\u2019s conservative majority appeared skeptical of state bans on AR-15-style rifles as the justices weigh the constitutionality of laws restricting the weapons. Transportation Secretary Sean Duffy acknowledged shortcomings in the FAA\u2019s oversight of the contractor involved in last\u2026",
+      "duration_min": 12,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/c8a0d940-e056-432a-9593-ee089631ea1a/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=c8a0d940-e056-432a-9593-ee089631ea1a&feed=HMwRVgVt&t=podcast&e=nx-s1-6063343&p=510318&d=742&size=11876772",
+       "ago": "4h ago"
+      },
+      "score": 0.7777,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "15ea415018def09e"
+     },
+     {
+      "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+      "url": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
+      "source": "Huberman Lab",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-03 09:00:00+00:00",
+      "summary": "In this episode of Huberman Lab Essentials, my guest is Dr. Andy Galpin, PhD, Executive Director of the Human Performance Center at Parker University and an expert in exercise physiology and optimizing athletic performance. We discuss the science of endurance training and practical strategies to\u2026",
+      "duration_min": 38,
+      "popularity": 0.0,
+      "weight": 0.7,
+      "extra": {
+       "audio": "https://traffic.megaphone.fm/SCIM4573943508.mp3",
+       "ago": "6h ago"
+      },
+      "score": 0.6685,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "f989fa6c89fc4074"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "Claude's Cryptography AI: Things Got Out of Control",
+      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "source": "Two Minute Papers",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-03 09:52:34+00:00",
+      "summary": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers \ud83d\udcdd The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\u2026",
+      "duration_min": null,
+      "popularity": 26.812,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/rQktQuQajV0/hqdefault.jpg",
+       "ago": "6h ago"
+      },
+      "score": 2.0932,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "2fcff4c80f3e8119"
+     },
+     {
+      "title": "Did AI just crack the 49 year old math that secures the internet?",
+      "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
+      "source": "Fireship",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-02 19:53:19+00:00",
+      "summary": "See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&utm_medium=paid_video&utm_campaign=fireship_sponsorship&utm_content=video_description The internet spent last weekend convinced Anthropic\u2026",
+      "duration_min": null,
+      "popularity": 1108.773,
+      "weight": 1.2,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/_uakNjlJ718/hqdefault.jpg",
+       "ago": "19h ago"
+      },
+      "score": 1.5898,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "48223dd9cc86bc34"
+     },
+     {
+      "title": "This AI Company Is Ripping Us Off",
+      "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+      "source": "Kurzgesagt",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-03 15:00:01+00:00",
+      "summary": "Is AI Slop going to destroy kurzgesagt? Research, factchecking, human effort, creativity, love and time we continuously put into these videos help us improve with every new video we create. Having to learn from our mistakes and putting in extra\u2026",
+      "duration_min": null,
+      "popularity": 72.461,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
+       "ago": "just now"
+      },
+      "score": 1.2965,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "4c8d9d0c1fcbd1d0"
+     },
+     {
+      "title": "Mr. Amodei, tear down this wall",
+      "url": "https://www.youtube.com/watch?v=f-D4266zN_U",
+      "source": "Dwarkesh Patel",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-02 19:25:15+00:00",
+      "summary": "Read the essay here: https://www.dwarkesh.com/p/no-internal-external-gap (00:00:00) \u2013 Too dangerous for the public, too dangerous for RSI (00:04:02) \u2013 By default, the gap between the best internal and external models will increase (00:06:55) \u2013 The\u2026",
+      "duration_min": null,
+      "popularity": 184.569,
+      "weight": 0.9,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/f-D4266zN_U/hqdefault.jpg",
+       "ago": "20h ago"
+      },
+      "score": 1.2583,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "a1ddfe4906925957"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-03:scaling-laws-for-neural-language-models-then-now",
+    "label": "Classic paper 11/15 \u00b7 Training & scaling",
+    "title": "Scaling Laws for Neural Language Models \u2014 then & now",
+    "url": null,
+    "sources": [
+     {
+      "title": "Scaling Laws for Neural Language Models",
+      "url": "https://arxiv.org/pdf/2001.08361",
+      "kind": "paper"
+     },
+     {
+      "title": "SGCT: Spherical GCN-Transformer for Acoustic Source Counting on Time series of Steered Response Functions",
+      "url": "https://arxiv.org/abs/2612.01279",
+      "kind": "paper"
+     },
+     {
+      "title": "LoopD: Diffusion Drafting for Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.03418",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-03:on-device-efficient-ml-4-new-papers",
+    "label": "Topic episode \u00b7 On-device & efficient ML",
+    "title": "On-device & efficient ML: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+      "url": "https://arxiv.org/abs/2612.01891",
+      "kind": "paper"
+     },
+     {
+      "title": "EchoChat: An Intelligent Audio SoC Featuring an Ultra-Low Latency, Low-Power Keyword Spotting Accelerator",
+      "url": "https://arxiv.org/abs/2612.01391",
+      "kind": "paper"
+     },
+     {
+      "title": "Personalized and Efficient Speech Intelligence via Near-Sensor Hyperdimensional Computing",
+      "url": "https://arxiv.org/abs/2612.03244",
+      "kind": "paper"
+     },
+     {
+      "title": "AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection",
+      "url": "https://arxiv.org/abs/2612.01782",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 31,
+  "read_min": 72,
+  "listen_min": 149,
+  "generated": "7:53 AM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "classic",
+   "topic": "Training & scaling",
+   "title": "Scaling Laws for Neural Language Models \u2014 then & now",
+   "sources": [
+    {
+     "id": "classic:https://arxiv.org/pdf/2001.08361",
+     "title": "Scaling Laws for Neural Language Models",
+     "kind": "paper",
+     "url": "https://arxiv.org/pdf/2001.08361",
+     "page": "https://arxiv.org/pdf/2001.08361",
+     "source": "Classic \u00b7 MLE Systems"
+    },
+    {
+     "id": "arxiv:2612.01279",
+     "item_ids": [
+      "e17fbc6728b0fed1"
+     ],
+     "title": "SGCT: Spherical GCN-Transformer for Acoustic Source Counting on Time series of Steered Response Functions",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.01279",
+     "page": "https://arxiv.org/abs/2612.01279",
+     "topic": "Training & scaling",
+     "hits": 2,
+     "score": 3.2073,
+     "added": "2026-12-03"
+    },
+    {
+     "id": "arxiv:2612.03418",
+     "item_ids": [
+      "4140c26f07e7af2c"
+     ],
+     "title": "LoopD: Diffusion Drafting for Looped Language Models",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.03418",
+     "page": "https://arxiv.org/abs/2612.03418",
+     "topic": "Training & scaling",
+     "hits": 2,
+     "score": 2.4609,
+     "added": "2026-12-03"
+    }
+   ],
+   "date": "2026-12-03",
+   "key": "ep:2026-12-03:scaling-laws-for-neural-language-models-then-now",
+   "item_ids": [
+    "classic:https://arxiv.org/pdf/2001.08361",
+    "e17fbc6728b0fed1",
+    "4140c26f07e7af2c"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "On-device & efficient ML",
+   "title": "On-device & efficient ML: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.01891",
+     "item_ids": [
+      "15bc7d46f4b64ff9"
+     ],
+     "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.01891",
+     "page": "https://arxiv.org/abs/2612.01891",
+     "topic": "On-device & efficient ML",
+     "hits": 3,
+     "score": 3.0707,
+     "added": "2026-12-03"
+    },
+    {
+     "id": "arxiv:2612.01391",
+     "item_ids": [
+      "5360c5b519c3e7ef"
+     ],
+     "title": "EchoChat: An Intelligent Audio SoC Featuring an Ultra-Low Latency, Low-Power Keyword Spotting Accelerator",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.01391",
+     "page": "https://arxiv.org/abs/2612.01391",
+     "topic": "On-device & efficient ML",
+     "hits": 2,
+     "score": 2.9926,
+     "added": "2026-12-03"
+    },
+    {
+     "id": "arxiv:2612.03244",
+     "item_ids": [
+      "ad8e68fce46326f6"
+     ],
+     "title": "Personalized and Efficient Speech Intelligence via Near-Sensor Hyperdimensional Computing",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.03244",
+     "page": "https://arxiv.org/abs/2612.03244",
+     "topic": "On-device & efficient ML",
+     "hits": 3,
+     "score": 2.8447,
+     "added": "2026-12-03"
+    },
+    {
+     "id": "arxiv:2612.01782",
+     "item_ids": [
+      "14d10aad086f4f3a"
+     ],
+     "title": "AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.01782",
+     "page": "https://arxiv.org/abs/2612.01782",
+     "topic": "On-device & efficient ML",
+     "hits": 2,
+     "score": 2.2031,
+     "added": "2026-12-03"
+    }
+   ],
+   "date": "2026-12-03",
+   "key": "ep:2026-12-03:on-device-efficient-ml-4-new-papers",
+   "item_ids": [
+    "15bc7d46f4b64ff9",
+    "5360c5b519c3e7ef",
+    "ad8e68fce46326f6",
+    "14d10aad086f4f3a"
+   ]
+  }
+ ]
+}
