@@ -1,0 +1,835 @@
+{
+ "ctx": {
+  "date_long": "Friday, December 4, 2026",
+  "weekday": "Friday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-04 20:54:46+00:00",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.5117,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "31cc06f32d8369bd"
+     },
+     {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-04 18:19:52+00:00",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 1.3939,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "fdaf28e69d0028c8"
+     },
+     {
+      "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount, China News - AsiaOne.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDFnc2xQakRHVjVTa0V4VDFwei1Gb09EanloZWpYeERla0pueF94V3dDYWRoV3F6STUzcjEyYlBlNFM2UnhzMlA4Z2NqT3RTUDZWSHNlMFhDbXRfV01vY1R5UmRneFgtSmZSYWVOdFRsekVrLV8xbEUzTnJ3WWxPNVl2WGI1RnBJMXVnSGktN1ZlQzV1TGI0Zy1uU3VkbEtkMGZadFBNcG4?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-04 01:41:57+00:00",
+      "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount, China News \u00a0\u00a0 AsiaOne.com",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.065,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "4b5c1c2c0e64a230"
+     },
+     {
+      "title": "Federal court allows Kennedy Center's main building to close for renovations",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-04 20:55:52+00:00",
+      "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 0.9822,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "3a06f8d6e9dfd1dd"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Seattle\u2019s F5 to buy AI agent security startup Zenity for $700M as it raises revenue outlook",
+      "url": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-04 18:24:16+00:00",
+      "summary": "Zenity's software keeps track of the AI agents a company uses and builds, including what each one can access and what it's supposed to be doing. It then blocks actions that stray from that job. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 3.3021,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "ff0a59f8f64d1904"
+     },
+     {
+      "title": "Amazon\u2019s Twitch taps ex-Starbucks CIO and Google exec Stephen Gillett as CEO",
+      "url": "https://www.geekwire.com/2026/amazons-twitch-taps-ex-google-exec-and-discord-chair-stephen-gillett-as-ceo/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-04 15:52:52+00:00",
+      "summary": "Twitch has a new CEO lined up . Stephen Gillett, a Verily CEO and ex-Google exec who was once CIO at Starbucks and at Bill Gates-owned Corbis in Seattle, takes over in January after Dan Clancy's departure. In announcing the news, he made a point of noting his gaming roots, from King's Quest to leading a World of Warcraft guild. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 2.1196,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "e8e752a288b706fd"
+     },
+     {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-03 15:52:34+00:00",
+      "summary": "562 points \u00b7 198 comments on HN",
+      "duration_min": null,
+      "popularity": 562.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50747624",
+       "ago": "29h ago"
+      },
+      "score": 1.4269,
+      "why": "",
+      "also_sections": [],
+      "ago": "29h ago",
+      "id": "6d680a4da8bff5ff"
+     },
+     {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-04 16:00:11+00:00",
+      "summary": "586 points \u00b7 397 comments on HN",
+      "duration_min": null,
+      "popularity": 586.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50762585",
+       "ago": "5h ago"
+      },
+      "score": 1.3783,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "28b623dd60bf5fbc"
+     },
+     {
+      "title": "Apple\u2019s latest entry-level AirPods are on sale for just $99 today",
+      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-04 17:53:03+00:00",
+      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 1.0714,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "7883b7df236b26b0"
+     },
+     {
+      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-04 16:16:49+00:00",
+      "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 0.9531,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "d6b94a3fa94c4056"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model | Ai2 - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3d0NOSkZBeVRiQUxDSTFXejhwUHBSbDQtZ1Y2czNBSmlVQi1pWjJzeS13ZWsxUHphLXBfX0M3YW9RSG53V1E?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-03 16:57:44+00:00",
+      "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model | Ai2 \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "28h ago"
+      },
+      "score": 2.9985,
+      "why": "",
+      "also_sections": [],
+      "ago": "28h ago",
+      "id": "bd6d3e6733b37417"
+     },
+     {
+      "title": "Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83VG42WGZwa2swS1NJSXlUMWw4RmxVcVNIWUgydTJ6QmtJTGlWNjRGYmljRl9ZOTBpaW15T2J2NnJnY1BTSUNiRQ?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-03 16:23:01+00:00",
+      "summary": "Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "29h ago"
+      },
+      "score": 2.988,
+      "why": "",
+      "also_sections": [],
+      "ago": "29h ago",
+      "id": "ed71524673a6c3e5"
+     },
+     {
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-04 18:48:52+00:00",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 2.6275,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "87e4f8ddaf066c8c"
+     },
+     {
+      "title": "Measuring model capabilities for pacing the frontier - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-04 19:45:35+00:00",
+      "summary": "Measuring model capabilities for pacing the frontier \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 2.0439,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "416015a4df742137"
+     },
+     {
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-04 19:48:56+00:00",
+      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.9578,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "e835193ce520497d"
+     },
+     {
+      "title": "Containing AI agents with honeytokens - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-03 16:09:11+00:00",
+      "summary": "Containing AI agents with honeytokens \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "29h ago"
+      },
+      "score": 1.5598,
+      "why": "",
+      "also_sections": [],
+      "ago": "29h ago",
+      "id": "29eccf53c00e0972"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix",
+      "url": "https://arxiv.org/abs/2612.05370",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-03 09:52:22+00:00",
+      "summary": "KV cache management is critical for efficient LLM serving, enabling computational reduction and request-level reuse in autoregressive decoding. However, as context lengths and model sizes increase, host-to-device KV cache transfer has emerged as a latency-critical bottleneck. Conventional systems adopt token-first layout optimized for bulk RDMA\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.05370",
+       "arxiv_id": "2612.05370",
+       "authors": "Ruozhuo Gan, Yuedong Xu",
+       "ago": "35h ago"
+      },
+      "score": 3.833,
+      "why": "",
+      "also_sections": [],
+      "ago": "35h ago",
+      "id": "047fb381e31b8419"
+     },
+     {
+      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+      "url": "https://arxiv.org/abs/2612.04820",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-03 01:59:51+00:00",
+      "summary": "Wearable devices provide rich temporal data on Physical Activity (PA), yet translating this into actionable recommendations of healthier behaviours remains a challenging problem. Most existing approaches rely on aggregated metrics (e.g. daily step counts) that fail to identify opportunity windows within a user's daily routine. Furthermore,\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.04820",
+       "arxiv_id": "2612.04820",
+       "authors": "Xiaotong Yu, Joshua Y. Kim, HaeJin Lee, Xumou Zhang et al.",
+       "ago": "1d ago"
+      },
+      "score": 3.6634,
+      "why": "",
+      "also_sections": [],
+      "ago": "1d ago",
+      "id": "e85aa01f3c873740"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "source": "Meta Engineering",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-04 18:56:54+00:00",
+      "summary": "Meta Long Memory Search Modeling is Meta\u2019s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 2.5559,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "2188180bade550f5"
+     },
+     {
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.05815",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-03 14:33:49+00:00",
+      "summary": "In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mutable code to context-bound GPU weights, memory pools, communicators, and CUDA graphs, forcing 1-15.5 min\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.05815",
+       "arxiv_id": "2612.05815",
+       "authors": "Tianyuan Wu, Wei Gao, Ruibo Fan, Chaokun Chang et al.",
+       "ago": "30h ago"
+      },
+      "score": 2.2167,
+      "why": "",
+      "also_sections": [],
+      "ago": "30h ago",
+      "id": "b1bb6d40012d90cf"
+     },
+     {
+      "title": "Toward an Adaptive Optimizer for Generative Inference with Large Language Models",
+      "url": "https://arxiv.org/abs/2612.05420",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-03 10:24:43+00:00",
+      "summary": "LLM inference systems expose a growing set of optimizations for memory, compute, scheduling, and execution, making it increasingly difficult to hand-tune the systems for evolving generative workloads. We argue for introducing a logical--physical separation for generative execution. Our vision is to represent inference through logical state,\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.05420",
+       "arxiv_id": "2612.05420",
+       "authors": "Ruben Mayer, Nikita Agrawal, Alisa Pogodaeva",
+       "ago": "35h ago"
+      },
+      "score": 2.1629,
+      "why": "",
+      "also_sections": [],
+      "ago": "35h ago",
+      "id": "b8215666880c3db6"
+     },
+     {
+      "title": "We're hiring at ByteByteGo",
+      "url": "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-04 16:02:11+00:00",
+      "summary": "We\u2019re hiring at ByteByteGo!",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.6197,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "0f69425b6354e854"
+     },
+     {
+      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "source": "The Pragmatic Engineer",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-03 17:20:57+00:00",
+      "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "28h ago"
+      },
+      "score": 1.1688,
+      "why": "",
+      "also_sections": [],
+      "ago": "28h ago",
+      "id": "8a663291f2a4ca66"
+     },
+     {
+      "title": "Workflows and Durable Execution: Beyond Request-Response",
+      "url": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-03 16:30:44+00:00",
+      "summary": "In this article, we\u2019ll look at these types of processes in detail.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "28h ago"
+      },
+      "score": 0.9968,
+      "why": "",
+      "also_sections": [],
+      "ago": "28h ago",
+      "id": "17b875dca0c84754"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Senators Grill Jensen Huang, AI Threat to Encryption, Strait Of Hormuz Fighting",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064745/senators-grill-jensen-huang-ai-threat-to-encryption-strait-of-hormuz-fighting",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-04 10:46:34+00:00",
+      "summary": "Nvidia CEO Jensen Huang acknowledged for the first time publicly that the company\u2019s advanced chips are being smuggled into China, drawing sharp criticism from lawmakers on both sides of the aisle. Artificial intelligence labs have discovered potential vulnerabilities in the encryption technology\u2026",
+      "duration_min": 12,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/d590802f-c3ff-4233-a36e-8a246b0b9cac/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=d590802f-c3ff-4233-a36e-8a246b0b9cac&feed=HMwRVgVt&t=podcast&e=nx-s1-6064745&p=510318&d=734&size=11750967",
+       "ago": "10h ago"
+      },
+      "score": 0.6574,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "3c1cf55937877948"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "I tried Amazon's new open-weight model... can it beat China?",
+      "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
+      "source": "Fireship",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-04 16:48:06+00:00",
+      "summary": "Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship Amazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alternative\u2026",
+      "duration_min": null,
+      "popularity": 391.218,
+      "weight": 1.2,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/jB7dhzsucMs/hqdefault.jpg",
+       "ago": "4h ago"
+      },
+      "score": 2.4668,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "1d227c40d22219e8"
+     },
+     {
+      "title": "A Letter to the End of Time | Lau Noah | TED",
+      "url": "https://www.youtube.com/watch?v=8Pew9gcL58c",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-04 16:00:32+00:00",
+      "summary": "You've likely never met composer Lau Noah, but she has a wish for you: that someday you'll look back on your life and feel at peace. In a soulful performance that's part concert, part story hour, she weaves together songs and short fables that\u2026",
+      "duration_min": null,
+      "popularity": 16.434,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i1.ytimg.com/vi/8Pew9gcL58c/hqdefault.jpg",
+       "ago": "5h ago"
+      },
+      "score": 0.9567,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "59a4bb0dcb1d907c"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-04:hearables-on-device-audio-ai-4-new-papers",
+    "label": "Topic episode \u00b7 Hearables & on-device audio AI",
+    "title": "Hearables & on-device audio AI: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "NativeFOA: Representation, Editing, and Benchmarking for Spatial Audio",
+      "url": "https://arxiv.org/abs/2612.03408",
+      "kind": "paper"
+     },
+     {
+      "title": "Evaluating Synthetic Datasets for Sound Event Localization Models",
+      "url": "https://arxiv.org/abs/2612.00250",
+      "kind": "paper"
+     },
+     {
+      "title": "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation",
+      "url": "https://arxiv.org/abs/2611.40630",
+      "kind": "paper"
+     },
+     {
+      "title": "Perceptually-Driven Tuning of the Open Binaural Renderer",
+      "url": "https://arxiv.org/abs/2612.06005",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-04:llm-serving-ml-infrastructure-4-new-papers",
+    "label": "Topic episode \u00b7 LLM serving & ML infrastructure",
+    "title": "LLM serving & ML infrastructure: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix",
+      "url": "https://arxiv.org/abs/2612.05370",
+      "kind": "paper"
+     },
+     {
+      "title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?",
+      "url": "https://arxiv.org/abs/2612.03585",
+      "kind": "paper"
+     },
+     {
+      "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+      "url": "https://arxiv.org/abs/2612.02766",
+      "kind": "paper"
+     },
+     {
+      "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+      "url": "https://arxiv.org/abs/2612.02036",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 27,
+  "read_min": 72,
+  "listen_min": 42,
+  "generated": "1:29 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "Hearables & on-device audio AI",
+   "title": "Hearables & on-device audio AI: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.03408",
+     "item_ids": [
+      "6141d9ce0151d98e"
+     ],
+     "title": "NativeFOA: Representation, Editing, and Benchmarking for Spatial Audio",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.03408",
+     "page": "https://arxiv.org/abs/2612.03408",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 2.8846,
+     "added": "2026-12-03"
+    },
+    {
+     "id": "arxiv:2612.00250",
+     "item_ids": [
+      "5c3d3cac74b3dc96"
+     ],
+     "title": "Evaluating Synthetic Datasets for Sound Event Localization Models",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.00250",
+     "page": "https://arxiv.org/abs/2612.00250",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 2.3541,
+     "added": "2026-12-03"
+    },
+    {
+     "id": "arxiv:2611.40630",
+     "item_ids": [
+      "e8e277b77f2904f5"
+     ],
+     "title": "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2611.40630",
+     "page": "https://arxiv.org/abs/2611.40630",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 2.2271,
+     "added": "2026-12-03"
+    },
+    {
+     "id": "arxiv:2612.06005",
+     "item_ids": [
+      "dff6b856b708d733"
+     ],
+     "title": "Perceptually-Driven Tuning of the Open Binaural Renderer",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.06005",
+     "page": "https://arxiv.org/abs/2612.06005",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 3,
+     "score": 2.1239,
+     "added": "2026-12-04"
+    }
+   ],
+   "date": "2026-12-04",
+   "key": "ep:2026-12-04:hearables-on-device-audio-ai-4-new-papers",
+   "item_ids": [
+    "6141d9ce0151d98e",
+    "5c3d3cac74b3dc96",
+    "e8e277b77f2904f5",
+    "dff6b856b708d733"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "LLM serving & ML infrastructure",
+   "title": "LLM serving & ML infrastructure: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.05370",
+     "item_ids": [
+      "047fb381e31b8419"
+     ],
+     "title": "Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.05370",
+     "page": "https://arxiv.org/abs/2612.05370",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 3,
+     "score": 3.833,
+     "added": "2026-12-04"
+    },
+    {
+     "id": "arxiv:2612.03585",
+     "item_ids": [
+      "ab66e663280dad61"
+     ],
+     "title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.03585",
+     "page": "https://arxiv.org/abs/2612.03585",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 2,
+     "score": 2.4882,
+     "added": "2026-12-03"
+    },
+    {
+     "added": "2026-12-03",
+     "hits": 2,
+     "id": "arxiv:2612.02766",
+     "item_ids": [
+      "bc588cf644c9c30b"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.02766",
+     "score": 2.2983,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+     "topic": "LLM serving & ML infrastructure",
+     "url": "https://arxiv.org/pdf/2612.02766"
+    },
+    {
+     "added": "2026-12-03",
+     "hits": 2,
+     "id": "arxiv:2612.02036",
+     "item_ids": [
+      "c6fb753fb3d539f1"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.02036",
+     "score": 2.2284,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+     "topic": "LLM serving & ML infrastructure",
+     "url": "https://arxiv.org/pdf/2612.02036"
+    }
+   ],
+   "date": "2026-12-04",
+   "key": "ep:2026-12-04:llm-serving-ml-infrastructure-4-new-papers",
+   "item_ids": [
+    "047fb381e31b8419",
+    "ab66e663280dad61",
+    "bc588cf644c9c30b",
+    "c6fb753fb3d539f1"
+   ]
+  }
+ ]
+}
