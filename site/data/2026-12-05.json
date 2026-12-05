@@ -1,0 +1,781 @@
+{
+ "ctx": {
+  "date_long": "Saturday, December 5, 2026",
+  "weekday": "Saturday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-05 21:02:42+00:00",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0915,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "90c2eb278df57552"
+     },
+     {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-05 20:46:13+00:00",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0818,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "d1946b8ed7fd6f27"
+     },
+     {
+      "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-05 10:00:00+00:00",
+      "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 1.0076,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "304a5f6a9c6b9e6f"
+     },
+     {
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-05 19:27:13+00:00",
+      "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 0.9431,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "c84b0c1a69532086"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Amazon\u2019s new \u2018customer\u2019 isn\u2019t human, a $2B satellite bet on Seattle, and Maveron\u2019s last fund",
+      "url": "https://www.geekwire.com/2026/amazons-new-customer-isnt-human-a-2b-satellite-bet-on-seattle-and-maverons-last-fund/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-05 15:49:44+00:00",
+      "summary": "On the GeekWire Podcast: Amazon tells AWS re:Invent attendees that AI agents are now its customers, an idea that runs through its moves in chips, models and productivity apps. Plus, Amazon Leo's $2 billion Seattle-area expansion. And Maveron, an early backer of eBay and Zulily, is done raising money after 28 years. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 3.0751,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "3e8dd02546abe87f"
+     },
+     {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-05 17:22:31+00:00",
+      "summary": "584 points \u00b7 475 comments on HN",
+      "duration_min": null,
+      "popularity": 584.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50775641",
+       "ago": "3h ago"
+      },
+      "score": 2.5014,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "e60e38ec0b08d98a"
+     },
+     {
+      "title": "Eric Trump\u2019s new VC fund is led by a prominent Seattle founder\u2019s son, already backs two Bezos startups",
+      "url": "https://www.geekwire.com/2026/eric-trumps-new-vc-fund-is-led-by-a-prominent-seattle-founders-son-already-backs-two-bezos-startups/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-04 23:14:08+00:00",
+      "summary": "Perigon Capital Partners, a new venture firm co-founded by Eric Trump, is led by managing partner Neil Jain \u2014 the son of longtime Seattle-area tech entrepreneur Naveen Jain \u2014 according to The New York Times. Pitch documents also show the firm has already secured stakes in two ventures led by Jeff Bezos: Blue Origin and AI startup Project Prometheus. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "22h ago"
+      },
+      "score": 1.4259,
+      "why": "",
+      "also_sections": [],
+      "ago": "22h ago",
+      "id": "55eb3fc70c903711"
+     },
+     {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-05 00:32:42+00:00",
+      "summary": "788 points \u00b7 406 comments on HN",
+      "duration_min": null,
+      "popularity": 788.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50768834",
+       "ago": "20h ago"
+      },
+      "score": 1.3941,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "2ced144ca3035b94"
+     },
+     {
+      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-05 19:49:32+00:00",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.2596,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "aa094c6772274c77"
+     },
+     {
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-04 22:52:03+00:00",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "22h ago"
+      },
+      "score": 0.8091,
+      "why": "",
+      "also_sections": [],
+      "ago": "22h ago",
+      "id": "a2c3dadb72db8e36"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-05 18:13:53+00:00",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public. [...] We strongly support the government\u2019s\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 2.5967,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "52020ef06e93f9a5"
+     },
+     {
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41bm80Ul84dS1Rd2FsSzBMbU9PVTRvNG5DSDRkMnE3c0pYVkZjT3JJVWhwcmxWUDBsb0QtNXRhUXhsc1JoempicGg0MUg?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-02 16:22:56+00:00",
+      "summary": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "3d ago"
+      },
+      "score": 2.3103,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "5a7bd89e2f582f52"
+     },
+     {
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-05 02:53:58+00:00",
+      "summary": "December 4, 2026 \u2014 Is this loss?",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "18h ago"
+      },
+      "score": 2.1458,
+      "why": "",
+      "also_sections": [],
+      "ago": "18h ago",
+      "id": "a44dfd924a6c54a5"
+     },
+     {
+      "title": "Olmicro: Scaling Down to Accelerate the Science of Language Models - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXVExyS3oxREx4bDVyM09NN1c1V0dMbXNZWFhNVnJkNG1nVDZZUkFpZVpEQTQ2eU94OXQ3ck4ybldfamtISmY0bkJ3?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-11-30 17:28:40+00:00",
+      "summary": "Olmicro: Scaling Down to Accelerate the Science of Language Models \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "5d ago"
+      },
+      "score": 1.9044,
+      "why": "",
+      "also_sections": [],
+      "ago": "5d ago",
+      "id": "8099db8747d14e77"
+     },
+     {
+      "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-04 22:09:26+00:00",
+      "summary": "Helpful, Honest, and Harmless Robots \u00a0\u00a0 Anthropic Alignment Science Blog",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "23h ago"
+      },
+      "score": 1.4639,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "b67916905a43aaf3"
+     },
+     {
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B \u2014 Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-04 04:47:10+00:00",
+      "summary": "December 3, 2026 \u2014 More than $6B for the company behind Devin and one of its inference providers.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "1d ago"
+      },
+      "score": 1.1955,
+      "why": "",
+      "also_sections": [],
+      "ago": "1d ago",
+      "id": "ad22a68f537b463e"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "MM-CleanJerk: A Synchronized Multimodal Wearable-IMU and Dual-View Video Dataset of Olympic Clean and Jerk Lifting with Phase Annotations",
+      "url": "https://arxiv.org/abs/2611.41034",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-11-30 12:26:04+00:00",
+      "summary": "Two clean and jerk lifts can take the same time even when an athlete spends longer recovering from the clean in one lift and stabilising the bar overhead in the other. MM-CleanJerk captures this variation across 246 lifts performed in 54 sets by 19 athletes during coached training in Sri Lanka. Participants ranged from novices to national\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.41034",
+       "arxiv_id": "2611.41034",
+       "authors": "Thevindu Samarasekera, Janith Yapa, Praveen Rathnayaka, Roshan Godaliyadda et al.",
+       "ago": "5d ago"
+      },
+      "score": 2.4952,
+      "why": "",
+      "also_sections": [],
+      "ago": "5d ago",
+      "id": "d381bd655e958d6e"
+     },
+     {
+      "title": "EdgeWizard: Motion-Resilient EEG Wearable with On-Device Processing",
+      "url": "https://arxiv.org/abs/2611.40625",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-11-30 07:54:08+00:00",
+      "summary": "Existing EEG systems struggle with degraded signal fidelity under motion and limited responsiveness due to latency and power constraints of tethered processing - limiting their use in real-world Brain-Computer Interface (BCI) applications. We present EdgeWizard, a fully integrated, motion-resilient EEG wearable that combines spring-loaded dry\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.40625",
+       "arxiv_id": "2611.40625",
+       "authors": "Teck Lun Goh, Rohan Juneja, Vishruti Ranjan, Tulika Mitra et al.",
+       "ago": "5d ago"
+      },
+      "score": 2.4576,
+      "why": "",
+      "also_sections": [],
+      "ago": "5d ago",
+      "id": "1dc16012866bfece"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference",
+      "url": "https://arxiv.org/abs/2612.05145",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-03 07:24:16+00:00",
+      "summary": "Offline LLM inference issues a fixed batch of requests at once and optimizes whole-batch completion time rather than the latency of any single request. It underpins many LLM applications, e.g., data curation, model evaluation, and reinforcement-learning rollout. Their highly skewed, long-tail output lengths expose two weaknesses in inference\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.05145",
+       "arxiv_id": "2612.05145",
+       "authors": "Ao Sun, Yinghao Chen, Shiju Wang, Weilin Zhao et al.",
+       "ago": "2d ago"
+      },
+      "score": 1.8662,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "6f0a515487dbd169"
+     },
+     {
+      "title": "TensorLean: Formal Verification of Production GPU Kernels",
+      "url": "https://arxiv.org/abs/2612.05654",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-03 13:13:12+00:00",
+      "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch configurations, and schedules, but it has never reached production GPU kernels. We present TensorLean,\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.05654",
+       "arxiv_id": "2612.05654",
+       "authors": "Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu",
+       "ago": "2d ago"
+      },
+      "score": 1.4107,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "ddf319a549068e83"
+     },
+     {
+      "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+      "url": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-05 16:30:58+00:00",
+      "summary": "Over to you: Do you think GraphRAG or Agentic RAG is worth the additional complexity?",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 1.1622,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "baca12967446e75b"
+     },
+     {
+      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+      "source": "Meta Engineering",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-02 18:00:15+00:00",
+      "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly [...] Read More... The post Using AI to Expand the Cryptanalytic\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "3d ago"
+      },
+      "score": 0.6467,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "e2e4c1f1e6344863"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Trump and Semiconductors, Medicaid Cuts in Boston, Wall Street's New Trading Hours",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6064890/trump-and-semiconductors-medicaid-cuts-in-boston-wall-streets-new-trading-hours",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-05 14:54:37+00:00",
+      "summary": "President Trump travels to a key chip-making manufacturing site after bruising bipartisan scrutiny of Nvidia CEO Jensen Huang. Boston is setting up an \"incident command structure,\" originally designed to respond to wildfires, to try and prevent 40,000 residents from losing their health care. The\u2026",
+      "duration_min": 15,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5eaf9d79-3a03-470f-bee3-d47dae3b5d62/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5eaf9d79-3a03-470f-bee3-d47dae3b5d62&feed=HMwRVgVt&t=podcast&e=nx-s1-6064890&p=510318&d=904&size=14466029",
+       "ago": "6h ago"
+      },
+      "score": 1.0365,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "b571e9e8a730db0c"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "What Kids Wish Their Parents Knew About Fun | Mila Rojas | TED",
+      "url": "https://www.youtube.com/watch?v=EzWNQ8Q9QKQ",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-05 16:00:39+00:00",
+      "summary": "When was the last time you played, just for fun? Eleven-year-old Mila Rojas has noticed that adults \u2014 buried under schedules, expectations and the pressure to be serious \u2014 often see play as unproductive. In this delightful talk, she shows why\u2026",
+      "duration_min": null,
+      "popularity": 21.063,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/EzWNQ8Q9QKQ/hqdefault.jpg",
+       "ago": "5h ago"
+      },
+      "score": 0.9941,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "c197ae6b42116641"
+     }
+    ]
+   }
+  ],
+  "queue": [
+   {
+    "label": "Neural Networks: Zero to Hero \u00b7 7/9 (Saturday evening)",
+    "title": "Let's build GPT: from scratch, in code, spelled out",
+    "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+    "note": "Code along \u2014 don't just watch."
+   }
+  ],
+  "episodes": [
+   {
+    "key": "ep:2026-12-05:wireless-acoustic-sensing-4-new-papers",
+    "label": "Topic episode \u00b7 Wireless & acoustic sensing",
+    "title": "Wireless & acoustic sensing: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+      "url": "https://arxiv.org/abs/2612.04820",
+      "kind": "paper"
+     },
+     {
+      "title": "Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life",
+      "url": "https://arxiv.org/abs/2611.41402",
+      "kind": "paper"
+     },
+     {
+      "title": "MM-CleanJerk: A Synchronized Multimodal Wearable-IMU and Dual-View Video Dataset of Olympic Clean and Jerk Lifting with Phase Annotations",
+      "url": "https://arxiv.org/abs/2611.41034",
+      "kind": "paper"
+     },
+     {
+      "title": "EdgeWizard: Motion-Resilient EEG Wearable with On-Device Processing",
+      "url": "https://arxiv.org/abs/2611.40625",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-05:ai-agents-tool-use-2-new-papers-2-more",
+    "label": "Topic episode \u00b7 AI agents & tool use",
+    "title": "AI agents & tool use: 2 new papers + 2 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "Seattle\u2019s F5 to buy AI agent security startup Zenity for $700M as it raises revenue outlook",
+      "url": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
+      "kind": "article"
+     },
+     {
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FNndCdFRrYm1DNFZRRU1HUTFrTGI2YUs3c1FiQVBtcWxENlhvY3o5UnFBeW50eGJpMnVPWGNvWVlJNlRuWFY1YnRKYw?oc=5",
+      "kind": "article"
+     },
+     {
+      "title": "Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?",
+      "url": "https://arxiv.org/abs/2612.03566",
+      "kind": "paper"
+     },
+     {
+      "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+      "url": "https://arxiv.org/abs/2612.05434",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 24,
+  "read_min": 66,
+  "listen_min": 30,
+  "generated": "1:17 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "Wireless & acoustic sensing",
+   "title": "Wireless & acoustic sensing: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.04820",
+     "item_ids": [
+      "e85aa01f3c873740"
+     ],
+     "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.04820",
+     "page": "https://arxiv.org/abs/2612.04820",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 3.6634,
+     "added": "2026-12-04"
+    },
+    {
+     "id": "arxiv:2611.41402",
+     "item_ids": [
+      "b579231f83c49fbe"
+     ],
+     "title": "Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2611.41402",
+     "page": "https://arxiv.org/abs/2611.41402",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 3.1478,
+     "added": "2026-12-03"
+    },
+    {
+     "id": "arxiv:2611.41034",
+     "item_ids": [
+      "d381bd655e958d6e"
+     ],
+     "title": "MM-CleanJerk: A Synchronized Multimodal Wearable-IMU and Dual-View Video Dataset of Olympic Clean and Jerk Lifting with Phase Annotations",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2611.41034",
+     "page": "https://arxiv.org/abs/2611.41034",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 3.1017,
+     "added": "2026-12-03"
+    },
+    {
+     "id": "arxiv:2611.40625",
+     "item_ids": [
+      "1dc16012866bfece"
+     ],
+     "title": "EdgeWizard: Motion-Resilient EEG Wearable with On-Device Processing",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2611.40625",
+     "page": "https://arxiv.org/abs/2611.40625",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 3.0362,
+     "added": "2026-12-03"
+    }
+   ],
+   "date": "2026-12-05",
+   "key": "ep:2026-12-05:wireless-acoustic-sensing-4-new-papers",
+   "item_ids": [
+    "e85aa01f3c873740",
+    "b579231f83c49fbe",
+    "d381bd655e958d6e",
+    "1dc16012866bfece"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "AI agents & tool use",
+   "title": "AI agents & tool use: 2 new papers + 2 more",
+   "sources": [
+    {
+     "id": "ff0a59f8f64d1904",
+     "item_ids": [
+      "ff0a59f8f64d1904"
+     ],
+     "title": "Seattle\u2019s F5 to buy AI agent security startup Zenity for $700M as it raises revenue outlook",
+     "kind": "article",
+     "section": "tech",
+     "source": "GeekWire",
+     "url": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
+     "page": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 3.3021,
+     "added": "2026-12-04"
+    },
+    {
+     "id": "a6f64d03a8775c60",
+     "item_ids": [
+      "a6f64d03a8775c60"
+     ],
+     "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents - Allen Institute for Artificial Intelligence",
+     "kind": "article",
+     "section": "ai",
+     "source": "AI2 blog",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FNndCdFRrYm1DNFZRRU1HUTFrTGI2YUs3c1FiQVBtcWxENlhvY3o5UnFBeW50eGJpMnVPWGNvWVlJNlRuWFY1YnRKYw?oc=5",
+     "page": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FNndCdFRrYm1DNFZRRU1HUTFrTGI2YUs3c1FiQVBtcWxENlhvY3o5UnFBeW50eGJpMnVPWGNvWVlJNlRuWFY1YnRKYw?oc=5",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 2.6865,
+     "added": "2026-12-03"
+    },
+    {
+     "id": "arxiv:2612.03566",
+     "item_ids": [
+      "2853ce6b143f1aa0"
+     ],
+     "title": "Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.03566",
+     "page": "https://arxiv.org/abs/2612.03566",
+     "topic": "AI agents & tool use",
+     "hits": 4,
+     "score": 2.3846,
+     "added": "2026-12-03"
+    },
+    {
+     "id": "arxiv:2612.05434",
+     "item_ids": [
+      "adb7d1824f1eb555"
+     ],
+     "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.05434",
+     "page": "https://arxiv.org/abs/2612.05434",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 2.0839,
+     "added": "2026-12-04"
+    }
+   ],
+   "date": "2026-12-05",
+   "key": "ep:2026-12-05:ai-agents-tool-use-2-new-papers-2-more",
+   "item_ids": [
+    "ff0a59f8f64d1904",
+    "a6f64d03a8775c60",
+    "2853ce6b143f1aa0",
+    "adb7d1824f1eb555"
+   ]
+  }
+ ]
+}

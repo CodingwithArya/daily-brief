@@ -14,166 +14,6 @@
   "2026-12-03": 10
  },
  "episode_log": {
-  "2026-11-04": [
-   {
-    "date": "2026-11-04",
-    "item_ids": [
-     "2f5a98f2885b6c5a",
-     "bcd5b28050a65d2a",
-     "fafccd6a9b2ada25",
-     "8a16308439a3de19"
-    ],
-    "key": "ep:2026-11-04:ai-agents-tool-use-2-new-papers-2-more",
-    "kind": "topic",
-    "sources": [
-     {
-      "added": "2026-11-04",
-      "hits": 4,
-      "id": "arxiv:2611.04114",
-      "item_ids": [
-       "2f5a98f2885b6c5a"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.04114",
-      "score": 3.6575,
-      "section": "lab",
-      "source": "arXiv \u2014 your lab's area",
-      "title": "SciPhi-Chat: Training a Spatial Audio Agent for Question Answering, Dialogue, and Tool Use",
-      "topic": "AI agents & tool use",
-      "url": "https://arxiv.org/pdf/2611.04114"
-     },
-     {
-      "added": "2026-11-04",
-      "hits": 2,
-      "id": "bcd5b28050a65d2a",
-      "item_ids": [
-       "bcd5b28050a65d2a"
-      ],
-      "kind": "article",
-      "page": "https://www.geekwire.com/2026/finpilot-raises-10m-for-ai-agents-that-handle-the-grunt-work-for-institutional-investors/",
-      "score": 2.603,
-      "section": "tech",
-      "source": "GeekWire",
-      "title": "Finpilot raises $10M for AI agents that handle the grunt work for institutional investors",
-      "topic": "AI agents & tool use",
-      "url": "https://www.geekwire.com/2026/finpilot-raises-10m-for-ai-agents-that-handle-the-grunt-work-for-institutional-investors/"
-     },
-     {
-      "added": "2026-11-03",
-      "hits": 4,
-      "id": "arxiv:2611.02368",
-      "item_ids": [
-       "fafccd6a9b2ada25"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.02368",
-      "score": 2.3011,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "Beyond Accuracy: How Quantization Affects Coding Agents",
-      "topic": "AI agents & tool use",
-      "url": "https://arxiv.org/pdf/2611.02368"
-     },
-     {
-      "added": "2026-10-31",
-      "hits": 2,
-      "id": "8a16308439a3de19",
-      "item_ids": [
-       "8a16308439a3de19"
-      ],
-      "kind": "article",
-      "page": "https://www.geekwire.com/2026/madrona-prize-goes-to-uw-research-on-agents-that-shrink-ai-models-to-run-on-small-chips/",
-      "score": 2.499,
-      "section": "tech",
-      "source": "GeekWire",
-      "title": "Madrona Prize goes to UW research on agents that shrink AI models to run on small chips",
-      "topic": "AI agents & tool use",
-      "url": "https://www.geekwire.com/2026/madrona-prize-goes-to-uw-research-on-agents-that-shrink-ai-models-to-run-on-small-chips/"
-     }
-    ],
-    "title": "AI agents & tool use: 2 new papers + 2 more",
-    "topic": "AI agents & tool use"
-   },
-   {
-    "date": "2026-11-04",
-    "item_ids": [
-     "88698104a54d2871",
-     "a5faed627c322d12",
-     "200d9c3eb3659909",
-     "19f7f81a87015c7f"
-    ],
-    "key": "ep:2026-11-04:llm-serving-ml-infrastructure-4-new-papers",
-    "kind": "topic",
-    "sources": [
-     {
-      "added": "2026-11-03",
-      "hits": 2,
-      "id": "arxiv:2611.02705",
-      "item_ids": [
-       "88698104a54d2871"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.02705",
-      "score": 2.149,
-      "section": "swe",
-      "source": "arXiv \u2014 distributed systems",
-      "title": "Rose: Efficient Embodied RL through Graph Optimization and GPU Compute Resource Control",
-      "topic": "LLM serving & ML infrastructure",
-      "url": "https://arxiv.org/pdf/2611.02705"
-     },
-     {
-      "added": "2026-11-04",
-      "hits": 4,
-      "id": "arxiv:2611.04137",
-      "item_ids": [
-       "a5faed627c322d12"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.04137",
-      "score": 1.8372,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "LoopKV: Loop-Aware KV Cache Compression for Serving Looped Transformers",
-      "topic": "LLM serving & ML infrastructure",
-      "url": "https://arxiv.org/pdf/2611.04137"
-     },
-     {
-      "added": "2026-11-03",
-      "hits": 2,
-      "id": "arxiv:2611.01393",
-      "item_ids": [
-       "200d9c3eb3659909"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.01393",
-      "score": 1.8168,
-      "section": "swe",
-      "source": "arXiv \u2014 distributed systems",
-      "title": "Layer-wise CPU-GPU Scheduling for LLM Inference on Memory-Limited Consumer GPUs",
-      "topic": "LLM serving & ML infrastructure",
-      "url": "https://arxiv.org/pdf/2611.01393"
-     },
-     {
-      "added": "2026-11-03",
-      "hits": 3,
-      "id": "arxiv:2611.02688",
-      "item_ids": [
-       "19f7f81a87015c7f"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.02688",
-      "score": 1.7481,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "Accelerating LLM Pretraining with Zeroth-Order Curvature on Idle Serving Compute",
-      "topic": "LLM serving & ML infrastructure",
-      "url": "https://arxiv.org/pdf/2611.02688"
-     }
-    ],
-    "title": "LLM serving & ML infrastructure: 4 new papers",
-    "topic": "LLM serving & ML infrastructure"
-   }
-  ],
   "2026-11-05": [
    {
     "date": "2026-11-05",
@@ -4623,6 +4463,166 @@
     "title": "LLM serving & ML infrastructure: 4 new papers",
     "topic": "LLM serving & ML infrastructure"
    }
+  ],
+  "2026-12-05": [
+   {
+    "date": "2026-12-05",
+    "item_ids": [
+     "e85aa01f3c873740",
+     "b579231f83c49fbe",
+     "d381bd655e958d6e",
+     "1dc16012866bfece"
+    ],
+    "key": "ep:2026-12-05:wireless-acoustic-sensing-4-new-papers",
+    "kind": "topic",
+    "sources": [
+     {
+      "added": "2026-12-04",
+      "hits": 2,
+      "id": "arxiv:2612.04820",
+      "item_ids": [
+       "e85aa01f3c873740"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2612.04820",
+      "score": 3.6634,
+      "section": "lab",
+      "source": "arXiv \u2014 your lab's area",
+      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+      "topic": "Wireless & acoustic sensing",
+      "url": "https://arxiv.org/pdf/2612.04820"
+     },
+     {
+      "added": "2026-12-03",
+      "hits": 2,
+      "id": "arxiv:2611.41402",
+      "item_ids": [
+       "b579231f83c49fbe"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2611.41402",
+      "score": 3.1478,
+      "section": "lab",
+      "source": "arXiv \u2014 your lab's area",
+      "title": "Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life",
+      "topic": "Wireless & acoustic sensing",
+      "url": "https://arxiv.org/pdf/2611.41402"
+     },
+     {
+      "added": "2026-12-03",
+      "hits": 2,
+      "id": "arxiv:2611.41034",
+      "item_ids": [
+       "d381bd655e958d6e"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2611.41034",
+      "score": 3.1017,
+      "section": "lab",
+      "source": "arXiv \u2014 your lab's area",
+      "title": "MM-CleanJerk: A Synchronized Multimodal Wearable-IMU and Dual-View Video Dataset of Olympic Clean and Jerk Lifting with Phase Annotations",
+      "topic": "Wireless & acoustic sensing",
+      "url": "https://arxiv.org/pdf/2611.41034"
+     },
+     {
+      "added": "2026-12-03",
+      "hits": 2,
+      "id": "arxiv:2611.40625",
+      "item_ids": [
+       "1dc16012866bfece"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2611.40625",
+      "score": 3.0362,
+      "section": "lab",
+      "source": "arXiv \u2014 your lab's area",
+      "title": "EdgeWizard: Motion-Resilient EEG Wearable with On-Device Processing",
+      "topic": "Wireless & acoustic sensing",
+      "url": "https://arxiv.org/pdf/2611.40625"
+     }
+    ],
+    "title": "Wireless & acoustic sensing: 4 new papers",
+    "topic": "Wireless & acoustic sensing"
+   },
+   {
+    "date": "2026-12-05",
+    "item_ids": [
+     "ff0a59f8f64d1904",
+     "a6f64d03a8775c60",
+     "2853ce6b143f1aa0",
+     "adb7d1824f1eb555"
+    ],
+    "key": "ep:2026-12-05:ai-agents-tool-use-2-new-papers-2-more",
+    "kind": "topic",
+    "sources": [
+     {
+      "added": "2026-12-04",
+      "hits": 2,
+      "id": "ff0a59f8f64d1904",
+      "item_ids": [
+       "ff0a59f8f64d1904"
+      ],
+      "kind": "article",
+      "page": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
+      "score": 3.3021,
+      "section": "tech",
+      "source": "GeekWire",
+      "title": "Seattle\u2019s F5 to buy AI agent security startup Zenity for $700M as it raises revenue outlook",
+      "topic": "AI agents & tool use",
+      "url": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/"
+     },
+     {
+      "added": "2026-12-03",
+      "hits": 2,
+      "id": "a6f64d03a8775c60",
+      "item_ids": [
+       "a6f64d03a8775c60"
+      ],
+      "kind": "article",
+      "page": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FNndCdFRrYm1DNFZRRU1HUTFrTGI2YUs3c1FiQVBtcWxENlhvY3o5UnFBeW50eGJpMnVPWGNvWVlJNlRuWFY1YnRKYw?oc=5",
+      "score": 2.6865,
+      "section": "ai",
+      "source": "AI2 blog",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents - Allen Institute for Artificial Intelligence",
+      "topic": "AI agents & tool use",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FNndCdFRrYm1DNFZRRU1HUTFrTGI2YUs3c1FiQVBtcWxENlhvY3o5UnFBeW50eGJpMnVPWGNvWVlJNlRuWFY1YnRKYw?oc=5"
+     },
+     {
+      "added": "2026-12-03",
+      "hits": 4,
+      "id": "arxiv:2612.03566",
+      "item_ids": [
+       "2853ce6b143f1aa0"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2612.03566",
+      "score": 2.3846,
+      "section": "lab",
+      "source": "arXiv \u2014 your lab's area",
+      "title": "Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?",
+      "topic": "AI agents & tool use",
+      "url": "https://arxiv.org/pdf/2612.03566"
+     },
+     {
+      "added": "2026-12-04",
+      "hits": 2,
+      "id": "arxiv:2612.05434",
+      "item_ids": [
+       "adb7d1824f1eb555"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2612.05434",
+      "score": 2.0839,
+      "section": "pool",
+      "source": "arXiv \u2014 efficient / on-device / audio ML",
+      "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+      "topic": "AI agents & tool use",
+      "url": "https://arxiv.org/pdf/2612.05434"
+     }
+    ],
+    "title": "AI agents & tool use: 2 new papers + 2 more",
+    "topic": "AI agents & tool use"
+   }
   ]
  },
  "pod_pool": {
@@ -4641,22 +4641,6 @@
    "title": "With \u2018Greenlight,\u2019 AWS is using math to keep AI agents from going rogue",
    "topic": "LLM reasoning & test-time compute",
    "url": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/"
-  },
-  "00bb51c293be1538": {
-   "added": "2026-11-27",
-   "hits": 2,
-   "id": "00bb51c293be1538",
-   "item_ids": [
-    "00bb51c293be1538"
-   ],
-   "kind": "article",
-   "page": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
-   "score": 1.7067,
-   "section": "ai",
-   "source": "Latent Space",
-   "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
-   "topic": "AI agents & tool use",
-   "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/"
   },
   "0fc6e1b13a12f268": {
    "added": "2026-11-29",
@@ -4802,6 +4786,22 @@
    "topic": "Training & scaling",
    "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/"
   },
+  "3b87dde72459fdcf": {
+   "added": "2026-12-05",
+   "hits": 2,
+   "id": "3b87dde72459fdcf",
+   "item_ids": [
+    "3b87dde72459fdcf"
+   ],
+   "kind": "article",
+   "page": "https://tornikeo.com/your-attention-costs-100k/",
+   "score": 1.3292,
+   "section": "tech",
+   "source": "Hacker News",
+   "title": "Your Attention Costs $100k",
+   "topic": "Training & scaling",
+   "url": "https://tornikeo.com/your-attention-costs-100k/"
+  },
   "408e34ea7e7f5a65": {
    "added": "2026-12-03",
    "hits": 2,
@@ -4946,21 +4946,53 @@
    "topic": "LLM serving & ML infrastructure",
    "url": "https://github.com/QuixiAI/nvdriver"
   },
-  "a6f64d03a8775c60": {
-   "added": "2026-12-03",
+  "977b13d55e777f24": {
+   "added": "2026-12-05",
    "hits": 2,
-   "id": "a6f64d03a8775c60",
+   "id": "977b13d55e777f24",
    "item_ids": [
-    "a6f64d03a8775c60"
+    "977b13d55e777f24"
    ],
    "kind": "article",
-   "page": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FNndCdFRrYm1DNFZRRU1HUTFrTGI2YUs3c1FiQVBtcWxENlhvY3o5UnFBeW50eGJpMnVPWGNvWVlJNlRuWFY1YnRKYw?oc=5",
-   "score": 2.6865,
-   "section": "ai",
-   "source": "AI2 blog",
-   "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents - Allen Institute for Artificial Intelligence",
+   "page": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "score": 1.0386,
+   "section": "tech",
+   "source": "Hacker News",
+   "title": "Claude still falls for old jailbreak exploits",
+   "topic": "Interpretability & safety",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+  },
+  "a2c3dadb72db8e36": {
+   "added": "2026-12-05",
+   "hits": 2,
+   "id": "a2c3dadb72db8e36",
+   "item_ids": [
+    "a2c3dadb72db8e36"
+   ],
+   "kind": "article",
+   "page": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+   "score": 0.8091,
+   "section": "tech",
+   "source": "Ars Technica",
+   "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
    "topic": "AI agents & tool use",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FNndCdFRrYm1DNFZRRU1HUTFrTGI2YUs3c1FiQVBtcWxENlhvY3o5UnFBeW50eGJpMnVPWGNvWVlJNlRuWFY1YnRKYw?oc=5"
+   "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+  },
+  "a44dfd924a6c54a5": {
+   "added": "2026-12-05",
+   "hits": 2,
+   "id": "a44dfd924a6c54a5",
+   "item_ids": [
+    "a44dfd924a6c54a5"
+   ],
+   "kind": "article",
+   "page": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+   "score": 2.1458,
+   "section": "ai",
+   "source": "Latent Space",
+   "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+   "topic": "Training & scaling",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
   },
   "a961c377e3767fdf": {
    "added": "2026-12-03",
@@ -6082,22 +6114,6 @@
    "topic": "Distributed systems & databases",
    "url": "https://arxiv.org/pdf/2611.40587"
   },
-  "arxiv:2611.40625": {
-   "added": "2026-12-03",
-   "hits": 2,
-   "id": "arxiv:2611.40625",
-   "item_ids": [
-    "1dc16012866bfece"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.40625",
-   "score": 3.0362,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "EdgeWizard: Motion-Resilient EEG Wearable with On-Device Processing",
-   "topic": "Wireless & acoustic sensing",
-   "url": "https://arxiv.org/pdf/2611.40625"
-  },
   "arxiv:2611.40661": {
    "added": "2026-12-03",
    "hits": 1,
@@ -6130,22 +6146,6 @@
    "topic": "Training & scaling",
    "url": "https://arxiv.org/pdf/2611.40668"
   },
-  "arxiv:2611.41034": {
-   "added": "2026-12-03",
-   "hits": 2,
-   "id": "arxiv:2611.41034",
-   "item_ids": [
-    "d381bd655e958d6e"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.41034",
-   "score": 3.1017,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "MM-CleanJerk: A Synchronized Multimodal Wearable-IMU and Dual-View Video Dataset of Olympic Clean and Jerk Lifting with Phase Annotations",
-   "topic": "Wireless & acoustic sensing",
-   "url": "https://arxiv.org/pdf/2611.41034"
-  },
   "arxiv:2611.41099": {
    "added": "2026-12-03",
    "hits": 2,
@@ -6177,22 +6177,6 @@
    "title": "IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving",
    "topic": "Training & scaling",
    "url": "https://arxiv.org/pdf/2611.41127"
-  },
-  "arxiv:2611.41402": {
-   "added": "2026-12-03",
-   "hits": 2,
-   "id": "arxiv:2611.41402",
-   "item_ids": [
-    "b579231f83c49fbe"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2611.41402",
-   "score": 3.1478,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life",
-   "topic": "Wireless & acoustic sensing",
-   "url": "https://arxiv.org/pdf/2611.41402"
   },
   "arxiv:2611.41761": {
    "added": "2026-12-03",
@@ -6866,22 +6850,6 @@
    "topic": "On-device & efficient ML",
    "url": "https://arxiv.org/pdf/2612.03270"
   },
-  "arxiv:2612.03566": {
-   "added": "2026-12-03",
-   "hits": 4,
-   "id": "arxiv:2612.03566",
-   "item_ids": [
-    "2853ce6b143f1aa0"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.03566",
-   "score": 2.3846,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?",
-   "topic": "AI agents & tool use",
-   "url": "https://arxiv.org/pdf/2612.03566"
-  },
   "arxiv:2612.03573": {
    "added": "2026-12-03",
    "hits": 1,
@@ -7073,22 +7041,6 @@
    "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
    "topic": "LLM serving & ML infrastructure",
    "url": "https://arxiv.org/pdf/2612.04814"
-  },
-  "arxiv:2612.04820": {
-   "added": "2026-12-04",
-   "hits": 2,
-   "id": "arxiv:2612.04820",
-   "item_ids": [
-    "e85aa01f3c873740"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.04820",
-   "score": 3.6634,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
-   "topic": "Wireless & acoustic sensing",
-   "url": "https://arxiv.org/pdf/2612.04820"
   },
   "arxiv:2612.04850": {
    "added": "2026-12-04",
@@ -7314,22 +7266,6 @@
    "topic": "On-device & efficient ML",
    "url": "https://arxiv.org/pdf/2612.05426"
   },
-  "arxiv:2612.05434": {
-   "added": "2026-12-04",
-   "hits": 2,
-   "id": "arxiv:2612.05434",
-   "item_ids": [
-    "adb7d1824f1eb555"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.05434",
-   "score": 2.0839,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
-   "topic": "AI agents & tool use",
-   "url": "https://arxiv.org/pdf/2612.05434"
-  },
   "arxiv:2612.05507": {
    "added": "2026-12-04",
    "hits": 1,
@@ -7474,6 +7410,38 @@
    "topic": "Training & scaling",
    "url": "https://arxiv.org/pdf/2612.06276"
   },
+  "b67916905a43aaf3": {
+   "added": "2026-12-05",
+   "hits": 2,
+   "id": "b67916905a43aaf3",
+   "item_ids": [
+    "b67916905a43aaf3"
+   ],
+   "kind": "article",
+   "page": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+   "score": 1.4639,
+   "section": "ai",
+   "source": "Anthropic news",
+   "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
+   "topic": "Interpretability & safety",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5"
+  },
+  "baca12967446e75b": {
+   "added": "2026-12-05",
+   "hits": 2,
+   "id": "baca12967446e75b",
+   "item_ids": [
+    "baca12967446e75b"
+   ],
+   "kind": "article",
+   "page": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+   "score": 1.1622,
+   "section": "swe",
+   "source": "ByteByteGo newsletter",
+   "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+   "topic": "AI agents & tool use",
+   "url": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic"
+  },
   "bd6d3e6733b37417": {
    "added": "2026-12-04",
    "hits": 2,
@@ -7617,22 +7585,6 @@
    "title": "Attention Kmart shoppers \u2013 music played over the store PA",
    "topic": "Training & scaling",
    "url": "https://www.attentionshoppers.net/"
-  },
-  "ff0a59f8f64d1904": {
-   "added": "2026-12-04",
-   "hits": 2,
-   "id": "ff0a59f8f64d1904",
-   "item_ids": [
-    "ff0a59f8f64d1904"
-   ],
-   "kind": "article",
-   "page": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
-   "score": 3.3021,
-   "section": "tech",
-   "source": "GeekWire",
-   "title": "Seattle\u2019s F5 to buy AI agent security startup Zenity for $700M as it raises revenue outlook",
-   "topic": "AI agents & tool use",
-   "url": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/"
   }
  },
  "podcasted": {
@@ -7653,6 +7605,7 @@
   "8a16308439a3de19": "2026-11-04",
   "99aeabb66db69fbc": "2026-10-28",
   "a67468a060b5262a": "2026-10-31",
+  "a6f64d03a8775c60": "2026-12-05",
   "arxiv:2610.19072": "2026-10-21",
   "arxiv:2610.19227": "2026-10-23",
   "arxiv:2610.21588": "2026-10-21",
@@ -7940,7 +7893,10 @@
   "arxiv:2611.38537": "2026-11-30",
   "arxiv:2611.38867": "2026-11-30",
   "arxiv:2611.39201": "2026-11-30",
+  "arxiv:2611.40625": "2026-12-05",
   "arxiv:2611.40630": "2026-12-04",
+  "arxiv:2611.41034": "2026-12-05",
+  "arxiv:2611.41402": "2026-12-05",
   "arxiv:2612.00250": "2026-12-04",
   "arxiv:2612.01279": "2026-12-03",
   "arxiv:2612.01391": "2026-12-03",
@@ -7951,8 +7907,11 @@
   "arxiv:2612.03244": "2026-12-03",
   "arxiv:2612.03408": "2026-12-04",
   "arxiv:2612.03418": "2026-12-03",
+  "arxiv:2612.03566": "2026-12-05",
   "arxiv:2612.03585": "2026-12-04",
+  "arxiv:2612.04820": "2026-12-05",
   "arxiv:2612.05370": "2026-12-04",
+  "arxiv:2612.05434": "2026-12-05",
   "arxiv:2612.06005": "2026-12-04",
   "b968b5b006655aeb": "2026-12-02",
   "bcd5b28050a65d2a": "2026-11-04",
@@ -7975,7 +7934,8 @@
   "e2117a1184bb4bd9": "2026-11-11",
   "e2ee4ad335699ba8": "2026-11-29",
   "e813585790afea0f": "2026-10-29",
-  "ef8096d74f5dfd33": "2026-11-28"
+  "ef8096d74f5dfd33": "2026-11-28",
+  "ff0a59f8f64d1904": "2026-12-05"
  },
  "resolved": {
   "pod:Acquired": "https://feeds.transistor.fm/acquired",
@@ -8021,7 +7981,6 @@
   "08d3559a91428b2f": "2026-11-24",
   "0913452465f69ded": "2026-11-16",
   "092033c84981118b": "2026-11-30",
-  "09e5e80125ce2409": "2026-11-13",
   "0a0ec22c56f97396": "2026-11-23",
   "0aa5d78742cd1fd3": "2026-11-19",
   "0aa68eeba516da72": "2026-11-16",
@@ -8030,14 +7989,12 @@
   "0f44156ddbf8ac5c": "2026-11-21",
   "0f5706e428f14c2c": "2026-11-20",
   "0f69425b6354e854": "2026-12-04",
-  "0f77776f7c503aee": "2026-11-13",
   "0f9be8abc3972160": "2026-11-18",
   "0fc6e1b13a12f268": "2026-11-29",
   "10830513add91db6": "2026-11-26",
   "1177dfbd92c164db": "2026-11-20",
   "11c1f6c108023853": "2026-11-19",
   "12877b5afe14acde": "2026-11-20",
-  "12f357dd3921044b": "2026-11-13",
   "130bbdecc1cc6971": "2026-11-19",
   "1372fb104537e40b": "2026-12-03",
   "138146cb02a7ee9e": "2026-11-29",
@@ -8056,9 +8013,9 @@
   "1c5371e2499a2af7": "2026-11-23",
   "1c7e81e3b12fb37e": "2026-11-18",
   "1d227c40d22219e8": "2026-12-04",
+  "1dc16012866bfece": "2026-12-05",
   "1dfd95a1a2ac9351": "2026-11-16",
   "1e1b81f6f9d87614": "2026-11-15",
-  "1e1b9de080bffb6f": "2026-11-13",
   "1e5bc53ffd389567": "2026-11-15",
   "1e86105a9efba353": "2026-11-22",
   "1e8f5837f20f34bf": "2026-11-24",
@@ -8089,7 +8046,7 @@
   "29c31b94931d4021": "2026-11-17",
   "29eccf53c00e0972": "2026-12-04",
   "2b32d4b379bcfefb": "2026-11-21",
-  "2b4866923e9d0d5d": "2026-11-13",
+  "2ced144ca3035b94": "2026-12-05",
   "2d30116263ac8991": "2026-11-27",
   "2d89a39c99c5d384": "2026-11-30",
   "2da10ebf7215a41b": "2026-11-25",
@@ -8097,6 +8054,7 @@
   "2f08475970e4a5cb": "2026-11-14",
   "2f3e3028b5a9d2c9": "2026-11-16",
   "2fcff4c80f3e8119": "2026-12-03",
+  "304a5f6a9c6b9e6f": "2026-12-05",
   "308b8b76a73e19c0": "2026-11-30",
   "3156bc561c7f2663": "2026-11-29",
   "316a0bd4c3164ef6": "2026-11-27",
@@ -8109,7 +8067,6 @@
   "340c2ff0827fd3fe": "2026-11-17",
   "343e732d1269238d": "2026-11-29",
   "357c9f3ea7eef160": "2026-11-16",
-  "35eb1824f5c6cbfa": "2026-11-13",
   "36cf899b1962ca45": "2026-11-16",
   "370bd57ddc704d23": "2026-11-23",
   "37d45fd9714becbf": "2026-11-20",
@@ -8131,6 +8088,7 @@
   "3c1cf55937877948": "2026-12-04",
   "3ca87c5cace62b1e": "2026-11-19",
   "3e1919c777ea2db3": "2026-11-15",
+  "3e8dd02546abe87f": "2026-12-05",
   "3f45aeb55af77405": "2026-11-20",
   "408e34ea7e7f5a65": "2026-12-03",
   "416015a4df742137": "2026-12-04",
@@ -8151,7 +8109,6 @@
   "45f03c44a907fd39": "2026-12-02",
   "46f209ffe513ebb9": "2026-11-19",
   "4754af7e4867f3a6": "2026-11-15",
-  "4766c254790f5422": "2026-11-13",
   "4802e16531eabf86": "2026-11-14",
   "48186df8d2fe43bd": "2026-11-27",
   "48223dd9cc86bc34": "2026-12-03",
@@ -8160,7 +8117,6 @@
   "49e16815b4456dd4": "2026-11-23",
   "4ae683aa8267df8b": "2026-11-20",
   "4b5c1c2c0e64a230": "2026-12-04",
-  "4be096efb99e6f36": "2026-11-13",
   "4c14124ae21c5934": "2026-11-15",
   "4c4e299b88e43230": "2026-11-23",
   "4c58bde15cba0013": "2026-11-23",
@@ -8175,6 +8131,7 @@
   "51748b8b2f104688": "2026-11-26",
   "5176039615b7b3af": "2026-11-16",
   "51e0eb9f7901e876": "2026-11-28",
+  "52020ef06e93f9a5": "2026-12-05",
   "527cc08f4e73a304": "2026-11-24",
   "52c4dd23beaee77c": "2026-11-30",
   "531ea9dc8e630947": "2026-11-17",
@@ -8183,6 +8140,7 @@
   "53f341ad0b877791": "2026-11-20",
   "5542172ca5ebea65": "2026-11-22",
   "554738758c2f8dbd": "2026-11-30",
+  "55eb3fc70c903711": "2026-12-05",
   "565159543ba42dea": "2026-11-21",
   "56d84887a7228fab": "2026-11-16",
   "56f13e9c14977b44": "2026-11-25",
@@ -8192,6 +8150,7 @@
   "58811ee74124ff84": "2026-11-30",
   "58cdfb00c2222015": "2026-12-03",
   "59a4bb0dcb1d907c": "2026-12-04",
+  "5a7bd89e2f582f52": "2026-12-05",
   "5c770522801698f6": "2026-12-03",
   "5cf9146afa86c880": "2026-11-19",
   "5d07095d70e23576": "2026-11-18",
@@ -8200,14 +8159,12 @@
   "5e7233372d877ff9": "2026-11-19",
   "5e83451d029e3415": "2026-11-14",
   "5f1e3dbf82ddfb29": "2026-11-28",
-  "5f56e3bc15cffa8d": "2026-11-13",
   "5f5faf4419adbc8f": "2026-11-15",
   "6124de19df3e500d": "2026-11-25",
   "61a095678127ccf1": "2026-11-21",
   "6208597f5ba1ce39": "2026-11-29",
   "62b1bfed833162e4": "2026-11-28",
   "62d043f2c9fa3c90": "2026-11-22",
-  "6334b4f0dff90073": "2026-11-13",
   "6399bd505e43288a": "2026-11-16",
   "64f11cc42feb5246": "2026-11-27",
   "651bcb1c13e5fc7c": "2026-12-02",
@@ -8220,7 +8177,6 @@
   "693ce7b8936612eb": "2026-11-25",
   "69537f532714faf4": "2026-11-20",
   "69be80e069f95793": "2026-12-03",
-  "6a1cb5713cf365c2": "2026-11-13",
   "6b1c4ab3d056003c": "2026-11-25",
   "6b589edbfee8e524": "2026-11-29",
   "6b80c444d334bb44": "2026-11-17",
@@ -8229,6 +8185,7 @@
   "6d680a4da8bff5ff": "2026-12-04",
   "6e090bb95c89cabb": "2026-11-18",
   "6f0a257a8665a3e9": "2026-11-28",
+  "6f0a515487dbd169": "2026-12-05",
   "6f1bbb35ce553921": "2026-11-14",
   "6f801c818c041a41": "2026-11-19",
   "6fc8c039af460fdf": "2026-11-18",
@@ -8240,7 +8197,6 @@
   "721a46d2c0033626": "2026-11-21",
   "72284a47c9d975a2": "2026-11-17",
   "726b56f3872b7d89": "2026-11-20",
-  "72967ff05baddf8f": "2026-11-13",
   "73187c792eb7d298": "2026-11-18",
   "73334a09e24f5b45": "2026-12-02",
   "735df09c2ed1f9d3": "2026-11-16",
@@ -8259,11 +8215,10 @@
   "7b069e0257bdb532": "2026-11-24",
   "7b35cd257176f92f": "2026-11-17",
   "7b8728be7bfd677e": "2026-11-22",
-  "7bb9a69c31fb33a4": "2026-11-13",
   "7c1769739d070ca9": "2026-11-27",
   "7c37480e5f494a78": "2026-11-18",
   "7f7efdabac2f019d": "2026-12-03",
-  "80a7173f8db2c112": "2026-11-13",
+  "8099db8747d14e77": "2026-12-05",
   "80bc5e36ce6e345b": "2026-11-14",
   "813e40fce5f80ae4": "2026-11-14",
   "81b772761ea6f931": "2026-12-03",
@@ -8278,13 +8233,11 @@
   "859ee3ec8c206bcf": "2026-11-20",
   "86dc2f4d8b57c1d2": "2026-11-30",
   "873635b90e3192ea": "2026-11-20",
-  "876ff38562b771a5": "2026-11-13",
   "87e4f8ddaf066c8c": "2026-12-04",
   "87e8f446421d37c0": "2026-11-30",
   "8850a83cf6f1a9b2": "2026-11-28",
   "88fd94911510aedf": "2026-11-17",
   "893f08f6f2faf765": "2026-12-03",
-  "89be881d1fa256dc": "2026-11-13",
   "8a1437e773f9affc": "2026-11-16",
   "8a1a535b42589a34": "2026-11-24",
   "8a663291f2a4ca66": "2026-12-04",
@@ -8292,13 +8245,12 @@
   "8b58cb566a2af149": "2026-11-28",
   "8b8a419f005fcc4b": "2026-12-02",
   "8bc07deb0c8ad96d": "2026-11-25",
-  "8c14f3064e3aae2c": "2026-11-13",
   "8cc00dd5564d441f": "2026-11-14",
-  "8e5de124c0aba4e7": "2026-11-13",
   "8edeafd16c37fdcf": "2026-11-18",
   "903f63d76352740e": "2026-11-15",
   "909b75797cd1319b": "2026-11-19",
   "90bbaccf085a247e": "2026-11-23",
+  "90c2eb278df57552": "2026-12-05",
   "92f4aa2f18321e5f": "2026-11-24",
   "943d9ed1df75c1d4": "2026-11-24",
   "945a856223dbe30a": "2026-12-03",
@@ -8318,10 +8270,9 @@
   "9d90d3ec5e937785": "2026-11-20",
   "9ed3d764a3dabb6d": "2026-11-29",
   "9f50a7fbeba1dd18": "2026-11-23",
-  "9f5d41e700129576": "2026-11-13",
-  "9f8c8a81de0de885": "2026-11-13",
   "9fe3e937f57a6930": "2026-11-20",
   "a1ddfe4906925957": "2026-12-03",
+  "a2c3dadb72db8e36": "2026-12-05",
   "a2f271162f361968": "2026-11-14",
   "a30e88c5bb4a9287": "2026-11-16",
   "a325c41fd918e22a": "2026-11-21",
@@ -8329,6 +8280,7 @@
   "a37f32c736abcef0": "2026-11-14",
   "a3de0bb2cfe8ad6d": "2026-11-21",
   "a43a2373bab7de33": "2026-11-24",
+  "a44dfd924a6c54a5": "2026-12-05",
   "a67e4808fe94719f": "2026-11-19",
   "a67e5e66e075ca1e": "2026-11-29",
   "a6ed11bc3ec6b497": "2026-11-17",
@@ -8342,12 +8294,14 @@
   "a94c60a55837c9ca": "2026-11-27",
   "a9b6e2cd11d35117": "2026-11-16",
   "a9f34b76fcc6d54c": "2026-11-21",
+  "aa094c6772274c77": "2026-12-05",
   "aa8633c863386b59": "2026-11-20",
   "aaebca5f6682572d": "2026-11-26",
   "ab069fbac438b620": "2026-11-15",
   "ac5df45e00ac5d57": "2026-11-18",
   "ac63da5907c901c5": "2026-11-29",
   "ac661c1b0b3a660b": "2026-11-15",
+  "ad22a68f537b463e": "2026-12-05",
   "ad81e20c649747a1": "2026-11-30",
   "adeaf6f455ee06a4": "2026-11-26",
   "aea45130f82e84be": "2026-11-20",
@@ -8356,13 +8310,13 @@
   "af17318c693b84ad": "2026-11-21",
   "af19957a97c276aa": "2026-11-17",
   "afcbb05f789bee19": "2026-11-30",
-  "b1b01a7d9b09c957": "2026-11-13",
   "b1bb6d40012d90cf": "2026-12-04",
   "b26a9decd488d369": "2026-11-30",
   "b30d63c96d18ef35": "2026-11-25",
-  "b48a6c03398c2d63": "2026-11-13",
   "b4bd7900e9cad7aa": "2026-11-26",
+  "b571e9e8a730db0c": "2026-12-05",
   "b579231f83c49fbe": "2026-12-03",
+  "b67916905a43aaf3": "2026-12-05",
   "b6878a433eee7479": "2026-11-14",
   "b75665400b5ef554": "2026-11-15",
   "b7f685edd14b354e": "2026-11-30",
@@ -8372,6 +8326,7 @@
   "b8de535fc79124f0": "2026-11-25",
   "b968b5b006655aeb": "2026-12-02",
   "ba6188615b851386": "2026-11-29",
+  "baca12967446e75b": "2026-12-05",
   "badd657c4aa59a3b": "2026-11-21",
   "bb1032f7c48658c1": "2026-11-16",
   "bb47a368e43eba4c": "2026-11-22",
@@ -8384,6 +8339,7 @@
   "be81354d8a302a35": "2026-11-14",
   "beb0c5ea9fcad0b7": "2026-11-23",
   "bfc89860cc4fcc14": "2026-11-29",
+  "c197ae6b42116641": "2026-12-05",
   "c34c4ac170739bfa": "2026-11-18",
   "c461eb76fda0ed83": "2026-11-15",
   "c501c6b363996f7b": "2026-11-29",
@@ -8396,6 +8352,7 @@
   "c7e5de5fee49fb0c": "2026-11-25",
   "c82336863a2d98b0": "2026-11-28",
   "c8321eecfefe0a98": "2026-11-27",
+  "c84b0c1a69532086": "2026-12-05",
   "c86bedfd75e97ca5": "2026-11-24",
   "c966e98a878a0490": "2026-11-17",
   "c97bca80e49471c5": "2026-11-19",
@@ -8404,7 +8361,6 @@
   "ca736531097e2947": "2026-12-03",
   "ca745ae0b2995641": "2026-11-28",
   "caea71644864d252": "2026-12-03",
-  "cb0e6cce33e54e51": "2026-11-13",
   "cb34a4e4588859f0": "2026-11-27",
   "cb776082c8bb3207": "2026-11-17",
   "cbb805a5de58f1e5": "2026-11-16",
@@ -8421,16 +8377,15 @@
   "cfb460a2700c1424": "2026-11-26",
   "cfc5d84749783a21": "2026-12-02",
   "d023a133e71fcf4e": "2026-12-03",
-  "d096a8a420fb437e": "2026-11-13",
   "d0a9990adb79a934": "2026-11-26",
   "d0b83026be95e613": "2026-11-16",
-  "d14fac5804e6adb9": "2026-11-13",
+  "d1946b8ed7fd6f27": "2026-12-05",
   "d1a8b60664721976": "2026-11-26",
   "d2821f03993381e2": "2026-11-25",
   "d29ae30d62981d1b": "2026-11-16",
   "d29e7781a9cac870": "2026-11-30",
-  "d3180c2e7e0ff7ed": "2026-11-13",
   "d342bac8f54f2296": "2026-11-27",
+  "d381bd655e958d6e": "2026-12-05",
   "d41873ee6e5dcf74": "2026-11-23",
   "d46b516a4c8344dc": "2026-11-14",
   "d4d4a585401956cd": "2026-11-19",
@@ -8449,6 +8404,7 @@
   "db84efd9f966004c": "2026-11-15",
   "dd8c26cd70853dc2": "2026-11-26",
   "ddca446dda758405": "2026-12-03",
+  "ddf319a549068e83": "2026-12-05",
   "de1b04aef2180495": "2026-11-15",
   "de23576704ff34f8": "2026-12-03",
   "de478ea7a63aa850": "2026-11-25",
@@ -8461,10 +8417,12 @@
   "e1da163523969220": "2026-11-24",
   "e23951d3f9719960": "2026-12-03",
   "e2dc4720e3e2b771": "2026-11-25",
+  "e2e4c1f1e6344863": "2026-12-05",
   "e2ee4ad335699ba8": "2026-11-25",
   "e3e924d5ad25a05a": "2026-11-19",
   "e4289062c2c5a087": "2026-11-25",
   "e5f23ea887a64757": "2026-11-23",
+  "e60e38ec0b08d98a": "2026-12-05",
   "e70df48852cf6196": "2026-11-24",
   "e835193ce520497d": "2026-12-04",
   "e85aa01f3c873740": "2026-12-04",
@@ -8482,7 +8440,6 @@
   "ef8096d74f5dfd33": "2026-11-24",
   "ef9ac47854f6637d": "2026-11-25",
   "f006871e2ded22bd": "2026-11-17",
-  "f0936848b231d767": "2026-11-13",
   "f0a746966dedf0f1": "2026-11-19",
   "f0d0f469e0bfee91": "2026-11-19",
   "f17647f3ca125b52": "2026-11-27",
@@ -8522,17 +8479,18 @@
   "ff4da9032d2d0257": "2026-11-21",
   "ff915f70f4b7a674": "2026-11-24"
  },
- "series_idx": 6,
+ "series_idx": 7,
  "series_log": {
   "2026-10-24": 0,
   "2026-10-31": 1,
   "2026-11-07": 2,
   "2026-11-14": 3,
   "2026-11-21": 4,
-  "2026-11-28": 5
+  "2026-11-28": 5,
+  "2026-12-05": 6
  },
  "topic_log": {
-  "AI agents & tool use": "2026-12-02",
+  "AI agents & tool use": "2026-12-05",
   "Distributed systems & databases": "2026-11-28",
   "Hearables & on-device audio AI": "2026-12-04",
   "Interpretability & safety": "2026-11-13",
@@ -8542,6 +8500,6 @@
   "On-device & efficient ML": "2026-12-03",
   "Recommendation & production ML": "2026-11-24",
   "Training & scaling": "2026-11-20",
-  "Wireless & acoustic sensing": "2026-12-02"
+  "Wireless & acoustic sensing": "2026-12-05"
  }
 }
