@@ -1,0 +1,846 @@
+{
+ "ctx": {
+  "date_long": "Sunday, December 6, 2026",
+  "weekday": "Sunday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-06 19:42:03+00:00",
+      "summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.0454,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "256419306859208a"
+     },
+     {
+      "title": "Gambian president wins third term in tight election",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-06 18:53:33+00:00",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 1.0193,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "05ea6067ceca7a25"
+     },
+     {
+      "title": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-06 21:07:43+00:00",
+      "summary": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 0.9948,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "fc65d0d35a820f5f"
+     },
+     {
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-06 20:46:57+00:00",
+      "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 0.9838,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "0d6cb3eadc1b9542"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-06 16:04:41+00:00",
+      "summary": "631 points \u00b7 244 comments on HN",
+      "duration_min": null,
+      "popularity": 631.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50784883",
+       "ago": "5h ago"
+      },
+      "score": 2.076,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "ace08883a7b03789"
+     },
+     {
+      "title": "Microsoft swore it didn\u2019t overpay for Facebook, then sold too soon",
+      "url": "https://www.geekwire.com/2026/microsoft-swore-it-didnt-overpay-for-facebook-then-sold-too-soon/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-06 18:09:40+00:00",
+      "summary": "In 2007, Microsoft defended its $240 million bet on Facebook at a $15 billion valuation. In November, Bloomberg reported that OpenAI, Microsoft's later bet, raised $11 billion at a valuation more than 80 times as high. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 2.0292,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "904ad81fa39800f4"
+     },
+     {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-06 13:36:11+00:00",
+      "summary": "498 points \u00b7 234 comments on HN",
+      "duration_min": null,
+      "popularity": 498.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50783703",
+       "ago": "7h ago"
+      },
+      "score": 1.9511,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "ee15c5b8f713bdb5"
+     },
+     {
+      "title": "\u2018A little piece of junk from Amazon\u2019: \u2018SNL\u2019 spoofs holiday gift-giving \u2014 and where all that plastic ends up",
+      "url": "https://www.geekwire.com/2026/a-little-piece-of-junk-from-amazon-snl-spoofs-holiday-gift-giving-and-where-all-that-plastic-ends-up/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-06 17:40:55+00:00",
+      "summary": "A fake Amazon ad on \"Saturday Night Live,\" hosted by Amanda Seyfried, starts with toe socks and sarcastic candles for people you barely know, and ends with a Dwight Schrute Funko Pop in a sea turtle's mouth. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 1.7498,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "c9a86904caeecb93"
+     },
+     {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-06 19:11:59+00:00",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 1.0104,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "de9e873ad9967df9"
+     },
+     {
+      "title": "The uncredited father of the CD has died",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-06 18:25:27+00:00",
+      "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 0.7671,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "356d99c3a25bd288"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-06 05:37:01+00:00",
+      "summary": "What we\u2019re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "15h ago"
+      },
+      "score": 2.1831,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "4889ad4e5a3e7b34"
+     },
+     {
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-05 23:12:52+00:00",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly,\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "22h ago"
+      },
+      "score": 1.7646,
+      "why": "",
+      "also_sections": [],
+      "ago": "22h ago",
+      "id": "a3e0cb11f00b6fc2"
+     },
+     {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-05 23:57:34+00:00",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "21h ago"
+      },
+      "score": 1.6409,
+      "why": "",
+      "also_sections": [],
+      "ago": "21h ago",
+      "id": "c8e95f0d66c80125"
+     },
+     {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-05 17:26:01+00:00",
+      "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "27h ago"
+      },
+      "score": 1.3502,
+      "why": "",
+      "also_sections": [],
+      "ago": "27h ago",
+      "id": "c8706e7d74f32a2e"
+     },
+     {
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-04 18:24:42+00:00",
+      "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "2d ago"
+      },
+      "score": 0.8059,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "5bdc46f36c4abc08"
+     },
+     {
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "source": "Import AI (Jack Clark)",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-11-30 13:31:36+00:00",
+      "summary": "What else reaches back in time besides AI?",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.5,
+      "extra": {
+       "ago": "6d ago"
+      },
+      "score": 0.7257,
+      "why": "",
+      "also_sections": [
+       "newsletters"
+      ],
+      "ago": "6d ago",
+      "id": "5cc76b6f6547d2f5"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+      "url": "https://arxiv.org/abs/2612.01891",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-01 14:23:23+00:00",
+      "summary": "In this technical report, we introduce TranscribePsy-250M, a family of compact multilingual speech recognition models for on-device use. TranscribePsy-250M-EU covers 25 European languages and uses CAFE, a feature distillation method with language-routed adapters. TranscribePsy-250M-EU-sub covers the eight languages of Multilingual LibriSpeech\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.01891",
+       "arxiv_id": "2612.01891",
+       "authors": "Tianchi Liu, Nicholas Moratelli, Mohammadreza Zolfaghari, Khurram Azeem Hashmi et al.",
+       "ago": "5d ago"
+      },
+      "score": 2.177,
+      "why": "",
+      "also_sections": [],
+      "ago": "5d ago",
+      "id": "15bc7d46f4b64ff9"
+     },
+     {
+      "title": "EchoChat: An Intelligent Audio SoC Featuring an Ultra-Low Latency, Low-Power Keyword Spotting Accelerator",
+      "url": "https://arxiv.org/abs/2612.01391",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-01 09:37:46+00:00",
+      "summary": "With the rising demand for voice-activated devices in the internet of things (IoT), optimizing keyword spotting (KWS) for minimal latency, power, and hardware cost remains a critical challenge. This paper introduces EchoChat, an intelligent system-on-chip (SoC) featuring an ultra-low latency, low-power KWS accelerator tailored for real-time voice\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.01391",
+       "arxiv_id": "2612.01391",
+       "authors": "Huihong Liang, Longtao Huang, Zhiyi Zeng, Youquan Wang et al.",
+       "ago": "5d ago"
+      },
+      "score": 2.1421,
+      "why": "",
+      "also_sections": [],
+      "ago": "5d ago",
+      "id": "5360c5b519c3e7ef"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots",
+      "url": "https://arxiv.org/abs/2612.04953",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-03 04:21:15+00:00",
+      "summary": "Autonomous robots increasingly rely on vision-language and vision-language-action models for perception and reasoning, but running these models at every control step repeats work whose results are often still valid. This survey examines system-level approaches to reducing this redundancy through three complementary dimensions: scheduling, which\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.04953",
+       "arxiv_id": "2612.04953",
+       "authors": "Kin Chit Chao, Shu Jui Chang, Di Wu",
+       "ago": "3d ago"
+      },
+      "score": 1.2026,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "7359e1e07ed0d979"
+     },
+     {
+      "title": "Activation-Aware Balancing of Fused CPU and GPU Expert Execution for Offline MoE Inference",
+      "url": "https://arxiv.org/abs/2611.40668",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-11-30 08:27:51+00:00",
+      "summary": "Frontier Mixture-of-Experts (MoE) models do not fit in single commodity GPU memory, so their routed experts stay in host memory and the CPU and GPU compute them together. The expert activation pattern of an MoE call, characterized by the number of activated experts and the tokens routed to each, affects the relative efficiency of CPU and GPU\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2611.40668",
+       "arxiv_id": "2611.40668",
+       "authors": "Borui Xu, Weihao Cui, Yao Chen, Weiguo Liu et al.",
+       "ago": "6d ago"
+      },
+      "score": 1.1159,
+      "why": "",
+      "also_sections": [],
+      "ago": "6d ago",
+      "id": "ecd6b2702cddee06"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
+      "source": "Latent Space The AI Engineer Podcast",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-04 19:38:29+00:00",
+      "summary": "Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion ( https://techcrunch.com/2026/05/04/anthropic-and-open...",
+      "duration_min": 75,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3",
+       "ago": "2d ago"
+      },
+      "score": 1.4603,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "02ec769a046332f5"
+     },
+     {
+      "title": "Can A.I. Help You Get a Second Date?",
+      "url": "https://www.nytimes.com/column/hard-fork",
+      "source": "Hard Fork",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-04 11:06:59+00:00",
+      "summary": "\u201cPerhaps Claude\u2019s first advice should have been, \u2018Don\u2019t record these women without telling them that you\u2019re recording them.\u2019\u201d",
+      "duration_min": 58,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/1a76ed5c-4d57-46df-8ae2-190a52804946/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=1a76ed5c-4d57-46df-8ae2-190a52804946&feed=6HKOhNgS",
+       "ago": "2d ago"
+      },
+      "score": 0.7046,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "4802e16531eabf86"
+     },
+     {
+      "title": "The Almost Perfect Match",
+      "url": "https://www.radiolab.org",
+      "source": "Radiolab",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-04 15:00:00+00:00",
+      "summary": "You can cut an organ out of one person and stitch it into another person. But that\u2019s the easy part.",
+      "duration_min": 55,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "audio": "https://pscrb.fm/rss/p/mgln.ai/e/14/prfx.byspotify.com/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/758af4c0-a2c3-47ec-a2d8-05f41bfbde51/episodes/e82adf81-cf24-4640-ae3f-a8c0c8366c53/audio/128/default.mp3?aid=rss_feed&awCollectionId=758af4c0-a2c3-47ec-a2d8-05f41bfbde51&awEpisodeId=e82adf81-cf24-4640-ae3f-a8c0c8366c53&feed=EmVW7VGp",
+       "ago": "2d ago"
+      },
+      "score": 0.5754,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "f8937822d5ed3bf8"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "How to Repair Harm \u2014 in Relationships and Nations | Aria Florant | TED",
+      "url": "https://www.youtube.com/watch?v=gsHOvTvSJ_0",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-06 16:00:32+00:00",
+      "summary": "Aria Florant cofounded a nonprofit to help accelerate the reparations movement in the US \u2026 but less than a year in, her partnership with her own cofounder fell apart. Drawing on what brought the two of them back together \u2014 plus lessons from South\u2026",
+      "duration_min": null,
+      "popularity": 20.253,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/gsHOvTvSJ_0/hqdefault.jpg",
+       "ago": "5h ago"
+      },
+      "score": 0.927,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "6ae4970a13e52c2d"
+     }
+    ]
+   },
+   {
+    "id": "newsletters",
+    "title": "\ud83d\udcec Sunday newsletter catch-up",
+    "items": [
+     {
+      "title": "Inside tech\u2019s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+      "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "source": "Lenny's Newsletter",
+      "section": "newsletters",
+      "kind": "article",
+      "published": "2026-12-06 13:31:28+00:00",
+      "summary": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 1.5952,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "7b997d14009cf47b"
+     },
+     {
+      "title": "\ud83e\udde0 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+      "source": "Lenny's Newsletter",
+      "section": "newsletters",
+      "kind": "article",
+      "published": "2026-12-05 17:02:08+00:00",
+      "summary": "Community Wisdom 308",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "28h ago"
+      },
+      "score": 1.0011,
+      "why": "",
+      "also_sections": [],
+      "ago": "28h ago",
+      "id": "3fb5e55cf48d40d5"
+     },
+     {
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "source": "Import AI (Jack Clark)",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-11-30 13:31:36+00:00",
+      "summary": "What else reaches back in time besides AI?",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.5,
+      "extra": {
+       "ago": "6d ago"
+      },
+      "score": 0.7257,
+      "why": "",
+      "also_sections": [
+       "newsletters"
+      ],
+      "ago": "6d ago",
+      "id": "5cc76b6f6547d2f5"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-06:on-device-efficient-ml-4-new-papers",
+    "label": "Topic episode \u00b7 On-device & efficient ML",
+    "title": "On-device & efficient ML: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier",
+      "url": "https://arxiv.org/abs/2612.04985",
+      "kind": "paper"
+     },
+     {
+      "title": "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping",
+      "url": "https://arxiv.org/abs/2611.39190",
+      "kind": "paper"
+     },
+     {
+      "title": "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization",
+      "url": "https://arxiv.org/abs/2612.01389",
+      "kind": "paper"
+     },
+     {
+      "title": "Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs",
+      "url": "https://arxiv.org/abs/2611.38968",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-06:multimodal-vision-language-2-new-papers-2-more",
+    "label": "Topic episode \u00b7 Multimodal & vision-language",
+    "title": "Multimodal & vision-language: 2 new papers + 2 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model | Ai2 - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3d0NOSkZBeVRiQUxDSTFXejhwUHBSbDQtZ1Y2czNBSmlVQi1pWjJzeS13ZWsxUHphLXBfX0M3YW9RSG53V1E?oc=5",
+      "kind": "article"
+     },
+     {
+      "title": "Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83VG42WGZwa2swS1NJSXlUMWw4RmxVcVNIWUgydTJ6QmtJTGlWNjRGYmljRl9ZOTBpaW15T2J2NnJnY1BTSUNiRQ?oc=5",
+      "kind": "article"
+     },
+     {
+      "title": "Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G",
+      "url": "https://arxiv.org/abs/2611.37337",
+      "kind": "paper"
+     },
+     {
+      "title": "Look Again, Then Trust: Question-Conditioned Zooming for Low-Resolution VLM Inference",
+      "url": "https://arxiv.org/abs/2612.05322",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 27,
+  "read_min": 69,
+  "listen_min": 203,
+  "generated": "1:17 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "On-device & efficient ML",
+   "title": "On-device & efficient ML: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.04985",
+     "item_ids": [
+      "cf93fdc24286325c"
+     ],
+     "title": "A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.04985",
+     "page": "https://arxiv.org/abs/2612.04985",
+     "topic": "On-device & efficient ML",
+     "hits": 2,
+     "score": 2.3281,
+     "added": "2026-12-04"
+    },
+    {
+     "added": "2026-11-30",
+     "hits": 2,
+     "id": "arxiv:2611.39190",
+     "item_ids": [
+      "b4e37cea283d4bff"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.39190",
+     "score": 2.196,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping",
+     "topic": "On-device & efficient ML",
+     "url": "https://arxiv.org/pdf/2611.39190"
+    },
+    {
+     "added": "2026-12-03",
+     "hits": 2,
+     "id": "arxiv:2612.01389",
+     "item_ids": [
+      "a3bedea2387857bf"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.01389",
+     "score": 2.1577,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization",
+     "topic": "On-device & efficient ML",
+     "url": "https://arxiv.org/pdf/2612.01389"
+    },
+    {
+     "added": "2026-11-30",
+     "hits": 2,
+     "id": "arxiv:2611.38968",
+     "item_ids": [
+      "de5be3eb6db74c28"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.38968",
+     "score": 2.1037,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs",
+     "topic": "On-device & efficient ML",
+     "url": "https://arxiv.org/pdf/2611.38968"
+    }
+   ],
+   "date": "2026-12-06",
+   "key": "ep:2026-12-06:on-device-efficient-ml-4-new-papers",
+   "item_ids": [
+    "cf93fdc24286325c",
+    "b4e37cea283d4bff",
+    "a3bedea2387857bf",
+    "de5be3eb6db74c28"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "Multimodal & vision-language",
+   "title": "Multimodal & vision-language: 2 new papers + 2 more",
+   "sources": [
+    {
+     "id": "bd6d3e6733b37417",
+     "item_ids": [
+      "bd6d3e6733b37417"
+     ],
+     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model | Ai2 - Allen Institute for Artificial Intelligence",
+     "kind": "article",
+     "section": "ai",
+     "source": "AI2 blog",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3d0NOSkZBeVRiQUxDSTFXejhwUHBSbDQtZ1Y2czNBSmlVQi1pWjJzeS13ZWsxUHphLXBfX0M3YW9RSG53V1E?oc=5",
+     "page": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3d0NOSkZBeVRiQUxDSTFXejhwUHBSbDQtZ1Y2czNBSmlVQi1pWjJzeS13ZWsxUHphLXBfX0M3YW9RSG53V1E?oc=5",
+     "topic": "Multimodal & vision-language",
+     "hits": 2,
+     "score": 2.9985,
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ed71524673a6c3e5",
+     "item_ids": [
+      "ed71524673a6c3e5"
+     ],
+     "title": "Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model - Allen Institute for Artificial Intelligence",
+     "kind": "article",
+     "section": "ai",
+     "source": "AI2 blog",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83VG42WGZwa2swS1NJSXlUMWw4RmxVcVNIWUgydTJ6QmtJTGlWNjRGYmljRl9ZOTBpaW15T2J2NnJnY1BTSUNiRQ?oc=5",
+     "page": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83VG42WGZwa2swS1NJSXlUMWw4RmxVcVNIWUgydTJ6QmtJTGlWNjRGYmljRl9ZOTBpaW15T2J2NnJnY1BTSUNiRQ?oc=5",
+     "topic": "Multimodal & vision-language",
+     "hits": 2,
+     "score": 2.988,
+     "added": "2026-12-04"
+    },
+    {
+     "added": "2026-11-30",
+     "hits": 3,
+     "id": "arxiv:2611.37337",
+     "item_ids": [
+      "f383928b3fb60102"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.37337",
+     "score": 2.5415,
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "title": "Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G",
+     "topic": "Multimodal & vision-language",
+     "url": "https://arxiv.org/pdf/2611.37337"
+    },
+    {
+     "id": "arxiv:2612.05322",
+     "item_ids": [
+      "256962661d5ed2cb"
+     ],
+     "title": "Look Again, Then Trust: Question-Conditioned Zooming for Low-Resolution VLM Inference",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.05322",
+     "page": "https://arxiv.org/abs/2612.05322",
+     "topic": "Multimodal & vision-language",
+     "hits": 3,
+     "score": 1.7517,
+     "added": "2026-12-04"
+    }
+   ],
+   "date": "2026-12-06",
+   "key": "ep:2026-12-06:multimodal-vision-language-2-new-papers-2-more",
+   "item_ids": [
+    "bd6d3e6733b37417",
+    "ed71524673a6c3e5",
+    "f383928b3fb60102",
+    "256962661d5ed2cb"
+   ]
+  }
+ ]
+}
