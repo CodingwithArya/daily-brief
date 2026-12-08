@@ -1,0 +1,919 @@
+{
+ "ctx": {
+  "date_long": "Monday, December 7, 2026",
+  "weekday": "Monday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "NSA Weighs Clearances for AI Cryptography Work as Google, OpenAI and Anthropic Pause Research, Reuters Says - FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbUkzeEZ0aG92U0F6RkE0ZGNNNjFIZWEtLXJmbkZQUEZYbGJsODZ3cm03MXMwRkVoSmg2VUhCOGtpZlFXaHcwNkh4dFRkUy1WU3N6Um5HeTVfQjk2UlVhenBHRU02Z3FmSmh2X0FUdXU0ajJMN1NBZUhkbFZYRTFINw?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-07 08:59:39+00:00",
+      "summary": "NSA Weighs Clearances for AI Cryptography Work as Google, OpenAI and Anthropic Pause Research, Reuters Says \u00a0\u00a0 FinanceFeeds",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "17h ago"
+      },
+      "score": 1.3517,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "0b9a48fad65cf4b2"
+     },
+     {
+      "title": "Google, OpenAI, and Anthropic Halt Cryptography Research at NSA\u2019s Request - ForkLog",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZTNSdy03UU5ZYlUzUWItTEt1cV96WGtQWDhHRDRmaFgxRkEyUmVselFlNFBZXzd3bFdGZ19FUC1CdkZrbklzNjlxNzlRdF80NGFZdFk3a0Yyd3g2ajNGb0ZYZ1RzbFBQRThscFZReWhGeDhoYkV2YzladjlXdkgtaUJXclZjRTU0MHR1T2cwb1VUaFhrRUNDWjRB?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-07 06:03:22+00:00",
+      "summary": "Google, OpenAI, and Anthropic Halt Cryptography Research at NSA\u2019s Request \u00a0\u00a0 ForkLog",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "20h ago"
+      },
+      "score": 1.2722,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "4467f0d29804323a"
+     },
+     {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-07 10:49:32+00:00",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 1.2667,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "2c5eff4a1093de93"
+     },
+     {
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-07 10:47:52+00:00",
+      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 1.2659,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "75496375c3449867"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-07 10:46:20+00:00",
+      "summary": "514 points \u00b7 168 comments on HN",
+      "duration_min": null,
+      "popularity": 514.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50793627",
+       "ago": "16h ago"
+      },
+      "score": 1.9503,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "13c3fc951862a2c1"
+     },
+     {
+      "title": "Amazon confirms it\u2019s testing rolling delivery robots that climb stairs, after sightings in Austin",
+      "url": "https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-08 01:21:05+00:00",
+      "summary": "Amazon confirmed Monday that it\u2019s testing four-legged, wheeled robots that carry packages from delivery vans to doorsteps in Austin. The small-scale tests, closely supervised by Amazon staff, follow its March acquisition of robotics startup Rivr. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.8602,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "cd14802f11d4d55a"
+     },
+     {
+      "title": "Tech vet\u2019s Seattle studio lets clients walk life-size floor plans and move walls before they build",
+      "url": "https://www.geekwire.com/2026/tech-vets-seattle-studio-lets-clients-walk-life-size-floor-plans-and-move-walls-before-they-build/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-07 15:49:44+00:00",
+      "summary": "Former Meta product manager Dom Remy and his wife Amanda opened Washington's first Walk Your Plans studio, where six projectors beam blueprints onto a 50-by-50-foot floor so clients can catch costly mistakes before construction starts. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 1.8198,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "e73a84ab2d4958b1"
+     },
+     {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-06 22:53:09+00:00",
+      "summary": "581 points \u00b7 162 comments on HN",
+      "duration_min": null,
+      "popularity": 581.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50788769",
+       "ago": "28h ago"
+      },
+      "score": 1.4723,
+      "why": "",
+      "also_sections": [],
+      "ago": "28h ago",
+      "id": "597141b7e5cc75ae"
+     },
+     {
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-08 02:25:21+00:00",
+      "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 0.7856,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "ebc9280f8e85023e"
+     },
+     {
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-07 22:30:19+00:00",
+      "summary": "Alleged tampering went on for 5 years.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 0.6957,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "2cdbaf77c735b93d"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-07 23:57:32+00:00",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 3.5442,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "6efee48bd70a50a6"
+     },
+     {
+      "title": "Can coding agents accelerate social science? - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-07 20:15:35+00:00",
+      "summary": "Can coding agents accelerate social science? \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "6h ago"
+      },
+      "score": 2.541,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "78cbb23ae43aab9f"
+     },
+     {
+      "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54NDd2UENPNzJjZ1ZHWHE3QWRYX2tmYk5uU0drY3VVcG0wUHpZVzFaTktWbkU5anRzcWFxazRBLTJoNEV1OWJTU3MyQkthd2tsTDNac2ZXYw?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-07 17:30:01+00:00",
+      "summary": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "9h ago"
+      },
+      "score": 2.4786,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "12704152aacf0c4a"
+     },
+     {
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-07 07:03:41+00:00",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s .\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.6876,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "4072fa258d4cf6fb"
+     },
+     {
+      "title": "Ai2 Playground - Ai2 Playground",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yS3pQTEk0b1pJTWJnZDhQRUctWG05OG12RUVFVEZjdkswNXh5dlNzUFlwXzFLZlJjTDd6eFVDVnRYLW01STY0YXZuUk9hVjBPalQzc21kcFNObkE?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-03 20:46:48+00:00",
+      "summary": "Ai2 Playground \u00a0\u00a0 Ai2 Playground",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "4d ago"
+      },
+      "score": 1.5158,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "6144131aa17a05cd"
+     },
+     {
+      "title": "RSI's human factors",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "source": "Interconnects (Nathan Lambert",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-07 22:01:39+00:00",
+      "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 1.2575,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "a472c2a4d6132584"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Generative AI for Glucose Level Prediction Using Wearable Devices",
+      "url": "https://arxiv.org/abs/2612.08412",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-04 23:18:52+00:00",
+      "summary": "Reliable continuous glucose monitoring is crucial for diabetes management, yet current invasive techniques hinder patient adherence and quality of life. This research explores the application of generative artificial intelligence models for non-invasive blood glucose prediction using data from wearable devices, thereby reducing patients'\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.08412",
+       "arxiv_id": "2612.08412",
+       "authors": "Zdenek Snajdr, Martin Brun, Corin Otesteanu, Carlo Menon",
+       "ago": "3d ago"
+      },
+      "score": 2.2722,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "7c6e74d19a473438"
+     },
+     {
+      "title": "AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables",
+      "url": "https://arxiv.org/abs/2612.06755",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-04 03:03:50+00:00",
+      "summary": "Internet-of-Things (IoT) wearable human activity recognition (HAR) can suffer from identity swaps and coordinated manipulation of sensor streams even when individual inertial waveforms remain plausible. We study the narrower, testable question of whether authenticated torso-worn sensors can anchor the integrity of wrist streams from multiple\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.06755",
+       "arxiv_id": "2612.06755",
+       "authors": "Halil Dursunoglu",
+       "ago": "3d ago"
+      },
+      "score": 2.0744,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "4c90ac35ab11ac5b"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "source": "Meta Engineering",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-07 17:00:57+00:00",
+      "summary": "We\u2019re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta\u2019s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for our ads inference service and helped one [...] Read\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "9h ago"
+      },
+      "score": 2.4333,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "00192d15d834b903"
+     },
+     {
+      "title": "An AI-Native Multi-Agent Resource Provisioning Framework for Right-Sizing Agentic AI Workloads on Kubernetes",
+      "url": "https://arxiv.org/abs/2612.08643",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-05 07:21:53+00:00",
+      "summary": "Agentic AI workloads for coding, math, and science are increasingly hosted as long-running pods on GPU-based Kubernetes (K8s) clusters, where a CPU- and DRAM-side harness holds the tools and the loop runtime, driving rounds that alternate tool execution with GPU-side LLM inference. Each job's footprint fluctuates between CPU-heavy tool phases and\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.08643",
+       "arxiv_id": "2612.08643",
+       "authors": "Jinghua Wang, Asser Tantawi, Vishakha Ramani, Srinivasan Parthasarathy et al.",
+       "ago": "2d ago"
+      },
+      "score": 1.8127,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "4f19f242111ce225"
+     },
+     {
+      "title": "Unison: Byzantine Fault Tolerant LLM Inference on Heterogeneous GPUs",
+      "url": "https://arxiv.org/abs/2612.08359",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-04 22:05:07+00:00",
+      "summary": "Users, agents, and third parties increasingly act on LLM output, yet they cannot check that it is what the model computes. Byzantine fault-tolerant (BFT) replication lets independent providers vouch for a computation, assuming that correct replicas return the same result. However, GPUs of different types compute different bits for the same\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.08359",
+       "arxiv_id": "2612.08359",
+       "authors": "Alberto Sonnino, Lefteris Kokoris Kogias",
+       "ago": "3d ago"
+      },
+      "score": 1.7328,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "7537af7996404f87"
+     },
+     {
+      "title": "What Is Machine Unlearning And How It Works",
+      "url": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-07 16:31:03+00:00",
+      "summary": "In this article, we\u2019re going to look at what machine unlearning is and how it works.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 1.1194,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "0772ba2e7c4a4df1"
+     },
+     {
+      "title": "TLA+'s sudden rise to stardom",
+      "url": "https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html",
+      "source": "Murat Demirbas (Metadata)",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-07 01:44:42+00:00",
+      "summary": "It only took 30+ years for TLA+ to become an overnight success. Now everyone is talking about TLA+. It feels surreal, really. Two weeks ago on Monday, I was listening to Tobi L\u00fctke on David Senra's podcast, mostly about why Jensen needs to return to NVIDIA. (The episode came out on Sunday, and Jensen was already back on that Monday morning.) I was driving home from MongoDB's Palo Alto office,\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "25h ago"
+      },
+      "score": 1.1047,
+      "why": "",
+      "also_sections": [],
+      "ago": "25h ago",
+      "id": "4fe7c5d668cc6df4"
+     },
+     {
+      "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-07 17:01:02+00:00",
+      "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "9h ago"
+      },
+      "score": 1.0295,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "64add71e3af4fb55"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "LEGO",
+      "url": "https://www.acquired.fm/episodes/lego",
+      "source": "Acquired",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-07 03:09:48+00:00",
+      "summary": "The LEGO Group has become the world\u2019s biggest toy company with a single product\u2026 Sort of. LEGO\u2019s genius is that it isn\u2019t a product, but rather an entire system upon which products are built. And it has become so much more. It\u2019s a canvas for artists. It\u2019s the premier experiential platform for\u2026",
+      "duration_min": 241,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "audio": "https://pscrb.fm/rss/p/media.transistor.fm/4ee1874c/0e5413b4.mp3",
+       "ago": "23h ago"
+      },
+      "score": 1.0286,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "e08d45c80366773d"
+     },
+     {
+      "title": "Ask Me Anything | December 2026",
+      "url": "https://preposterousuniverse.com/podcast/2026/12/07/ama-december-2026/",
+      "source": "Sean Carroll's Mindscape",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-07 11:49:00+00:00",
+      "summary": "Welcome to the December 2026 Ask Me Anything episode of Mindscape! These monthly excursions are funded by Patreon supporters (who are also the ones asking the questions). We take questions asked by Patreons, whittle them down to a more manageable number -- based primarily on whether I have\u2026",
+      "duration_min": 219,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/1d1ac211-8392-45fe-82db-99fa7f77076e/ama_Dec_2026.mp3?dest-id=5264190",
+       "ago": "15h ago"
+      },
+      "score": 0.724,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "0f86999e9bca7df9"
+     },
+     {
+      "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+      "url": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
+      "source": "Huberman Lab",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-07 09:00:00+00:00",
+      "summary": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation,\u2026",
+      "duration_min": 134,
+      "popularity": 0.0,
+      "weight": 0.7,
+      "extra": {
+       "audio": "https://traffic.megaphone.fm/SCIM2502212506.mp3",
+       "ago": "17h ago"
+      },
+      "score": 0.6223,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "e53527f679145d9e"
+     },
+     {
+      "title": "Eisenkot's Emergency Government, Schumer's Last Term, Nvidia And Trump Administration",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067813/eisenkots-emergency-government-schumers-last-term-nvidia-and-trump-administration",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-07 11:07:47+00:00",
+      "summary": "Israeli opposition leader Gadi Eisenkot has assembled a minority coalition that could end Prime Minister Benjamin Netanyahu\u2019s time in power and reshape Israel\u2019s relationship with its neighbors. Senate Democratic leader Chuck Schumer announced he will retire at the end of his term, as Congress\u2026",
+      "duration_min": 13,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/a6eb9d5c-03ad-4c89-a7c1-7dc4043a2cac/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=a6eb9d5c-03ad-4c89-a7c1-7dc4043a2cac&feed=HMwRVgVt&t=podcast&e=nx-s1-6067813&p=510318&d=804&size=12865663",
+       "ago": "15h ago"
+      },
+      "score": 0.5798,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "6d60b04abca42447"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "source": "AI Explained",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-07 15:40:40+00:00",
+      "summary": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic\u2019s proposal and Dario\u2019s new essay, to OpenAI\u2019s bold move and TheInformation leaks. Plus,\u2026",
+      "duration_min": null,
+      "popularity": 76.306,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/S402tNrNeg4/hqdefault.jpg",
+       "ago": "11h ago"
+      },
+      "score": 2.0845,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "d65ab3fa5653b999"
+     },
+     {
+      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+      "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
+      "source": "Fireship",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-07 20:21:17+00:00",
+      "summary": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013 Taylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in. Want more Fireship? \ud83d\uddde\ufe0f Newsletter:\u2026",
+      "duration_min": null,
+      "popularity": 407.262,
+      "weight": 1.2,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/ICptdNWO4S0/hqdefault.jpg",
+       "ago": "6h ago"
+      },
+      "score": 1.9719,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "e2fb6a25258a8b2c"
+     },
+     {
+      "title": "The Skilled Workers That the Economy Is Overlooking | Tonya Hicks | TED",
+      "url": "https://www.youtube.com/watch?v=qzcpdqdxeKo",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-07 17:00:24+00:00",
+      "summary": "Union electrician Tonya Hicks is one of very few women in her trade, and for years she had to fight people\u2019s assumptions just to do her job. Then one day at a steel mill, her crew put their own work on the line for her. Drawing on more than two\u2026",
+      "duration_min": null,
+      "popularity": 27.932,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/qzcpdqdxeKo/hqdefault.jpg",
+       "ago": "9h ago"
+      },
+      "score": 0.9392,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "d662ec080d55e491"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-07:wireless-acoustic-sensing-4-new-papers",
+    "label": "Topic episode \u00b7 Wireless & acoustic sensing",
+    "title": "Wireless & acoustic sensing: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "A Frequency-Splitting-Based Implant-Side IC for Wireless Power Transfer and Bidirectional Communication",
+      "url": "https://arxiv.org/abs/2612.01064",
+      "kind": "paper"
+     },
+     {
+      "title": "Ambient Backscattering using Uplink Sounding Reference Signals of a Commercial 4G Smartphone",
+      "url": "https://arxiv.org/abs/2611.39644",
+      "kind": "paper"
+     },
+     {
+      "title": "Generative AI for Glucose Level Prediction Using Wearable Devices",
+      "url": "https://arxiv.org/abs/2612.08412",
+      "kind": "paper"
+     },
+     {
+      "title": "A 65 nm Sleep Monitoring IC with Integrated Multi-Modal Neural Interface and Mixed-Precision Deep Learning Accelerator",
+      "url": "https://arxiv.org/abs/2612.01100",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-07:llm-reasoning-test-time-compute-2-new-papers-2-mor",
+    "label": "Topic episode \u00b7 LLM reasoning & test-time compute",
+    "title": "LLM reasoning & test-time compute: 2 new papers + 2 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "kind": "article"
+     },
+     {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning | Ai2 - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rTmNNVVBQSy1fbnhVTFJWX29rUGNqMS1PTkN1dTk1LTUzd2lvYUVGUEZYeFpXU2tjQ1J5V1VaMjJneXRrXzY0bHdn?oc=5",
+      "kind": "article"
+     },
+     {
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.02448",
+      "kind": "paper"
+     },
+     {
+      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+      "url": "https://arxiv.org/abs/2612.02425",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 31,
+  "read_min": 72,
+  "listen_min": 652,
+  "generated": "6:59 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "Wireless & acoustic sensing",
+   "title": "Wireless & acoustic sensing: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.01064",
+     "item_ids": [
+      "29929cf523cdcb76"
+     ],
+     "title": "A Frequency-Splitting-Based Implant-Side IC for Wireless Power Transfer and Bidirectional Communication",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.01064",
+     "page": "https://arxiv.org/abs/2612.01064",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 2.9381,
+     "added": "2026-12-03"
+    },
+    {
+     "added": "2026-12-03",
+     "hits": 2,
+     "id": "arxiv:2611.39644",
+     "item_ids": [
+      "2b02ce65603bb8eb"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.39644",
+     "score": 2.4215,
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "title": "Ambient Backscattering using Uplink Sounding Reference Signals of a Commercial 4G Smartphone",
+     "topic": "Wireless & acoustic sensing",
+     "url": "https://arxiv.org/pdf/2611.39644"
+    },
+    {
+     "id": "arxiv:2612.08412",
+     "item_ids": [
+      "7c6e74d19a473438"
+     ],
+     "title": "Generative AI for Glucose Level Prediction Using Wearable Devices",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.08412",
+     "page": "https://arxiv.org/abs/2612.08412",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 2.2722,
+     "added": "2026-12-07"
+    },
+    {
+     "id": "arxiv:2612.01100",
+     "item_ids": [
+      "6a6f66f056908456"
+     ],
+     "title": "A 65 nm Sleep Monitoring IC with Integrated Multi-Modal Neural Interface and Mixed-Precision Deep Learning Accelerator",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.01100",
+     "page": "https://arxiv.org/abs/2612.01100",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 1,
+     "score": 2.2664,
+     "added": "2026-12-03"
+    }
+   ],
+   "date": "2026-12-07",
+   "key": "ep:2026-12-07:wireless-acoustic-sensing-4-new-papers",
+   "item_ids": [
+    "29929cf523cdcb76",
+    "2b02ce65603bb8eb",
+    "7c6e74d19a473438",
+    "6a6f66f056908456"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "LLM reasoning & test-time compute",
+   "title": "LLM reasoning & test-time compute: 2 new papers + 2 more",
+   "sources": [
+    {
+     "id": "6efee48bd70a50a6",
+     "item_ids": [
+      "6efee48bd70a50a6"
+     ],
+     "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+     "kind": "article",
+     "section": "ai",
+     "source": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/7/llm/",
+     "page": "https://simonwillison.net/2026/Dec/7/llm/",
+     "topic": "LLM reasoning & test-time compute",
+     "hits": 2,
+     "score": 3.5442,
+     "added": "2026-12-07"
+    },
+    {
+     "id": "7f7efdabac2f019d",
+     "item_ids": [
+      "7f7efdabac2f019d"
+     ],
+     "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning | Ai2 - Allen Institute for Artificial Intelligence",
+     "kind": "article",
+     "section": "ai",
+     "source": "AI2 blog",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rTmNNVVBQSy1fbnhVTFJWX29rUGNqMS1PTkN1dTk1LTUzd2lvYUVGUEZYeFpXU2tjQ1J5V1VaMjJneXRrXzY0bHdn?oc=5",
+     "page": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rTmNNVVBQSy1fbnhVTFJWX29rUGNqMS1PTkN1dTk1LTUzd2lvYUVGUEZYeFpXU2tjQ1J5V1VaMjJneXRrXzY0bHdn?oc=5",
+     "topic": "LLM reasoning & test-time compute",
+     "hits": 2,
+     "score": 3.0973,
+     "added": "2026-12-03"
+    },
+    {
+     "added": "2026-12-03",
+     "hits": 2,
+     "id": "arxiv:2612.02448",
+     "item_ids": [
+      "becb796518b9e18a"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.02448",
+     "score": 2.2716,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+     "topic": "LLM reasoning & test-time compute",
+     "url": "https://arxiv.org/pdf/2612.02448"
+    },
+    {
+     "added": "2026-12-03",
+     "hits": 2,
+     "id": "arxiv:2612.02425",
+     "item_ids": [
+      "dd1bc6d3b044a95b"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.02425",
+     "score": 2.271,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+     "topic": "LLM reasoning & test-time compute",
+     "url": "https://arxiv.org/pdf/2612.02425"
+    }
+   ],
+   "date": "2026-12-07",
+   "key": "ep:2026-12-07:llm-reasoning-test-time-compute-2-new-papers-2-mor",
+   "item_ids": [
+    "6efee48bd70a50a6",
+    "7f7efdabac2f019d",
+    "becb796518b9e18a",
+    "dd1bc6d3b044a95b"
+   ]
+  }
+ ]
+}
