@@ -1,0 +1,898 @@
+{
+ "ctx": {
+  "date_long": "Tuesday, December 8, 2026",
+  "weekday": "Tuesday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "Five U.S. state leaders want to delay Anthropic\u2019s index entry, citing SpaceX volatility: Reuters exclusive - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnU2bVJnUVQ3eFgwTzdoTmdmVjRYR0p4Y1hnQ1FxM0RicDdONlc1LUk5UHptMVZwOWYwVWo3WU5aTGJzZk9UMWV5TWZPSEZHR1NCSExkVHpKNUh4TE5HWjdRX0xKUE4yT2JiWS1hZFlQNEVsOXJMVV9MTUZUQlNocmV5cmRUeGlELUVObW9VSTU4S2hFMWZqSzQ4dFBadjQ0N2s3TVk2dDN1aTVFSm1aZXBMdVZwTjdpQUE0aGVkVXNSSzE4WXlIUGt1RUtxei1TY1QyT3hJUjlLZURrdTRSaGpwMkg?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-08 14:35:09+00:00",
+      "summary": "Five U.S. state leaders want to delay Anthropic\u2019s index entry, citing SpaceX volatility: Reuters exclusive \u00a0\u00a0 BNN Bloomberg",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "9h ago"
+      },
+      "score": 1.357,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "9841e99854c00e0e"
+     },
+     {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-08 17:47:05+00:00",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "6h ago"
+      },
+      "score": 1.2689,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "86e4014134fe51c2"
+     },
+     {
+      "title": "Amazon, Microsoft ordered to comply with EU\u2019s Big Tech gatekeeper rules - Global Banking & Finance Review",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaXZKbjZHN1R2R2ZtLTRwYmFkMTR0RnJ0dlRMeERnNmJqZzRnc3FWXzdnTEx3UWNSMHlkSHhuXzBDTkNlMzlhVmZPNGs1elBJSmw3dXBOV3VzVlFITExwSHZFelVmdDlGaW9ibkIyd0tFa1piQVF4RlV6RERDYWZqODB5U0xMQTlOZkp5SnhOemVMZkstSnpUbktkZHFLVjdNQUJN?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-08 09:06:26+00:00",
+      "summary": "Amazon, Microsoft ordered to comply with EU\u2019s Big Tech gatekeeper rules \u00a0\u00a0 Global Banking & Finance Review",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "14h ago"
+      },
+      "score": 1.1828,
+      "why": "",
+      "also_sections": [],
+      "ago": "14h ago",
+      "id": "cfe78c2c6226ff32"
+     },
+     {
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-08 23:10:52+00:00",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0678,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "d35e62003f169be8"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Brex acquires Seattle AI startup Logic to build agents for finance teams",
+      "url": "https://www.geekwire.com/2026/brex-acquires-seattle-ai-startup-logic-to-build-agents-for-finance-teams/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-08 18:04:56+00:00",
+      "summary": "Logic CEO Steve Krenzel returns to Brex two years after leaving to start the company, which helps businesses put AI agents into production. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "6h ago"
+      },
+      "score": 3.0251,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "a5fde8598d165508"
+     },
+     {
+      "title": "Not boring at all: Tiny Seattle studio\u2019s camera app wins Apple\u2019s iPhone App of the Year",
+      "url": "https://www.geekwire.com/2026/not-boring-at-all-tiny-seattle-studios-camera-app-wins-apples-iphone-app-of-the-year/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-08 22:15:24+00:00",
+      "summary": "(Not Boring) Camera puts manual dials and the sensor's raw images back in users' hands. It's also the second Apple App of the Year for Andy Allen, who won in 2012 with Paper. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 2.3757,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "03cb142f0e414cfb"
+     },
+     {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-08 18:09:27+00:00",
+      "summary": "536 points \u00b7 277 comments on HN",
+      "duration_min": null,
+      "popularity": 536.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50812001",
+       "ago": "5h ago"
+      },
+      "score": 2.0197,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "ae6e10d093871626"
+     },
+     {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-08 01:43:08+00:00",
+      "summary": "347 points \u00b7 223 comments on HN",
+      "duration_min": null,
+      "popularity": 347.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50803268",
+       "ago": "22h ago"
+      },
+      "score": 1.4966,
+      "why": "",
+      "also_sections": [],
+      "ago": "22h ago",
+      "id": "81b7bc2ff08e1b9f"
+     },
+     {
+      "title": "A data center trade group set new standards for companies",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-08 18:46:52+00:00",
+      "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.0178,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "21e46bc44c898a27"
+     },
+     {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-08 21:31:00+00:00",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 0.9949,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "e94cbfe696748877"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MTTBoRVBBUjFTVFB1VjRzNm9tUmhFVERZUWY2OWdXeVNoMnVPM1NiNWc1czRmM3loYWlKUXVGaC1URV8zUmFuTQ?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-08 23:12:06+00:00",
+      "summary": "SPECTER3: Embeddings for scientific search and patent retrieval \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 2.624,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "269bb39099270a09"
+     },
+     {
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-08 19:17:25+00:00",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. \u2014 Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 2.4625,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "40a665b651caa92c"
+     },
+     {
+      "title": "Vernier - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA4S21HVlR2QWFSR0o1V25qV1ZJS3R6TTJFZ1BaRTQydXB2WVp3ZmhoT18zaGV0RnlpazhyYmF6UFZsbEZOR2c1SA?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-07 18:26:37+00:00",
+      "summary": "Vernier \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "29h ago"
+      },
+      "score": 2.1839,
+      "why": "",
+      "also_sections": [],
+      "ago": "29h ago",
+      "id": "7d68c429bde9628d"
+     },
+     {
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-08 21:20:34+00:00",
+      "summary": "Using Claude to find a new dwarf planet candidate in public telescope data \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 1.9791,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "b7bcede014d1921a"
+     },
+     {
+      "title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
+      "url": "https://latent.space/p/apify/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-08 16:00:00+00:00",
+      "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "8h ago"
+      },
+      "score": 1.8758,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "250573c39c7c3df8"
+     },
+     {
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-08 15:00:00+00:00",
+      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "9h ago"
+      },
+      "score": 1.4495,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "bf2cfc9bf99be018"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs",
+      "url": "https://arxiv.org/abs/2612.10637",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-07 08:56:31+00:00",
+      "summary": "Most general-purpose Audio Large Language Models (Audio LLMs) accept only single-channel audio and therefore cannot use inter-channel spatial cues. Existing approaches to spatial audio understanding internalize these cues by feeding dense features extracted from multichannel First-Order Ambisonics (FOA) recordings into the model, at a potential\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.10637",
+       "arxiv_id": "2612.10637",
+       "authors": "Donghun Kang, Che Hyun Lee, Sangkwon Park, Youngho Cho et al.",
+       "ago": "1d ago"
+      },
+      "score": 3.7549,
+      "why": "",
+      "also_sections": [],
+      "ago": "1d ago",
+      "id": "c0903cdb16c2a2ca"
+     },
+     {
+      "title": "Identity Leakage in EEG-BCI Command Streams and Causal On-Device Equalization",
+      "url": "https://arxiv.org/abs/2612.08884",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-05 13:29:32+00:00",
+      "summary": "Wearable electroencephalography (EEG) brain-computer interfaces (BCIs) that stream raw signals or learned features expose the wearer's biometric identity. When an actuator requires only discrete commands, on-device decoding can restrict transmission to a finite command or abstention symbol. This paper quantifies the identity leakage remaining in\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.08884",
+       "arxiv_id": "2612.08884",
+       "authors": "Dinanath Padhya",
+       "ago": "3d ago"
+      },
+      "score": 2.7996,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "d10f2456566b5edf"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+      "url": "https://arxiv.org/abs/2612.11575",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-07 17:53:07+00:00",
+      "summary": "LLM inference is deterministic when the same model checkpoint, prompt, and seed always yield bit-identical tokens and log-probabilities across runs. This property underpins stable on-policy reinforcement learning, reproducible evaluation, and verifiable serving. In practice, however, non-determinism arises across every layer of the serving stack:\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.11575",
+       "arxiv_id": "2612.11575",
+       "authors": "Yifei Wang, Jianxing Qin, Hancheng Ye, Qinsi Wang et al.",
+       "ago": "30h ago"
+      },
+      "score": 2.2261,
+      "why": "",
+      "also_sections": [],
+      "ago": "30h ago",
+      "id": "2cccd7097b0971e0"
+     },
+     {
+      "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
+      "url": "https://arxiv.org/abs/2612.11196",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-07 14:34:07+00:00",
+      "summary": "Supercomputing centers and GPU clusters now operate LLM inference services for thousands of users, and agentic applications send them long, multi-turn sessions. Prefix caching makes these sessions cheap but forces a node's GPU memory to hold both the running requests and the cache that accelerates them. This coupling makes a serving node\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.11196",
+       "arxiv_id": "2612.11196",
+       "authors": "Jie Dai, Meng Hao, Weizhe Zhang, Jiaxi Li et al.",
+       "ago": "33h ago"
+      },
+      "score": 2.1826,
+      "why": "",
+      "also_sections": [],
+      "ago": "33h ago",
+      "id": "2b61cb7c24e1eee0"
+     },
+     {
+      "title": "How Can a Small LLM Outsmart a Bigger Model",
+      "url": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-08 16:30:50+00:00",
+      "summary": "How can a smaller model do so? How can we help a model use its limited capacity in an effective manner? This is what we\u2019re going to understand in this article.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 2.0533,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "68c672ba6fa2932b"
+     },
+     {
+      "title": "What\u2019s a \u201csoftware factory\u201d anyway?",
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "source": "The Pragmatic Engineer",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-08 16:59:28+00:00",
+      "summary": "The term \u201csoftware factory\u201d is getting very popular \u2013 even though nobody\u2019s building fully autonomous \u201cfactories\u201d. Software factories were tried decades before: will things be different this time?",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 1.335,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "889eea4075189bb2"
+     },
+     {
+      "title": "Making sites using Cloudflare easier to find",
+      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-08 19:06:08+00:00",
+      "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 0.967,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "764965d0975f34c6"
+     },
+     {
+      "title": "Meta Is Contributing Velox to the Linux Foundation",
+      "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+      "source": "Meta Engineering",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-07 17:06:43+00:00",
+      "summary": "Today, we\u2019re announcing that Velox, Meta\u2019s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its long-term development. We are also announcing the intent to launch the Velox Foundation, a vendor-neutral [...] Read\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "30h ago"
+      },
+      "score": 0.8207,
+      "why": "",
+      "also_sections": [],
+      "ago": "30h ago",
+      "id": "6db8a6417ca08879"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Alysha Woods: Writing Lectures in the Chemo Chair",
+      "url": "https://rss.com/podcasts/no-prior-auth/3378104",
+      "source": "No Priors",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-08 22:00:00+00:00",
+      "summary": "Got something to say to this podcast? Send a voicemail, and you might hear yourself on the next episode! Alysha Woods wrote her coaching lectures from the chemo chair \u2014 and she tells that story herself, on purpose, because if your feed only shows the girl-boss version, everyone else going through\u2026",
+      "duration_min": 59,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "audio": "https://content.rss.com/episodes/381987/3378104/no-prior-auth/2026_12_02_17_12_10_9dad9b61-6f4b-4347-b500-31b625d17d90.mp3",
+       "ago": "2h ago"
+      },
+      "score": 1.3092,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "2cceee5e1b895739"
+     },
+     {
+      "title": "Iroh and Rethinking the Networking Stack",
+      "url": "https://softwareengineeringdaily.com/podcasts/iroh-and-rethinking-the-networking-stack/",
+      "source": "Software Engineering Daily",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-08 10:00:00+00:00",
+      "summary": "Getting software to communicate across a network is a persistent frustration of building applications. Even a simple app is often hard to make reachable, requiring you to deal with IP addresses, DNS, certificates, and servers that must stay online indefinitely. Anyone who has built a web app knows\u2026",
+      "duration_min": 53,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "audio": "https://media.transistor.fm/2bf28568/160ae0a4.mp3",
+       "ago": "14h ago"
+      },
+      "score": 0.8054,
+      "why": "",
+      "also_sections": [],
+      "ago": "14h ago",
+      "id": "a4c15aecb6fe2588"
+     },
+     {
+      "title": "Trump Arch And TikTok Settlement, SCOTUS Arizona Voting Laws, Kennedy Center Honors",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069095/trump-arch-and-tiktok-settlement-scotus-arizona-voting-laws-kennedy-center-honors",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-08 10:49:29+00:00",
+      "summary": "President Trump plans to fund his triumphal arch in Washington with $300 million from a TikTok settlement over children\u2019s privacy, prompting legal questions and promises of congressional investigations when Democrats take over Congress in January. The Supreme Court considers whether states can\u2026",
+      "duration_min": 13,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/72383fee-98ec-4aca-89ae-22e7a3fb0dc9/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=72383fee-98ec-4aca-89ae-22e7a3fb0dc9&feed=HMwRVgVt&t=podcast&e=nx-s1-6069095&p=510318&d=802&size=12838497",
+       "ago": "13h ago"
+      },
+      "score": 0.6162,
+      "why": "",
+      "also_sections": [],
+      "ago": "13h ago",
+      "id": "7457a51ecfd8e312"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "source": "Two Minute Papers",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-08 14:23:44+00:00",
+      "summary": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers \ud83d\udcdd Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047\u2026",
+      "duration_min": null,
+      "popularity": 166.135,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/9cAkSBXcPUk/hqdefault.jpg",
+       "ago": "9h ago"
+      },
+      "score": 1.8733,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "22b6c16a53504a0b"
+     },
+     {
+      "title": "Are There Limits to Presidential Power?: Crash Course US Government #10",
+      "url": "https://www.youtube.com/watch?v=fMvfOWalNKE",
+      "source": "CrashCourse",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-08 17:00:20+00:00",
+      "summary": "Can the President do whatever they want? The President is the most powerful politician in the US \u2013 maybe even in the world. And here in 2026, it\u2019s starting to seem like they have all the power. In this episode of Big Questions on US Government,\u2026",
+      "duration_min": null,
+      "popularity": 26.402,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/fMvfOWalNKE/hqdefault.jpg",
+       "ago": "7h ago"
+      },
+      "score": 1.0085,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "278ae1e5c3fe0487"
+     },
+     {
+      "title": "Can the Sun Power Your Entire Life? | Actually Possible | TED",
+      "url": "https://www.youtube.com/watch?v=K3XG7ndEq74",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-08 16:00:28+00:00",
+      "summary": "Author and environmentalist Bill McKibben sits down with three curious kids to answer a big question: Can the sun power everything? Together they explore how solar power became the cheapest energy source ever, how batteries keep the lights on after\u2026",
+      "duration_min": null,
+      "popularity": 27.898,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/K3XG7ndEq74/hqdefault.jpg",
+       "ago": "8h ago"
+      },
+      "score": 0.9882,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "ce87f43341a37bb2"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-08:on-device-efficient-ml-4-new-papers",
+    "label": "Topic episode \u00b7 On-device & efficient ML",
+    "title": "On-device & efficient ML: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Identity Leakage in EEG-BCI Command Streams and Causal On-Device Equalization",
+      "url": "https://arxiv.org/abs/2612.08884",
+      "kind": "paper"
+     },
+     {
+      "title": "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment",
+      "url": "https://arxiv.org/abs/2612.11281",
+      "kind": "paper"
+     },
+     {
+      "title": "SHARD: Sub-Transformer Harnessing for Adaptive Resource-Aware Deployment",
+      "url": "https://arxiv.org/abs/2612.11081",
+      "kind": "paper"
+     },
+     {
+      "title": "When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks",
+      "url": "https://arxiv.org/abs/2612.05231",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-08:llm-serving-ml-infrastructure-4-new-papers",
+    "label": "Topic episode \u00b7 LLM serving & ML infrastructure",
+    "title": "LLM serving & ML infrastructure: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
+      "url": "https://arxiv.org/abs/2612.11196",
+      "kind": "paper"
+     },
+     {
+      "title": "SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+      "url": "https://arxiv.org/abs/2612.11575",
+      "kind": "paper"
+     },
+     {
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "url": "https://arxiv.org/abs/2612.04294",
+      "kind": "paper"
+     },
+     {
+      "title": "FACT: High-throughput Constrained Decoding for Agent Function Call Serving via GPU Acceleration",
+      "url": "https://arxiv.org/abs/2612.09790",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 30,
+  "read_min": 72,
+  "listen_min": 170,
+  "generated": "4:06 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "On-device & efficient ML",
+   "title": "On-device & efficient ML: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.08884",
+     "item_ids": [
+      "d10f2456566b5edf"
+     ],
+     "title": "Identity Leakage in EEG-BCI Command Streams and Causal On-Device Equalization",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.08884",
+     "page": "https://arxiv.org/abs/2612.08884",
+     "topic": "On-device & efficient ML",
+     "hits": 2,
+     "score": 2.7996,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "arxiv:2612.11281",
+     "item_ids": [
+      "f913ad30bfd9e12a"
+     ],
+     "title": "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.11281",
+     "page": "https://arxiv.org/abs/2612.11281",
+     "topic": "On-device & efficient ML",
+     "hits": 7,
+     "score": 2.4358,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "arxiv:2612.11081",
+     "item_ids": [
+      "274ec850e6f9745d"
+     ],
+     "title": "SHARD: Sub-Transformer Harnessing for Adaptive Resource-Aware Deployment",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.11081",
+     "page": "https://arxiv.org/abs/2612.11081",
+     "topic": "On-device & efficient ML",
+     "hits": 3,
+     "score": 2.4134,
+     "added": "2026-12-08"
+    },
+    {
+     "added": "2026-12-04",
+     "hits": 2,
+     "id": "arxiv:2612.05231",
+     "item_ids": [
+      "b1597e5e7accd25f"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.05231",
+     "score": 2.0591,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks",
+     "topic": "On-device & efficient ML",
+     "url": "https://arxiv.org/pdf/2612.05231"
+    }
+   ],
+   "date": "2026-12-08",
+   "key": "ep:2026-12-08:on-device-efficient-ml-4-new-papers",
+   "item_ids": [
+    "d10f2456566b5edf",
+    "f913ad30bfd9e12a",
+    "274ec850e6f9745d",
+    "b1597e5e7accd25f"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "LLM serving & ML infrastructure",
+   "title": "LLM serving & ML infrastructure: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.11196",
+     "item_ids": [
+      "2b61cb7c24e1eee0"
+     ],
+     "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.11196",
+     "page": "https://arxiv.org/abs/2612.11196",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 4,
+     "score": 2.4251,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "arxiv:2612.11575",
+     "item_ids": [
+      "2cccd7097b0971e0"
+     ],
+     "title": "SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.11575",
+     "page": "https://arxiv.org/abs/2612.11575",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 4,
+     "score": 2.2261,
+     "added": "2026-12-08"
+    },
+    {
+     "added": "2026-12-03",
+     "hits": 4,
+     "id": "arxiv:2612.04294",
+     "item_ids": [
+      "885f7fd0d01baa06"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.04294",
+     "score": 1.9148,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+     "topic": "LLM serving & ML infrastructure",
+     "url": "https://arxiv.org/pdf/2612.04294"
+    },
+    {
+     "id": "arxiv:2612.09790",
+     "item_ids": [
+      "6b9554c5dcb7f37e"
+     ],
+     "title": "FACT: High-throughput Constrained Decoding for Agent Function Call Serving via GPU Acceleration",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.09790",
+     "page": "https://arxiv.org/abs/2612.09790",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 6,
+     "score": 1.9135,
+     "added": "2026-12-08"
+    }
+   ],
+   "date": "2026-12-08",
+   "key": "ep:2026-12-08:llm-serving-ml-infrastructure-4-new-papers",
+   "item_ids": [
+    "2b61cb7c24e1eee0",
+    "2cccd7097b0971e0",
+    "885f7fd0d01baa06",
+    "6b9554c5dcb7f37e"
+   ]
+  }
+ ]
+}
