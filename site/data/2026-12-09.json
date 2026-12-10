@@ -1,0 +1,836 @@
+{
+ "ctx": {
+  "date_long": "Wednesday, December 9, 2026",
+  "weekday": "Wednesday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "NBC News working to restore an isolated editing environment after cyber incident, company says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWTloNG1JTi1MMTJTd243Z0JGdEJRRXhtYlUxTTY2eld0azVFbTlFeGJ1aVdCOFpsZEFrYmxJR2I2dUxXUFVJWEhMV29EMzdXRlN0aGhxRGFXcFR1dFRWSjdVZFI1dFR2cnUzenMtVjlLMHpRanhkX1F6RnJOZXFqUXFiOEQ4cVVTOW5BbHZyT21nMV83TDV5aFNwVVBOWGU0bkh0TkNOUU1BRGgtTFpVZXdxOThZemIzdG8teGhWU1JTVE1tcjdWSXZYcmRkQTFfcGc?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-09 19:03:48+00:00",
+      "summary": "NBC News working to restore an isolated editing environment after cyber incident, company says \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "9h ago"
+      },
+      "score": 1.3726,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "914ba792e7eedd35"
+     },
+     {
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-09 14:14:29+00:00",
+      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "13h ago"
+      },
+      "score": 1.3349,
+      "why": "",
+      "also_sections": [],
+      "ago": "13h ago",
+      "id": "77b484100b8eb845"
+     },
+     {
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-09 13:08:04+00:00",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "15h ago"
+      },
+      "score": 1.3003,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "16f6e494be0bc3c4"
+     },
+     {
+      "title": "Anthropic bars Claude use for new methods to break encryption - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-09 16:00:06+00:00",
+      "summary": "Anthropic bars Claude use for new methods to break encryption \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "12h ago"
+      },
+      "score": 1.2672,
+      "why": "",
+      "also_sections": [],
+      "ago": "12h ago",
+      "id": "be887c92a1227c58"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "AI artist Refik Anadol turns Allen Institute brain map into a \u2018living\u2019 painting that grows with research",
+      "url": "https://www.geekwire.com/2026/ai-artist-refik-anadol-turns-allen-institute-brain-map-into-a-living-painting-that-grows-with-research/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-09 18:00:00+00:00",
+      "summary": "At an event in Seattle, the renowned AI artist showed a work built from a speck of mouse brain mapped cell by cell, and scientists explained what they're getting out of the collaboration. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 2.698,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "899f26401e4ed668"
+     },
+     {
+      "title": "Caffeine with a dimmer switch: Seattle startup Caffree raises $6M for enzyme-based decaf",
+      "url": "https://www.geekwire.com/2026/caffeine-with-a-dimmer-switch-seattle-startup-caffree-raises-6m-for-enzyme-based-decaf/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-09 13:00:00+00:00",
+      "summary": "Caffree raised $6 million to commercialize an enzyme-based system you can stir into brewed coffee or tea to convert some or all of the caffeine. The startup has its R&D lab in Seattle, and its scientists have ties to the University of Washington's Institute for Protein Design. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "15h ago"
+      },
+      "score": 2.1997,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "a32de4f51bf1ef82"
+     },
+     {
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-08 19:57:30+00:00",
+      "summary": "497 points \u00b7 203 comments on HN",
+      "duration_min": null,
+      "popularity": 497.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50813672",
+       "ago": "32h ago"
+      },
+      "score": 1.3841,
+      "why": "",
+      "also_sections": [],
+      "ago": "32h ago",
+      "id": "c4d12c020c937e9f"
+     },
+     {
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-09 21:16:45+00:00",
+      "summary": "459 points \u00b7 237 comments on HN",
+      "duration_min": null,
+      "popularity": 459.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50828982",
+       "ago": "6h ago"
+      },
+      "score": 1.3244,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "1717187d115910c9"
+     },
+     {
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-09 22:18:23+00:00",
+      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 0.9354,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "21d39f33b595f9bf"
+     },
+     {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-09 23:19:04+00:00",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 0.7227,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "ec8b3cc9d965d33f"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-09 23:56:27+00:00",
+      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 2.5069,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "dc8bd3b21fea1656"
+     },
+     {
+      "title": "The political economy of multi-agent governance - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JX3JoVm00elE2V2JOd1gwYjBGeVM0cnkyc0E3UmpVZFVkVWhmZ3dQVV85UkZ4dUZVN1ZQMTdHNlJWUWppVTRUcEhTa0k2T1ZqNnFEMWY4OXk3T3l4enk0ZUhCQ2lXTnVl?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-09 18:28:01+00:00",
+      "summary": "The political economy of multi-agent governance \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "9h ago"
+      },
+      "score": 2.3414,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "9c8c0e2e71dbec59"
+     },
+     {
+      "title": "Pretraining Data Can Play a Large Role in Misalignment - Anthropic Alignment Science Blog",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-09 19:59:22+00:00",
+      "summary": "Pretraining Data Can Play a Large Role in Misalignment \u00a0\u00a0 Anthropic Alignment Science Blog",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "8h ago"
+      },
+      "score": 2.0648,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "22bd8681575c2222"
+     },
+     {
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-09 22:58:54+00:00",
+      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.5504,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "46f4c986d10871df"
+     },
+     {
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-09 12:07:44+00:00",
+      "summary": "December 8, 2026 \u2014 Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 0.9901,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "e1b34cb7b142d3b5"
+     },
+     {
+      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-08 04:26:52+00:00",
+      "summary": "December 7, 2026 \u2014 Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "1d ago"
+      },
+      "score": 0.82,
+      "why": "",
+      "also_sections": [],
+      "ago": "1d ago",
+      "id": "4fe9823ebd8f52dd"
+     }
+    ]
+   },
+   {
+    "id": "papers_hot",
+    "title": "\ud83d\udd25 Papers everyone is talking about (HF Daily Papers)",
+    "items": [
+     {
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "url": "https://huggingface.co/papers/2612.13082",
+      "source": "HF Daily Papers",
+      "section": "papers_hot",
+      "kind": "paper",
+      "published": "2026-12-08 19:00:00+00:00",
+      "summary": "An interactive benchmark simulates tabletop optics with realistic imperfections to test whether large language model agents can perform laboratory experiments, revealing that even top models solve only about half of tasks under strict calibration and fail on complex setups.",
+      "duration_min": null,
+      "popularity": 24.0,
+      "weight": 1.0,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.13082",
+       "arxiv_id": "2612.13082",
+       "authors": "Hongjin Qian, Jingsong Gao, Lei Xiong, Yuyang Hu",
+       "ago": "33h ago"
+      },
+      "score": 2.0216,
+      "why": "",
+      "also_sections": [],
+      "ago": "33h ago",
+      "id": "d8ffd718ba3ab0ef"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "W3-PPG: A synchronized multimodal dataset of PPG and inertial signals from multiple wearable devices",
+      "url": "https://arxiv.org/abs/2612.15102",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-09 14:58:16+00:00",
+      "summary": "We present W3-PPG, a multimodal wearable-sensor dataset collected from 48 healthy subjects to support the development and evaluation of methods for physiological signal processing, activity recognition, and wearable sensing. The dataset comprises synchronized recordings from three wearable (prototype, consumer, research-grade) devices equipped\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.15102",
+       "arxiv_id": "2612.15102",
+       "authors": "Sofia Escobar Londono, Danna Valentina Barrientos Garcia, Irene Rechichi, Gianluca Amprimo et al.",
+       "ago": "13h ago"
+      },
+      "score": 4.3997,
+      "why": "",
+      "also_sections": [],
+      "ago": "13h ago",
+      "id": "b1d99bb1e41e748a"
+     },
+     {
+      "title": "Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes",
+      "url": "https://arxiv.org/abs/2612.14905",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-09 12:45:01+00:00",
+      "summary": "Large audio-language models (LALMs) have advanced rapidly in semantic audio understanding, but still struggle to reason about the spatial properties of queried sound events under interference, especially in multi-event binaural mixtures. Acoustic scenes often contain a variable number of interfering events, making full-scene decomposition\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.14905",
+       "arxiv_id": "2612.14905",
+       "authors": "Yongqiang Chen, Peiwei Chang, Yuelan Cheng, Yaru Chen et al.",
+       "ago": "15h ago"
+      },
+      "score": 4.3375,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "0b8626ecb2059ecc"
+     },
+     {
+      "title": "Conversation FM: Tuning into Any Conversation in Acoustic Spaces",
+      "url": "https://arxiv.org/abs/2612.12241",
+      "source": "arXiv \u2014 Gollakota / lab authors",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-08 00:24:34+00:00",
+      "summary": "We present Conversation FM, a novel system that separates every conversation in a shared acoustic space into its own stream using audio alone, so that users and AI agents can tune into the conversation they choose, like a radio station. Our key insight is that people in the same conversation coordinate when they speak and what they say, while\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 2.5,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.12241",
+       "arxiv_id": "2612.12241",
+       "authors": "Liu Yang, Jinzhu Chen, Kamran Ali, Fan Bai et al.",
+       "ago": "2d ago"
+      },
+      "score": 2.5521,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "79c6d718eca76e7a"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "TimelyRT: Compiling LLM Serving Engines with Explicit Time",
+      "url": "https://arxiv.org/abs/2612.14413",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-09 06:12:11+00:00",
+      "summary": "Large language model (LLM) serving performance depends jointly on model architecture, inference method, and hardware. General-purpose frameworks split a host scheduler from a model runner behind a fixed boundary, adding cross-layer porting effort, hybrid-state waste, and GPU resource conflicts. Stateless graph compilers and kernel languages\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.14413",
+       "arxiv_id": "2612.14413",
+       "authors": "Zhuohang Bian, Xuxiao Yang, Zhuoran Li, Ruiyang Ma et al.",
+       "ago": "21h ago"
+      },
+      "score": 2.3413,
+      "why": "",
+      "also_sections": [],
+      "ago": "21h ago",
+      "id": "523a3e86bf161e71"
+     },
+     {
+      "title": "Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse",
+      "url": "https://arxiv.org/abs/2612.14344",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-09 05:05:39+00:00",
+      "summary": "Agents built on large language models (LLMs) complete tasks through sequences of LLM requests interleaved with tool calls, which we call programs. Since users wait for entire programs, service providers seek to keep program completion times low while offering differentiated service through service classes, such as Premium and Standard, with\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.14344",
+       "arxiv_id": "2612.14344",
+       "authors": "Karthik Namboori, Agrim Bari, Dhruv Deshmukh, Anjaly Parayil et al.",
+       "ago": "23h ago"
+      },
+      "score": 2.3252,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "685163be90bf0c53"
+     },
+     {
+      "title": "Building a bare-metal cloud provider with 48 people: Railway",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "source": "The Pragmatic Engineer",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-09 16:27:02+00:00",
+      "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 1.2956,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "0dde7744e969a034"
+     },
+     {
+      "title": "Best of metadata in 2026",
+      "url": "https://muratbuffalo.blogspot.com/2026/12/best-of-metadata-in-2026.html",
+      "source": "Murat Demirbas (Metadata)",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-09 16:28:18+00:00",
+      "summary": "What a year this has been! As is our custom, here is the recap of the year in blog posts (38 posts selected among almost 80 posts). A lot of reading material for the holidays, whether you are interested in writing, TLA+, formal methods, systems, AI, or just miscellaneous stuff. Writing on writing Writing as a thinking tool The safest job from AI may be writing 800th blog post: Write that Blog!\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 1.2032,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "0c6216cc07b43796"
+     },
+     {
+      "title": "How Spotify Used Portal to Reduce Claude Code Tokens by 90%",
+      "url": "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-09 16:31:01+00:00",
+      "summary": "In this article, we\u2019ll look at how Spotify built Portal to handle this.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 1.111,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "c4edc79ad00449d6"
+     },
+     {
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-09 20:27:24+00:00",
+      "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we\u2019ve learned finding bugs at scale.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 0.9499,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "635cc92de2e97649"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Nvidia Chip Smuggling, SCOTUS Third Country Deportations, Fed Interest Rates",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070438/nvidia-chip-smuggling-scotus-third-country-deportations-fed-interest-rates",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-09 10:34:10+00:00",
+      "summary": "A new federal indictment alleges that a Chinese businessman worked with Megaspeed, the company at the center of the Nvidia scandal, to smuggle advanced AI chips into China. The Supreme Court hears arguments over the Trump administration\u2019s policy of deporting migrants to third countries and what\u2026",
+      "duration_min": 12,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/734bb436-3bf7-43ee-8e97-1bcac55fcc59/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=734bb436-3bf7-43ee-8e97-1bcac55fcc59&feed=HMwRVgVt&t=podcast&e=nx-s1-6070438&p=510318&d=746&size=11950333",
+       "ago": "17h ago"
+      },
+      "score": 0.5578,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "3d930777b74676e5"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+      "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "source": "Fireship",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-09 22:22:11+00:00",
+      "summary": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_campaign=fireship&utm_content=fireship-2 Anthropic mathematician Levent Alpoge says he and Claude just\u2026",
+      "duration_min": null,
+      "popularity": 314.318,
+      "weight": 1.2,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/UiZvk0CbId4/hqdefault.jpg",
+       "ago": "5h ago"
+      },
+      "score": 3.2107,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "9dfbbce8cbfb7b59"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-09:spanner-google-s-globally-distributed-database-the",
+    "label": "Classic paper 12/15 \u00b7 Distributed systems & databases",
+    "title": "Spanner: Google's Globally-Distributed Database \u2014 then & now",
+    "url": null,
+    "sources": [
+     {
+      "title": "Spanner: Google's Globally-Distributed Database",
+      "url": "https://static.googleusercontent.com/media/research.google.com/en//archive/spanner-osdi2012.pdf",
+      "kind": "paper"
+     },
+     {
+      "title": "Fast Paxos meets Erasure-Codes and Elastic Quorums",
+      "url": "https://arxiv.org/abs/2612.12481",
+      "kind": "paper"
+     },
+     {
+      "title": "Soft Error Susceptibility of 4F2 DRAM and FeRAM: Roles of Cell Structure and Storage Mechanism",
+      "url": "https://arxiv.org/abs/2611.40587",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-09:wireless-acoustic-sensing-4-new-papers",
+    "label": "Topic episode \u00b7 Wireless & acoustic sensing",
+    "title": "Wireless & acoustic sensing: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "W3-PPG: A synchronized multimodal dataset of PPG and inertial signals from multiple wearable devices",
+      "url": "https://arxiv.org/abs/2612.15102",
+      "kind": "paper"
+     },
+     {
+      "title": "HubTag: Reading Multiple Off-the-Shelf Sensors from a Single Ultra-Low-Power Backscatter Tag",
+      "url": "https://arxiv.org/abs/2612.14522",
+      "kind": "paper"
+     },
+     {
+      "title": "Mentaid OS: a declarative architecture for wearable embedded systems",
+      "url": "https://arxiv.org/abs/2612.14534",
+      "kind": "paper"
+     },
+     {
+      "title": "Budgeted Oversight of AI Pre-Visit Summaries of Wearable Data in Type 2 Diabetes",
+      "url": "https://arxiv.org/abs/2612.12447",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 28,
+  "read_min": 78,
+  "listen_min": 27,
+  "generated": "8:09 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "classic",
+   "topic": "Distributed systems & databases",
+   "title": "Spanner: Google's Globally-Distributed Database \u2014 then & now",
+   "sources": [
+    {
+     "id": "classic:https://static.googleusercontent.com/media/research.google.com/en//archive/spanner-osdi2012.pdf",
+     "title": "Spanner: Google's Globally-Distributed Database",
+     "kind": "paper",
+     "url": "https://static.googleusercontent.com/media/research.google.com/en//archive/spanner-osdi2012.pdf",
+     "page": "https://static.googleusercontent.com/media/research.google.com/en//archive/spanner-osdi2012.pdf",
+     "source": "Classic \u00b7 Distributed Systems"
+    },
+    {
+     "id": "arxiv:2612.12481",
+     "item_ids": [
+      "2fd643b05e7d498b"
+     ],
+     "title": "Fast Paxos meets Erasure-Codes and Elastic Quorums",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.12481",
+     "page": "https://arxiv.org/abs/2612.12481",
+     "topic": "Distributed systems & databases",
+     "hits": 4,
+     "score": 2.0198,
+     "added": "2026-12-09"
+    },
+    {
+     "added": "2026-12-03",
+     "hits": 2,
+     "id": "arxiv:2611.40587",
+     "item_ids": [
+      "ed51d38f2d92d626"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2611.40587",
+     "score": 1.8154,
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "title": "Soft Error Susceptibility of 4F2 DRAM and FeRAM: Roles of Cell Structure and Storage Mechanism",
+     "topic": "Distributed systems & databases",
+     "url": "https://arxiv.org/pdf/2611.40587"
+    }
+   ],
+   "date": "2026-12-09",
+   "key": "ep:2026-12-09:spanner-google-s-globally-distributed-database-the",
+   "item_ids": [
+    "classic:https://static.googleusercontent.com/media/research.google.com/en//archive/spanner-osdi2012.pdf",
+    "2fd643b05e7d498b",
+    "ed51d38f2d92d626"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "Wireless & acoustic sensing",
+   "title": "Wireless & acoustic sensing: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.15102",
+     "item_ids": [
+      "b1d99bb1e41e748a"
+     ],
+     "title": "W3-PPG: A synchronized multimodal dataset of PPG and inertial signals from multiple wearable devices",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.15102",
+     "page": "https://arxiv.org/abs/2612.15102",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 4.3997,
+     "added": "2026-12-09"
+    },
+    {
+     "id": "arxiv:2612.14522",
+     "item_ids": [
+      "afadae3a4d8a8ccf"
+     ],
+     "title": "HubTag: Reading Multiple Off-the-Shelf Sensors from a Single Ultra-Low-Power Backscatter Tag",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.14522",
+     "page": "https://arxiv.org/abs/2612.14522",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 4.2088,
+     "added": "2026-12-09"
+    },
+    {
+     "id": "arxiv:2612.14534",
+     "item_ids": [
+      "e4a9b92fbd407eff"
+     ],
+     "title": "Mentaid OS: a declarative architecture for wearable embedded systems",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.14534",
+     "page": "https://arxiv.org/abs/2612.14534",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 3.6516,
+     "added": "2026-12-09"
+    },
+    {
+     "id": "arxiv:2612.12447",
+     "item_ids": [
+      "8a0a1b10fbd2560e"
+     ],
+     "title": "Budgeted Oversight of AI Pre-Visit Summaries of Wearable Data in Type 2 Diabetes",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.12447",
+     "page": "https://arxiv.org/abs/2612.12447",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 3.0987,
+     "added": "2026-12-09"
+    }
+   ],
+   "date": "2026-12-09",
+   "key": "ep:2026-12-09:wireless-acoustic-sensing-4-new-papers",
+   "item_ids": [
+    "b1d99bb1e41e748a",
+    "afadae3a4d8a8ccf",
+    "e4a9b92fbd407eff",
+    "8a0a1b10fbd2560e"
+   ]
+  }
+ ]
+}
