@@ -1,0 +1,929 @@
+{
+ "ctx": {
+  "date_long": "Thursday, December 10, 2026",
+  "weekday": "Thursday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "President Trump is now an FBI Special Agent. What does that mean?",
+      "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-10 18:59:39+00:00",
+      "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 1.4134,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "8db4ea14e8aaa8dc"
+     },
+     {
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-11 06:03:06+00:00",
+      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0807,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "f66361a4c01d967a"
+     },
+     {
+      "title": "Breakingviews - COMMENTARY: China's VC push ups the stakes for DeepSeek IPO - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0NRTWdQR0x2Vm1pZEx1cUc2Z0JxYWtFb3NVbmlNN2JTcU9QWk05d1hROTc4ME9Hc3cwalNaWFlPeGJ4ci1lSkRfSVVkRnlXWVVZTUVNb3FTZUZIRDZiVHFBMmhCbEVQbEdoRDlIQndZdnJVRkRMckpKSVdMTHVhd2pDODRpYlVxbjB5bkt0TkhDT0pXMmRVREo4Ym9DMUhD?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-11 05:35:01+00:00",
+      "summary": "Breakingviews - COMMENTARY: China's VC push ups the stakes for DeepSeek IPO \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 0.9678,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "da08a91c5d798594"
+     },
+     {
+      "title": "Only one more to go? Five questions for the ECB - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0tabjVqZmZYc0J4UXpHeFB0RG1hNFRLN3YySkd6VzYzaTh1ckZ4U1pPVmFvdlVQYmkweUN3UVQ3Zk82bHVSTjJQYUNfY2JRVGF0VXRfU3VJRWRtM0txTU5vRVl4bWpKMzI2c19tWm5CbFpMYVVJQlY3VDNrN0FrS1NMVXdGQ3M5VEpsclQzTXZfZw?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-11 05:08:01+00:00",
+      "summary": "Only one more to go? Five questions for the ECB \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 0.9541,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "69b7f697b4c08b91"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "His late brother dreamed up an app to help people make friends \u2014 now this UW grad is finishing it for him",
+      "url": "https://www.geekwire.com/2026/his-late-brother-dreamed-up-an-app-to-help-people-make-friends-now-this-uw-grad-is-finishing-it-for-him/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-10 21:10:00+00:00",
+      "summary": "Scott Toney's brother Marc had the idea for Hobbyful before he died in 2023. Now Scott is using his brother's journals and AI to finish it, starting in Seattle. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "9h ago"
+      },
+      "score": 1.9041,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "74710c2e888cfd60"
+     },
+     {
+      "title": "Mission accomplished: Portal Space Systems\u2019 Starburst-1 space vehicle executes first orbital maneuver",
+      "url": "https://www.geekwire.com/2026/mission-accomplished-portal-space-systems-starburst-1-space-vehicle-executes-first-orbital-maneuver/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-11 03:11:07+00:00",
+      "summary": "Seattle-area startup's demonstration blazes a trail for a more ambitious Supernova satellite mission planned for 2028. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 1.7601,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "db6bf3ea563dd096"
+     },
+     {
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-11 02:39:54+00:00",
+      "summary": "391 points \u00b7 190 comments on HN",
+      "duration_min": null,
+      "popularity": 391.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50847856",
+       "ago": "3h ago"
+      },
+      "score": 1.3317,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "eccf946fc529261f"
+     },
+     {
+      "title": "Worst Car Rental Ever",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-10 19:44:36+00:00",
+      "summary": "632 points \u00b7 364 comments on HN",
+      "duration_min": null,
+      "popularity": 632.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50843242",
+       "ago": "10h ago"
+      },
+      "score": 1.2114,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "0f691af3a4e72552"
+     },
+     {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-10 19:48:22+00:00",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 0.8164,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "b408acb8bb70e8c3"
+     },
+     {
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-10 22:31:22+00:00",
+      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "8h ago"
+      },
+      "score": 0.6273,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "8097fd87a03b8db4"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Training the next Olmo with Google Cloud TPUs | Ai2 - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hQ2FCMF8zNndIRlhGWkszbDJ5bFY2Zm9fUTExRWhnSzNTYjRKSjI0VlVDcXh4LXRycnEyclE0cUQ4WlJlRkNwcUllYWF5c2p0TDBFUTJTZ2I?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-10 15:07:22+00:00",
+      "summary": "Training the next Olmo with Google Cloud TPUs | Ai2 \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "15h ago"
+      },
+      "score": 3.2516,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "f7c57f81f52cc3a0"
+     },
+     {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-11 00:35:13+00:00",
+      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "6h ago"
+      },
+      "score": 2.1945,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "8c97aa89c07d2bdb"
+     },
+     {
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-10 23:29:13+00:00",
+      "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 1.8849,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "5d9bec64fa723b16"
+     },
+     {
+      "title": "Recursive Self-Improvement and the Pace of AI Progress - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVW9wU3RLckR1emhmVnU4bE5JZlZFbzZmOG5obzAwZERmQm1wanZZZUpmRUNUTzFxSEhPLVQwMnNRckdwM2xSSmFoUm1SekVKQUJEWDBJMXJDRXdlWi0wdHJuSkVHSmVDXzhhWG5oNW1mcFBQU0RTS2RCd29idGlrdVIyYXdQaC1xVkp6NGYyVVBBQmxmMldUMXlNUXpfNTlxYnNLSUFRS2x1Z251RGx3RjVpcUxmaGc?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-10 22:24:25+00:00",
+      "summary": "Recursive Self-Improvement and the Pace of AI Progress \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "8h ago"
+      },
+      "score": 1.6882,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "d67ae97354a90f89"
+     },
+     {
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
+      "url": "https://latent.space/p/lovable/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-10 21:51:50+00:00",
+      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "8h ago"
+      },
+      "score": 1.4529,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "86761cf8babbdff4"
+     },
+     {
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-10 07:35:15+00:00",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of this reasoning in Gaberil. My final answer will be a plain integer, because the grader will read it.\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "23h ago"
+      },
+      "score": 1.3003,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "8b6eeb66d84b569e"
+     }
+    ]
+   },
+   {
+    "id": "papers_hot",
+    "title": "\ud83d\udd25 Papers everyone is talking about (HF Daily Papers)",
+    "items": [
+     {
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "url": "https://huggingface.co/papers/2612.16321",
+      "source": "HF Daily Papers",
+      "section": "papers_hot",
+      "kind": "paper",
+      "published": "2026-12-09 19:00:00+00:00",
+      "summary": "JoyAI-Retail-VL is a family of retail-focused multimodal language models in 27B dense, 35B-A3B mixture-of-experts, and 4B dense sizes that combines e-commerce domain data, progressive training, and efficient infrastructure to deliver strong general and retail performance under latency and cost constraints.",
+      "duration_min": null,
+      "popularity": 20.0,
+      "weight": 1.0,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.16321",
+       "arxiv_id": "2612.16321",
+       "authors": "Sule Bai, Ximan Liu, Shi-Yu Tian, Guoqing Yang",
+       "ago": "35h ago"
+      },
+      "score": 1.6972,
+      "why": "",
+      "also_sections": [],
+      "ago": "35h ago",
+      "id": "d339d76c9ee8e5e8"
+     },
+     {
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "url": "https://huggingface.co/papers/2612.17346",
+      "source": "HF Daily Papers",
+      "section": "papers_hot",
+      "kind": "paper",
+      "published": "2026-12-09 19:00:00+00:00",
+      "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
+      "duration_min": null,
+      "popularity": 18.0,
+      "weight": 1.0,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.17346",
+       "arxiv_id": "2612.17346",
+       "authors": "Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong",
+       "ago": "35h ago"
+      },
+      "score": 1.6807,
+      "why": "",
+      "also_sections": [],
+      "ago": "35h ago",
+      "id": "5972ad294a2a0001"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "The Hidden Costs of Multimodal Learning. A Survey of Cost Reporting in Fusion, Alignment, and Missing-Modality Methods",
+      "url": "https://arxiv.org/abs/2612.15897",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-09 23:28:15+00:00",
+      "summary": "Multimodal learning can improve prediction and robustness, but evaluating these benefits requires understanding the resources needed to obtain them. This survey examines cost reporting in multimodal fusion, cross-modal alignment, and missing-modality learning for human activity recognition, wearable and physiological monitoring, and related\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.15897",
+       "arxiv_id": "2612.15897",
+       "authors": "Wooyoung Song, Nicholas Lu, James Spielman",
+       "ago": "31h ago"
+      },
+      "score": 3.6736,
+      "why": "",
+      "also_sections": [],
+      "ago": "31h ago",
+      "id": "475fc5092a12d26a"
+     },
+     {
+      "title": "A Multimodal Interaction Design Agenda for Future Remote Patient Care Technologies",
+      "url": "https://arxiv.org/abs/2612.15872",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-09 22:41:47+00:00",
+      "summary": "Remote patient care requires patients, caregivers, and clinicians to coordinate when patients rest at home. HCI researchers have explored and designed wearables, phone-based sensing, and conversational agents for this care, but each often addresses a single stage of the care pathway with limited consideration of how its output reaches the next\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.15872",
+       "arxiv_id": "2612.15872",
+       "authors": "Menglin Zhao, Jingfei Huang, Zhihan Jiang, Wanda Pratt et al.",
+       "ago": "31h ago"
+      },
+      "score": 3.6567,
+      "why": "",
+      "also_sections": [],
+      "ago": "31h ago",
+      "id": "9a75232d3afd7ab6"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+      "source": "The Pragmatic Engineer",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-10 17:36:16+00:00",
+      "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "12h ago"
+      },
+      "score": 2.8266,
+      "why": "",
+      "also_sections": [],
+      "ago": "12h ago",
+      "id": "35ec53f6a6620361"
+     },
+     {
+      "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+      "url": "https://arxiv.org/abs/2612.16457",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-10 09:53:55+00:00",
+      "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters link GPUs with a fast compute network but reach storage over a much slower one. Since inference leaves much of the compute network\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.16457",
+       "arxiv_id": "2612.16457",
+       "authors": "Junjie Chen, Yang Li, Huijun Shen, Hongyu Wang et al.",
+       "ago": "20h ago"
+      },
+      "score": 2.3596,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "a46b1929f2eea128"
+     },
+     {
+      "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+      "url": "https://arxiv.org/abs/2612.16214",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-10 06:36:18+00:00",
+      "summary": "Recursive self-improvement (RSI) enables LLM agents to automatically optimize LLM serving engines across kernels, schedulers, and parallel topologies, unlocking substantial throughput and latency gains. However, existing RSI frameworks fail to scale this optimization: serial loops advance one round at a time, statically bound parallel agents\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.16214",
+       "arxiv_id": "2612.16214",
+       "authors": "Yifei Liu, Junbin Pan, Juntong Wu, Junyi Chen et al.",
+       "ago": "23h ago"
+      },
+      "score": 2.3119,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "600f905abd49038d"
+     },
+     {
+      "title": "The Full Spectrum Of Data Consistency Models",
+      "url": "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-10 16:31:00+00:00",
+      "summary": "When you have an application that saves a change, what should happen next?",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "14h ago"
+      },
+      "score": 1.0936,
+      "why": "",
+      "also_sections": [],
+      "ago": "14h ago",
+      "id": "8f66322f3b3c8956"
+     },
+     {
+      "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+      "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+      "source": "Meta Engineering",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-10 18:00:32+00:00",
+      "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user\u2019s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party \u2014 including Meta and third [...] Read More... The post Oblivious HTTP (OHTTP): Raising the Bar for\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "12h ago"
+      },
+      "score": 0.9201,
+      "why": "",
+      "also_sections": [],
+      "ago": "12h ago",
+      "id": "eedcfc101b434a80"
+     },
+     {
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-10 14:02:57+00:00",
+      "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 0.8971,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "49ee4bdd34c704c9"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "SED News: NVIDIA\u2019s CEO Reversal, Anthropic\u2019s IPO, and Git at Agent Scale",
+      "url": "https://softwareengineeringdaily.com/podcasts/sed-news-nvidias-ceo-reversal-anthropics-ipo-and-git-at-agent-scale/",
+      "source": "Software Engineering Daily",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-10 10:00:00+00:00",
+      "summary": "SED News is a monthly podcast from Software Engineering Daily where hosts Gregor Vand and Sean Falconer break down the biggest stories shaping software engineering, Silicon Valley, and the broader tech industry. In this episode, Gregor and Sean discuss Jensen Huang\u2019s brief resignation and rapid\u2026",
+      "duration_min": 53,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "audio": "https://media.transistor.fm/8eaf8f30/86410b21.mp3",
+       "ago": "20h ago"
+      },
+      "score": 1.8161,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "e9e3ebb853245497"
+     },
+     {
+      "title": "Essentials: How Meditation Works & Science-Based Effective Meditations",
+      "url": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
+      "source": "Huberman Lab",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-10 09:00:00+00:00",
+      "summary": "In this episode of Huberman Lab Essentials, I explain the neuroscience of meditation and how different practices can improve focus, mood, emotional regulation and sleep. I discuss how to select the best meditation practice for your specific goals and how to use different breathing patterns to\u2026",
+      "duration_min": 35,
+      "popularity": 0.0,
+      "weight": 0.7,
+      "extra": {
+       "audio": "https://traffic.megaphone.fm/SCIM3207440159.mp3",
+       "ago": "21h ago"
+      },
+      "score": 0.6083,
+      "why": "",
+      "also_sections": [],
+      "ago": "21h ago",
+      "id": "c7349c4ae0192d5f"
+     },
+     {
+      "title": "Government Funding Showdown, Interest Rates and Inflation, New Israeli Government",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6071484/government-funding-showdown-interest-rates-and-inflation-new-israeli-government",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-10 10:52:25+00:00",
+      "summary": "Senate Republicans are turning to a narrower House funding bill after their broader legislative package failed to advance, offering a potential way to avoid a government shutdown Friday night. The Federal Reserve raised interest rates despite President Trump\u2019s calls for a rate cut and signaled\u2026",
+      "duration_min": 13,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/09723375-fcc6-4f8b-ad01-f9cf93404bd3/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=09723375-fcc6-4f8b-ad01-f9cf93404bd3&feed=HMwRVgVt&t=podcast&e=nx-s1-6071484&p=510318&d=763&size=12222424",
+       "ago": "19h ago"
+      },
+      "score": 0.5332,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "9a29405af9576ddb"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "source": "Two Minute Papers",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-10 09:22:15+00:00",
+      "summary": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers \ud83d\udcdd The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU:\u2026",
+      "duration_min": null,
+      "popularity": 182.338,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg",
+       "ago": "21h ago"
+      },
+      "score": 1.7474,
+      "why": "",
+      "also_sections": [],
+      "ago": "21h ago",
+      "id": "80436552f5dcedeb"
+     },
+     {
+      "title": "Your Phone Is Disgusting. Here\u2019s How to Clean It | Lotti Tajouri | TED",
+      "url": "https://www.youtube.com/watch?v=oVWem9yjsLY",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-10 16:00:32+00:00",
+      "summary": "What\u2019s dirtier: your phone or your hands? Molecular biologist Lotti Tajouri says there\u2019s a gaping hole in our hygiene routine. We scrub our hands clean, then reach right for the phone \u2014 a warm, humid and mobile home for bacteria and viruses. He\u2026",
+      "duration_min": null,
+      "popularity": 35.859,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/oVWem9yjsLY/hqdefault.jpg",
+       "ago": "14h ago"
+      },
+      "score": 0.998,
+      "why": "",
+      "also_sections": [],
+      "ago": "14h ago",
+      "id": "b167a56590d4a0c2"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-10:hearables-on-device-audio-ai-4-new-papers",
+    "label": "Topic episode \u00b7 Hearables & on-device audio AI",
+    "title": "Hearables & on-device audio AI: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes",
+      "url": "https://arxiv.org/abs/2612.14905",
+      "kind": "paper"
+     },
+     {
+      "title": "SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs",
+      "url": "https://arxiv.org/abs/2612.10637",
+      "kind": "paper"
+     },
+     {
+      "title": "MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration",
+      "url": "https://arxiv.org/abs/2612.16446",
+      "kind": "paper"
+     },
+     {
+      "title": "IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment",
+      "url": "https://arxiv.org/abs/2612.14316",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-10:on-device-efficient-ml-4-new-papers",
+    "label": "Topic episode \u00b7 On-device & efficient ML",
+    "title": "On-device & efficient ML: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "kind": "paper"
+     },
+     {
+      "title": "VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition",
+      "url": "https://arxiv.org/abs/2612.14803",
+      "kind": "paper"
+     },
+     {
+      "title": "DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models",
+      "url": "https://arxiv.org/abs/2612.15221",
+      "kind": "paper"
+     },
+     {
+      "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+      "url": "https://arxiv.org/abs/2612.16402",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 31,
+  "read_min": 78,
+  "listen_min": 131,
+  "generated": "10:35 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "Hearables & on-device audio AI",
+   "title": "Hearables & on-device audio AI: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.14905",
+     "item_ids": [
+      "0b8626ecb2059ecc"
+     ],
+     "title": "Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.14905",
+     "page": "https://arxiv.org/abs/2612.14905",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 3,
+     "score": 4.3375,
+     "added": "2026-12-09"
+    },
+    {
+     "id": "arxiv:2612.10637",
+     "item_ids": [
+      "c0903cdb16c2a2ca"
+     ],
+     "title": "SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.10637",
+     "page": "https://arxiv.org/abs/2612.10637",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 3.7549,
+     "added": "2026-12-08"
+    },
+    {
+     "id": "arxiv:2612.16446",
+     "item_ids": [
+      "f733c75cbcb59721"
+     ],
+     "title": "MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.16446",
+     "page": "https://arxiv.org/abs/2612.16446",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 3.6319,
+     "added": "2026-12-10"
+    },
+    {
+     "id": "arxiv:2612.14316",
+     "item_ids": [
+      "34d9ee9a1140a28b"
+     ],
+     "title": "IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.14316",
+     "page": "https://arxiv.org/abs/2612.14316",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 3.5691,
+     "added": "2026-12-09"
+    }
+   ],
+   "date": "2026-12-10",
+   "key": "ep:2026-12-10:hearables-on-device-audio-ai-4-new-papers",
+   "item_ids": [
+    "0b8626ecb2059ecc",
+    "c0903cdb16c2a2ca",
+    "f733c75cbcb59721",
+    "34d9ee9a1140a28b"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "On-device & efficient ML",
+   "title": "On-device & efficient ML: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.13901",
+     "item_ids": [
+      "aa2c6dfe77250b28"
+     ],
+     "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.13901",
+     "page": "https://arxiv.org/abs/2612.13901",
+     "topic": "On-device & efficient ML",
+     "hits": 3,
+     "score": 3.379,
+     "added": "2026-12-09"
+    },
+    {
+     "id": "arxiv:2612.14803",
+     "item_ids": [
+      "4c9022a764651787"
+     ],
+     "title": "VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.14803",
+     "page": "https://arxiv.org/abs/2612.14803",
+     "topic": "On-device & efficient ML",
+     "hits": 3,
+     "score": 3.1529,
+     "added": "2026-12-09"
+    },
+    {
+     "id": "arxiv:2612.15221",
+     "item_ids": [
+      "6acc76fe879a2c53"
+     ],
+     "title": "DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.15221",
+     "page": "https://arxiv.org/abs/2612.15221",
+     "topic": "On-device & efficient ML",
+     "hits": 1,
+     "score": 2.7709,
+     "added": "2026-12-09"
+    },
+    {
+     "id": "arxiv:2612.16402",
+     "item_ids": [
+      "68c91f6ec167d525"
+     ],
+     "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.16402",
+     "page": "https://arxiv.org/abs/2612.16402",
+     "topic": "On-device & efficient ML",
+     "hits": 3,
+     "score": 2.6125,
+     "added": "2026-12-10"
+    }
+   ],
+   "date": "2026-12-10",
+   "key": "ep:2026-12-10:on-device-efficient-ml-4-new-papers",
+   "item_ids": [
+    "aa2c6dfe77250b28",
+    "4c9022a764651787",
+    "6acc76fe879a2c53",
+    "68c91f6ec167d525"
+   ]
+  }
+ ]
+}
