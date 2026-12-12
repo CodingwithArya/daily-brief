@@ -1,0 +1,821 @@
+{
+ "ctx": {
+  "date_long": "Friday, December 11, 2026",
+  "weekday": "Friday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-11 21:45:07+00:00",
+      "summary": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "8h ago"
+      },
+      "score": 1.6908,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "f29141e744c2b0d0"
+     },
+     {
+      "title": "Anthropic, OpenAI filed replies to EU's questions, Commission spokesperson says - CNA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnY5dkNvZHl4Q3dWRC1TeU5xa1hKaE1HV1BWYmZaTHd5QzJWUnU5M2dzTEFSQ2o3S1dob0lKUGhwMDJYSDU3bjFhdENCUE5OYmhLSW9ub1k1SmV0WmRvR2tJbEE2ZGhmbGdwLU9rTVdHZExZdFlmeUVwV3k2aTF5YTZnbmhTVXRIVHNFNUFoZzRnM2VRdDRWQnNGZ3BFRm0zclVObldrSEQ0WTU3WkVocHAyX2xLdmhBVC1Gck05dw?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-11 11:44:39+00:00",
+      "summary": "Anthropic, OpenAI filed replies to EU's questions, Commission spokesperson says \u00a0\u00a0 CNA",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "18h ago"
+      },
+      "score": 1.3283,
+      "why": "",
+      "also_sections": [],
+      "ago": "18h ago",
+      "id": "cc1d0ba15be04a30"
+     },
+     {
+      "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-11 22:58:14+00:00",
+      "summary": "Principal Financial Group hasn't revealed the details behind the outage \u2014 and that's led to some criticism.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 1.1128,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "bdee5ac86707450f"
+     },
+     {
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-12 06:02:14+00:00",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0817,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "019595b3f1ebb63f"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Tech Moves: Impinj names COO; Microsoft leader returns; Unify taps new CEO after SeekOut departure",
+      "url": "https://www.geekwire.com/2026/tech-moves-impinj-names-coo-microsoft-leader-returns-seekout-ceo-departs-for-unify/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-12 00:35:19+00:00",
+      "summary": "\u2014 Impinj has announced Aileen Ryan as chief commercial officer. She has joined the Seattle-based RFID tech company from the\u2026 Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 2.0975,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "10ff81f7eef84069"
+     },
+     {
+      "title": "UW researchers build a tiny helicopter, as light as a paper clip, that can lift 4 times its weight",
+      "url": "https://www.geekwire.com/2026/uw-researchers-build-a-tiny-helicopter-as-light-as-a-paper-clip-that-can-lift-4-times-its-weight/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-11 20:19:11+00:00",
+      "summary": "University of Washington researchers built a helicopter as light as a paper clip with enough lift to eventually carry its own battery and flight electronics. A folded stabilizer borrowed from full-size helicopters keeps it upright, though it still flies on a tether for now. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 2.071,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "b56ddf9d9efbddf8"
+     },
+     {
+      "title": "IBM banning communications about HashiCorp incident",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-11 20:17:24+00:00",
+      "summary": "390 points \u00b7 102 comments on HN",
+      "duration_min": null,
+      "popularity": 390.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50858627",
+       "ago": "10h ago"
+      },
+      "score": 1.8037,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "fdf4a6d803ac49ed"
+     },
+     {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-11 12:28:05+00:00",
+      "summary": "1929 points \u00b7 929 comments on HN",
+      "duration_min": null,
+      "popularity": 1929.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50852005",
+       "ago": "18h ago"
+      },
+      "score": 1.7036,
+      "why": "",
+      "also_sections": [],
+      "ago": "18h ago",
+      "id": "c1f06581091989c2"
+     },
+     {
+      "title": "Amazon\u2019s newest Kindles just received their first big discount",
+      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-11 19:05:53+00:00",
+      "summary": "Multiple versions of Amazon\u2019s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum case is on sale for [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 0.9458,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "f929f8dd4b7c1262"
+     },
+     {
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-11 22:24:07+00:00",
+      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "8h ago"
+      },
+      "score": 0.8763,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "4940e9127ae1a9c0"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-11 23:52:35+00:00",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "6h ago"
+      },
+      "score": 1.9082,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "1f39090db6afa5ca"
+     },
+     {
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-11 21:16:05+00:00",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "9h ago"
+      },
+      "score": 1.775,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "5daa0ec5e09ae6f2"
+     },
+     {
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-12 04:30:34+00:00",
+      "summary": "December 11, 2026 \u2014 When is it worth giving Codex the whole day? OpenAI\u2019s kernel benchmark makes a good case.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 1.5189,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "b4ac807f8d771cff"
+     },
+     {
+      "title": "Inside Anthropic \\ Episode 1 - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nM2lWZGJrSkhNdTh2MlVoc0pFZElGZmpxN2hGY3hqQjFpWGVjdk1pdFViMVhuSFRVeEw4c0E4Um1salBoWG9SS1NJMGdHWUtqWDJ5a2JYZ1JwdE5IUUJLS1Z5Nkk?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-11 14:04:16+00:00",
+      "summary": "Inside Anthropic \\ Episode 1 \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 1.3718,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "bc9440534ffcb29f"
+     },
+     {
+      "title": "Inside Anthropic \\ Our new podcast - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xMWIyUWxOU050WjNLeXFEZ1VqMS1sSjVzV3FYdEszRGQ3c2ltMThpbktoVlBCTHVwbFVPWmNEV1lndTVwaGlKOA?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-11 13:58:45+00:00",
+      "summary": "Inside Anthropic \\ Our new podcast \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 1.369,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "61bdd9df8765af1b"
+     },
+     {
+      "title": "Advice for new people in ML",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "source": "Interconnects (Nathan Lambert",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-11 14:29:50+00:00",
+      "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 1.1698,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "b35b31c9f2de38b2"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "HubTag: Reading Multiple Off-the-Shelf Sensors from a Single Ultra-Low-Power Backscatter Tag",
+      "url": "https://arxiv.org/abs/2612.14522",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-09 07:59:06+00:00",
+      "summary": "This paper presents HubTag, an ultra-low-power backscatter tag that connects multiple off-the-shelf sensors and supports concurrent readout of many such tags. Our key idea is to let each sensor directly set a different property of the same backscatter signal. This direct encoding substantially reduces tag power consumption by eliminating the need\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.14522",
+       "arxiv_id": "2612.14522",
+       "authors": "Bolin Chu, Mingqi Xie, Qinyu Wang, Bin Lu et al.",
+       "ago": "2d ago"
+      },
+      "score": 3.1759,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "afadae3a4d8a8ccf"
+     },
+     {
+      "title": "MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration",
+      "url": "https://arxiv.org/abs/2612.16446",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-10 09:44:12+00:00",
+      "summary": "Spoken dialogue models need clean per-speaker audio. Collecting such data from in-the-wild monaural audio is challenging. This is because not only is the speech degraded, but the number of speakers is also often unknown. To acquire per-speaker clean audio from such recordings, we need a separation and restoration model that is robust to\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.16446",
+       "arxiv_id": "2612.16446",
+       "authors": "Wataru Nakata, Yuki Saito, Hiroshi Saruwatari",
+       "ago": "1d ago"
+      },
+      "score": 3.1513,
+      "why": "",
+      "also_sections": [],
+      "ago": "1d ago",
+      "id": "f733c75cbcb59721"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
+      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-11 17:01:03+00:00",
+      "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "13h ago"
+      },
+      "score": 2.6155,
+      "why": "",
+      "also_sections": [],
+      "ago": "13h ago",
+      "id": "3517f505ad97b192"
+     },
+     {
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-11 14:00:00+00:00",
+      "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we\u2019re open-sourcing it as a reference implementation and sharing what we learned.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 2.3323,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "e524b05c97aef177"
+     },
+     {
+      "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+      "url": "https://arxiv.org/abs/2612.16000",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-10 02:12:11+00:00",
+      "summary": "Emerging workflows such as recursive self-improvement are driving increasingly frequent restarts of large language model (LLM) serving engines, making initialization a recurring performance bottleneck. Existing techniques accelerate initialization or offer reuse confined to specific configurations or resources. At the root of these limitations is\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.16000",
+       "arxiv_id": "2612.16000",
+       "authors": "Rocky Wang, Yuetao Jiang, Bin Liang, Zijie Zhou et al.",
+       "ago": "2d ago"
+      },
+      "score": 1.9623,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "70cc2a0a6c118a2d"
+     },
+     {
+      "title": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference",
+      "url": "https://arxiv.org/abs/2612.15731",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-09 19:44:45+00:00",
+      "summary": "Long-context techniques in agentic LLM workloads, such as sparse attention, retrieval-augmented generation (RAG), and recurrent models, introduce computational heterogeneity across fine-grained sub-computations, while emerging systems pair dense, compute-centric hardware (e.g., GPUs) with dataflow, SRAM-centric hardware (e.g., FPGAs). This\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.15731",
+       "arxiv_id": "2612.15731",
+       "authors": "Zifan He, Rui Ma, Yang Wang, David Sun et al.",
+       "ago": "2d ago"
+      },
+      "score": 1.8961,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "e47353d2bfd4cabd"
+     },
+     {
+      "title": "Domain-Driven Design (DDD) Demystified",
+      "url": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-11 16:31:06+00:00",
+      "summary": "In this article, we explore the core ideas of DDD (such as Bounded Contexts, Aggregates, and Ubiquitous Language) and walk through how they work together in practice.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "14h ago"
+      },
+      "score": 1.0939,
+      "why": "",
+      "also_sections": [],
+      "ago": "14h ago",
+      "id": "8ca5ed97aecbdd57"
+     },
+     {
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-11 15:59:41+00:00",
+      "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "14h ago"
+      },
+      "score": 0.9085,
+      "why": "",
+      "also_sections": [],
+      "ago": "14h ago",
+      "id": "0ac61fc5b77c406c"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Israel's New Prime Minister, Nvidia House Intelligence Hearing, Wall Street Selloff",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6072949/israels-new-prime-minister-nvidia-house-intelligence-hearing-wall-street-selloff",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-11 10:41:55+00:00",
+      "summary": "Israel\u2019s new Prime Minister Gadi Eisenkot is pledging to rebuild the country\u2019s ties with the world, but faces pressure from international leaders to make significant changes to Israel\u2019s policies Nvidia CEO Jensen Huang outlined a new strategy to prevent the smuggling of advanced AI chips into\u2026",
+      "duration_min": 12,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/da93c8ca-775c-448a-9296-fb37bab9c6d8/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=da93c8ca-775c-448a-9296-fb37bab9c6d8&feed=HMwRVgVt&t=podcast&e=nx-s1-6072949&p=510318&d=738&size=11822020",
+       "ago": "19h ago"
+      },
+      "score": 0.5318,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "d2a95e9ec1f3ced5"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "The Digital Detectives Preserving the Truth of War | Hadi Al Khatib | TED",
+      "url": "https://www.youtube.com/watch?v=fAo8NndhFTU",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-11 16:00:05+00:00",
+      "summary": "A lot of today\u2019s war footage is shot on phones and posted to platforms that were never meant to permanently store it. Digital archivist and TED Fellow Hadi Al Khatib founded Mnemonic to save these photos and videos before they vanish. Learn how his\u2026",
+      "duration_min": null,
+      "popularity": 27.697,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/fAo8NndhFTU/hqdefault.jpg",
+       "ago": "14h ago"
+      },
+      "score": 0.9984,
+      "why": "",
+      "also_sections": [],
+      "ago": "14h ago",
+      "id": "f54f51149a6cef68"
+     }
+    ]
+   }
+  ],
+  "queue": [
+   {
+    "label": "Neural Networks: Zero to Hero \u00b7 8/9 (Saturday evening)",
+    "title": "Let's build the GPT Tokenizer",
+    "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
+    "note": "Code along \u2014 don't just watch."
+   }
+  ],
+  "episodes": [
+   {
+    "key": "ep:2026-12-11:wireless-acoustic-sensing-4-new-papers",
+    "label": "Topic episode \u00b7 Wireless & acoustic sensing",
+    "title": "Wireless & acoustic sensing: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose",
+      "url": "https://arxiv.org/abs/2612.15958",
+      "kind": "paper"
+     },
+     {
+      "title": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
+      "url": "https://arxiv.org/abs/2612.15331",
+      "kind": "paper"
+     },
+     {
+      "title": "MicroHAR: Kernel-Aware Design for Efficient Human Activity Recognition on Resource-Constrained Microcontrollers",
+      "url": "https://arxiv.org/abs/2612.11125",
+      "kind": "paper"
+     },
+     {
+      "title": "Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation",
+      "url": "https://arxiv.org/abs/2612.14487",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-11:llm-serving-ml-infrastructure-3-new-papers-1-more",
+    "label": "Topic episode \u00b7 LLM serving & ML infrastructure",
+    "title": "LLM serving & ML infrastructure: 3 new papers + 1 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+      "url": "https://arxiv.org/abs/2612.14014",
+      "kind": "paper"
+     },
+     {
+      "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+      "url": "https://arxiv.org/abs/2612.16457",
+      "kind": "paper"
+     },
+     {
+      "title": "TimelyRT: Compiling LLM Serving Engines with Explicit Time",
+      "url": "https://arxiv.org/abs/2612.14413",
+      "kind": "paper"
+     },
+     {
+      "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
+      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+      "kind": "article"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 26,
+  "read_min": 72,
+  "listen_min": 27,
+  "generated": "10:33 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "Wireless & acoustic sensing",
+   "title": "Wireless & acoustic sensing: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.15958",
+     "item_ids": [
+      "b06b899d0bef7c11"
+     ],
+     "title": "AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.15958",
+     "page": "https://arxiv.org/abs/2612.15958",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 2.9149,
+     "added": "2026-12-10"
+    },
+    {
+     "id": "arxiv:2612.15331",
+     "item_ids": [
+      "5dbc07adf9b20d8d"
+     ],
+     "title": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.15331",
+     "page": "https://arxiv.org/abs/2612.15331",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 1,
+     "score": 2.3822,
+     "added": "2026-12-09"
+    },
+    {
+     "added": "2026-12-08",
+     "hits": 1,
+     "id": "arxiv:2612.11125",
+     "item_ids": [
+      "9a4d598bb7e9cf67"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.11125",
+     "score": 2.2551,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "MicroHAR: Kernel-Aware Design for Efficient Human Activity Recognition on Resource-Constrained Microcontrollers",
+     "topic": "Wireless & acoustic sensing",
+     "url": "https://arxiv.org/pdf/2612.11125"
+    },
+    {
+     "id": "arxiv:2612.14487",
+     "item_ids": [
+      "4febf99b5d095fa0"
+     ],
+     "title": "Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.14487",
+     "page": "https://arxiv.org/abs/2612.14487",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 1,
+     "score": 2.2364,
+     "added": "2026-12-09"
+    }
+   ],
+   "date": "2026-12-11",
+   "key": "ep:2026-12-11:wireless-acoustic-sensing-4-new-papers",
+   "item_ids": [
+    "b06b899d0bef7c11",
+    "5dbc07adf9b20d8d",
+    "9a4d598bb7e9cf67",
+    "4febf99b5d095fa0"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "LLM serving & ML infrastructure",
+   "title": "LLM serving & ML infrastructure: 3 new papers + 1 more",
+   "sources": [
+    {
+     "id": "arxiv:2612.14014",
+     "item_ids": [
+      "e5d2ac7d56714b72"
+     ],
+     "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.14014",
+     "page": "https://arxiv.org/abs/2612.14014",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 2,
+     "score": 2.4723,
+     "added": "2026-12-09"
+    },
+    {
+     "id": "arxiv:2612.16457",
+     "item_ids": [
+      "a46b1929f2eea128"
+     ],
+     "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.16457",
+     "page": "https://arxiv.org/abs/2612.16457",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 4,
+     "score": 2.3596,
+     "added": "2026-12-10"
+    },
+    {
+     "id": "arxiv:2612.14413",
+     "item_ids": [
+      "523a3e86bf161e71"
+     ],
+     "title": "TimelyRT: Compiling LLM Serving Engines with Explicit Time",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.14413",
+     "page": "https://arxiv.org/abs/2612.14413",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 3,
+     "score": 2.3413,
+     "added": "2026-12-09"
+    },
+    {
+     "id": "3517f505ad97b192",
+     "item_ids": [
+      "3517f505ad97b192"
+     ],
+     "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
+     "kind": "article",
+     "section": "swe",
+     "source": "Netflix TechBlog",
+     "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+     "page": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 2,
+     "score": 2.6155,
+     "added": "2026-12-11"
+    }
+   ],
+   "date": "2026-12-11",
+   "key": "ep:2026-12-11:llm-serving-ml-infrastructure-3-new-papers-1-more",
+   "item_ids": [
+    "e5d2ac7d56714b72",
+    "a46b1929f2eea128",
+    "523a3e86bf161e71",
+    "3517f505ad97b192"
+   ]
+  }
+ ]
+}
