@@ -1,0 +1,820 @@
+{
+ "ctx": {
+  "date_long": "Saturday, December 12, 2026",
+  "weekday": "Saturday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "UK Atomic Energy Authority hit by cyber incident - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1ZMR3UxOEUyUFQ1RzJzSDdFODlza2F2TzhxSXFMS3c4YUNYczJnQmZNaERZQmNaSi1hMnlKT1dxS3hEUHZFeEZadW5qLTV0SnZiMFc2dWNEa2RMYjRFU3hlWkhuQzhDTndMbUxBY2Znc296OTg1bkJPOUxYTmwzTHpPTTY3YldNbklGTFh1YVVVWXpveUFmTUY5Qk9tNHk2V2pTcVF0ZHpxbE5zUkxicg?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-12 14:03:45+00:00",
+      "summary": "UK Atomic Energy Authority hit by cyber incident \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "15h ago"
+      },
+      "score": 1.1781,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "31b650655ddb303a"
+     },
+     {
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-13 02:09:38+00:00",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 0.9983,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "29faab914122a892"
+     },
+     {
+      "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+      "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-13 00:33:20+00:00",
+      "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 0.951,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "b7cb44e7f0e9ecbc"
+     },
+     {
+      "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-13 03:10:58+00:00",
+      "summary": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 0.9368,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "b3a9aaa670888866"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-12 22:48:46+00:00",
+      "summary": "269 points \u00b7 144 comments on HN",
+      "duration_min": null,
+      "popularity": 269.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50870672",
+       "ago": "6h ago"
+      },
+      "score": 1.6011,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "9bb58167b7f28530"
+     },
+     {
+      "title": "What drives our 2026 Uncommon Thinkers, from the ocean floor to outer space",
+      "url": "https://www.geekwire.com/2026/uncommon-thinkers-fruit-that-talks-rockets-that-run-on-explosions-a-nobel-prize-winner-and-more/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-12 17:15:45+00:00",
+      "summary": "Recorded backstage at the GeekWire Gala, this episode of the GeekWire Podcast features conversations with our 2026 \"Uncommon Thinkers\" \u2014 five inventors, scientists and entrepreneurs from the Seattle region recognized for taking on big problems in new ways. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 1.3863,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "da15c75bd3a22fab"
+     },
+     {
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-12 21:44:48+00:00",
+      "summary": "422 points \u00b7 192 comments on HN",
+      "duration_min": null,
+      "popularity": 422.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50870018",
+       "ago": "7h ago"
+      },
+      "score": 1.2841,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "5a7841d2cc85b9f6"
+     },
+     {
+      "title": "GeekWire Gala recap: Nobel laureate, vintage cars and 800 geeks party at Seattle celebration",
+      "url": "https://www.geekwire.com/2026/geekwire-gala-recap-nobel-laureate-vintage-cars-and-800-geeks-party-at-seattle-celebration/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-11 17:48:12+00:00",
+      "summary": "GeekWire's holiday party filled a Seattle car club with about 800 people, 300 classic vehicles, a backseat photo booth and plenty of karaoke. Nobel laureate Mary Brunkow was there to accept an Uncommon Thinkers award, a year after collecting her Nobel Prize in Stockholm. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "35h ago"
+      },
+      "score": 1.1606,
+      "why": "",
+      "also_sections": [],
+      "ago": "35h ago",
+      "id": "267e8c370666bd36"
+     },
+     {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-12 19:13:02+00:00",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 0.8035,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "1221b6ac423178de"
+     },
+     {
+      "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-12 17:24:57+00:00",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 0.5964,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "be3cd8a1227feda5"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-12 23:35:39+00:00",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.311,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "3f666ec05e7b8791"
+     },
+     {
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-12 23:54:53+00:00",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.1028,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "5b184e61f1053cf2"
+     },
+     {
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-12 01:57:00+00:00",
+      "summary": "December 10, 2026 \u2014 The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "27h ago"
+      },
+      "score": 0.9231,
+      "why": "",
+      "also_sections": [],
+      "ago": "27h ago",
+      "id": "5355003ce5c8d59d"
+     },
+     {
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-10 14:00:00+00:00",
+      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "2d ago"
+      },
+      "score": 0.755,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "6426c15cebffafeb"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Mentaid OS: a declarative architecture for wearable embedded systems",
+      "url": "https://arxiv.org/abs/2612.14534",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-09 08:09:37+00:00",
+      "summary": "Wearable health research needs devices that combine sensing, stimulation, storage and wireless links, but rewriting the firmware that ties them together for each experiment repeatedly consumes researchers' resources. Declaring the experiment, instead of programming it, solves this problem. Here we report Mentaid OS, an embedded framework in which\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.14534",
+       "arxiv_id": "2612.14534",
+       "authors": "Thilina S. Ambagahawaththa, Yasser Khan",
+       "ago": "3d ago"
+      },
+      "score": 2.4816,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "e4a9b92fbd407eff"
+     },
+     {
+      "title": "IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment",
+      "url": "https://arxiv.org/abs/2612.14316",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-09 04:28:59+00:00",
+      "summary": "Existing speech separation systems predominantly rely on low-level acoustic cues such as speaker identity, pitch, and timbre, limiting their effectiveness in real-world conversations where speakers may be better distinguished by communicative roles than by voice characteristics. We propose IntentSep, a semantic-guided speech separation framework\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.14316",
+       "arxiv_id": "2612.14316",
+       "authors": "Sk Ahammad Fahad, Akshita Abrol, Yu Haotong, Rajesh Gupta et al.",
+       "ago": "4d ago"
+      },
+      "score": 2.443,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "34d9ee9a1140a28b"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
+      "url": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-12 16:30:42+00:00",
+      "summary": "MCP gives your agent access to external tools. This is powerful because more tools often translate to more capability.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "12h ago"
+      },
+      "score": 1.5445,
+      "why": "",
+      "also_sections": [],
+      "ago": "12h ago",
+      "id": "e7b97ece5579874a"
+     },
+     {
+      "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+      "url": "https://arxiv.org/abs/2612.14014",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-08 21:51:35+00:00",
+      "summary": "Standard LLM inference drifts when batch size, KV-cache layout, kernel selection, or hardware changes because IEEE-754 floating-point addition is non-associative. Even batch-invariant floating-point kernels pin reduction schedules within one GPU family rather than guaranteeing identical outputs across different GPUs and CPUs. We present BitExact\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.14014",
+       "arxiv_id": "2612.14014",
+       "authors": "Yu Mao",
+       "ago": "4d ago"
+      },
+      "score": 1.5429,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "e5d2ac7d56714b72"
+     },
+     {
+      "title": "dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving",
+      "url": "https://arxiv.org/abs/2612.13541",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-08 17:19:50+00:00",
+      "summary": "Diffusion large language models (dLLMs) generate text through iterative token refinement. With block-wise key-value (KV) caching, inference alternates between expensive full-context Refresh operations and lightweight Reuse steps. Existing serving systems share a GPU temporally between these phases, causing Reuse to stall behind long Refreshes.\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.13541",
+       "arxiv_id": "2612.13541",
+       "authors": "Mona Moghadampanah, Adib Rezaei Shahmirzadi, Farhana Amin, Dimitrios S. Nikolopoulos",
+       "ago": "4d ago"
+      },
+      "score": 1.5154,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "b950ac4e99ebaca7"
+     },
+     {
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-10 14:00:00+00:00",
+      "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "2d ago"
+      },
+      "score": 0.6864,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "63e9e8b4aa4ed800"
+     },
+     {
+      "title": "Cloudflare\u2019s forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-10 10:00:00+00:00",
+      "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now to try to raise awareness of the issue and minimize disruption.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "2d ago"
+      },
+      "score": 0.6727,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "b853306c11096857"
+     },
+     {
+      "title": "Battery Life Engineering for AI Glasses",
+      "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+      "source": "Meta Engineering",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-09 18:45:05+00:00",
+      "summary": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta\u2019s AI Glasses. On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software side of battery life for AI glasses. How do you create reliable power metrics for AI glasses that [...] Read More... The post Battery Life Engineering for AI Glasses appeared\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "3d ago"
+      },
+      "score": 0.6253,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "fd3f518af19edfde"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Congress Averts Shutdown, State Agencies Cyberattacks, Changes to Retirement Accounts",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6075893/congress-averts-shutdown-state-agencies-cyberattacks-changes-to-retirement-accounts",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-12 13:41:29+00:00",
+      "summary": "The federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the government through mid-March. Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities. The Department of\u2026",
+      "duration_min": 15,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5cf59a8c-184e-4c7b-9a75-db4ee1cac36d/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5cf59a8c-184e-4c7b-9a75-db4ee1cac36d&feed=HMwRVgVt&t=podcast&e=nx-s1-6075893&p=510318&d=883&size=14140439",
+       "ago": "15h ago"
+      },
+      "score": 0.584,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "d27ababcf149ac7b"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "The company that guards your secrets just lost its own...",
+      "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
+      "source": "Fireship",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-11 18:08:20+00:00",
+      "summary": "Macroscope Murmur lets you run dozens of agents in parallel without babysitting them: https://macroscope.com/?utm_source=fireship#murmur A rogue branch pushed by HashiCorp's own bot leaked secrets from Vault and 11 other repos in minutes, and six\u2026",
+      "duration_min": null,
+      "popularity": 1219.738,
+      "weight": 1.2,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/JQ9DVTD6fGw/hqdefault.jpg",
+       "ago": "35h ago"
+      },
+      "score": 1.3769,
+      "why": "",
+      "also_sections": [],
+      "ago": "35h ago",
+      "id": "d4e3a9595e730107"
+     }
+    ]
+   },
+   {
+    "id": "newsletters",
+    "title": "\ud83d\udcec Sunday newsletter catch-up",
+    "items": [
+     {
+      "title": "\ud83e\udde0 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+      "source": "Lenny's Newsletter",
+      "section": "newsletters",
+      "kind": "article",
+      "published": "2026-12-12 16:54:41+00:00",
+      "summary": "Community Wisdom 309",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "12h ago"
+      },
+      "score": 1.5485,
+      "why": "",
+      "also_sections": [],
+      "ago": "12h ago",
+      "id": "336d91674d93cc14"
+     },
+     {
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "source": "Lenny's Newsletter",
+      "section": "newsletters",
+      "kind": "article",
+      "published": "2026-12-11 19:15:38+00:00",
+      "summary": "Watch now (34 mins) | \ud83c\udf99\ufe0f My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "33h ago"
+      },
+      "score": 1.1611,
+      "why": "",
+      "also_sections": [],
+      "ago": "33h ago",
+      "id": "72623e6516ab3405"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-12:on-device-efficient-ml-4-new-papers",
+    "label": "Topic episode \u00b7 On-device & efficient ML",
+    "title": "On-device & efficient ML: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models",
+      "url": "https://arxiv.org/abs/2612.16026",
+      "kind": "paper"
+     },
+     {
+      "title": "Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models",
+      "url": "https://arxiv.org/abs/2612.13983",
+      "kind": "paper"
+     },
+     {
+      "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+      "url": "https://arxiv.org/abs/2612.15379",
+      "kind": "paper"
+     },
+     {
+      "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
+      "url": "https://arxiv.org/abs/2612.17247",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-12:ai-agents-tool-use-2-new-papers-2-more",
+    "label": "Topic episode \u00b7 AI agents & tool use",
+    "title": "AI agents & tool use: 2 new papers + 2 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+      "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "kind": "video"
+     },
+     {
+      "title": "Brex acquires Seattle AI startup Logic to build agents for finance teams",
+      "url": "https://www.geekwire.com/2026/brex-acquires-seattle-ai-startup-logic-to-build-agents-for-finance-teams/",
+      "kind": "article"
+     },
+     {
+      "title": "Conversation FM: Tuning into Any Conversation in Acoustic Spaces",
+      "url": "https://arxiv.org/abs/2612.12241",
+      "kind": "paper"
+     },
+     {
+      "title": "Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse",
+      "url": "https://arxiv.org/abs/2612.14344",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 26,
+  "read_min": 72,
+  "listen_min": 30,
+  "generated": "9:13 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "On-device & efficient ML",
+   "title": "On-device & efficient ML: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.16026",
+     "item_ids": [
+      "6ede5639855dcb1d"
+     ],
+     "title": "Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.16026",
+     "page": "https://arxiv.org/abs/2612.16026",
+     "topic": "On-device & efficient ML",
+     "hits": 4,
+     "score": 2.5146,
+     "added": "2026-12-10"
+    },
+    {
+     "id": "arxiv:2612.13983",
+     "item_ids": [
+      "8f4f9f479e56a244"
+     ],
+     "title": "Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.13983",
+     "page": "https://arxiv.org/abs/2612.13983",
+     "topic": "On-device & efficient ML",
+     "hits": 3,
+     "score": 2.4628,
+     "added": "2026-12-09"
+    },
+    {
+     "id": "arxiv:2612.15379",
+     "item_ids": [
+      "ce09bf2d4ed6590e"
+     ],
+     "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.15379",
+     "page": "https://arxiv.org/abs/2612.15379",
+     "topic": "On-device & efficient ML",
+     "hits": 2,
+     "score": 2.3802,
+     "added": "2026-12-10"
+    },
+    {
+     "id": "arxiv:2612.17247",
+     "item_ids": [
+      "3c8c2b7439f136d5"
+     ],
+     "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.17247",
+     "page": "https://arxiv.org/abs/2612.17247",
+     "topic": "On-device & efficient ML",
+     "hits": 1,
+     "score": 2.362,
+     "added": "2026-12-10"
+    }
+   ],
+   "date": "2026-12-12",
+   "key": "ep:2026-12-12:on-device-efficient-ml-4-new-papers",
+   "item_ids": [
+    "6ede5639855dcb1d",
+    "8f4f9f479e56a244",
+    "ce09bf2d4ed6590e",
+    "3c8c2b7439f136d5"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "AI agents & tool use",
+   "title": "AI agents & tool use: 2 new papers + 2 more",
+   "sources": [
+    {
+     "added": "2026-12-09",
+     "hits": 2,
+     "id": "9dfbbce8cbfb7b59",
+     "item_ids": [
+      "9dfbbce8cbfb7b59"
+     ],
+     "kind": "video",
+     "page": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+     "score": 3.2107,
+     "section": "watch",
+     "source": "Fireship",
+     "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+     "topic": "AI agents & tool use",
+     "url": "https://www.youtube.com/watch?v=UiZvk0CbId4"
+    },
+    {
+     "added": "2026-12-08",
+     "hits": 2,
+     "id": "a5fde8598d165508",
+     "item_ids": [
+      "a5fde8598d165508"
+     ],
+     "kind": "article",
+     "page": "https://www.geekwire.com/2026/brex-acquires-seattle-ai-startup-logic-to-build-agents-for-finance-teams/",
+     "score": 3.0251,
+     "section": "tech",
+     "source": "GeekWire",
+     "title": "Brex acquires Seattle AI startup Logic to build agents for finance teams",
+     "topic": "AI agents & tool use",
+     "url": "https://www.geekwire.com/2026/brex-acquires-seattle-ai-startup-logic-to-build-agents-for-finance-teams/"
+    },
+    {
+     "id": "arxiv:2612.12241",
+     "item_ids": [
+      "79c6d718eca76e7a"
+     ],
+     "title": "Conversation FM: Tuning into Any Conversation in Acoustic Spaces",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 Gollakota / lab authors",
+     "url": "https://arxiv.org/pdf/2612.12241",
+     "page": "https://arxiv.org/abs/2612.12241",
+     "topic": "AI agents & tool use",
+     "hits": 1,
+     "score": 2.5521,
+     "added": "2026-12-09"
+    },
+    {
+     "id": "arxiv:2612.14344",
+     "item_ids": [
+      "685163be90bf0c53"
+     ],
+     "title": "Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.14344",
+     "page": "https://arxiv.org/abs/2612.14344",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 2.3252,
+     "added": "2026-12-09"
+    }
+   ],
+   "date": "2026-12-12",
+   "key": "ep:2026-12-12:ai-agents-tool-use-2-new-papers-2-more",
+   "item_ids": [
+    "9dfbbce8cbfb7b59",
+    "a5fde8598d165508",
+    "79c6d718eca76e7a",
+    "685163be90bf0c53"
+   ]
+  }
+ ]
+}
