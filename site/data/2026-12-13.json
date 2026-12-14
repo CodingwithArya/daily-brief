@@ -1,0 +1,746 @@
+{
+ "ctx": {
+  "date_long": "Sunday, December 13, 2026",
+  "weekday": "Sunday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "India's IndiGo says systems back up after Microsoft outage disrupts flights - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-14 02:04:50+00:00",
+      "summary": "India's IndiGo says systems back up after Microsoft outage disrupts flights \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 2.0427,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "6c6ca7701bfbf26a"
+     },
+     {
+      "title": "Russian agents may have triggered \u2018suspicious\u2019 blast at Serbia explosives factory that killed 15 and left 1,800 injured - The Sun",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeGwzRU1pU1hacG1YRzZNR1Z4c0lKaWhxNXB6TXBzdldwcWVCZkNzanVCaWJTajVPdUtON1JYdE1QQ1pQUGtoaXFpcHZIS2g4ZjRGVzRZWVQzX1pVN2NOMlRyTVNkdk50QmRaTlZKNG5NdVNxeTQ1UmdWVXNQQmExcQ?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-13 20:05:53+00:00",
+      "summary": "Russian agents may have triggered \u2018suspicious\u2019 blast at Serbia explosives factory that killed 15 and left 1,800 injured \u00a0\u00a0 The Sun",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "8h ago"
+      },
+      "score": 1.4021,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "4229f531f6a9f01b"
+     },
+     {
+      "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+      "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-14 01:45:17+00:00",
+      "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 1.011,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "e0243c41de7fb128"
+     },
+     {
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-14 01:18:38+00:00",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 0.9973,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "4f3aa4272e1ae4b9"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "As AI changes jobs, Microsoft sees a cautionary tale in a legendary tech industry flameout",
+      "url": "https://www.geekwire.com/2026/as-ai-changes-jobs-microsoft-sees-a-cautionary-tale-in-a-legendary-tech-industry-flameout/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-14 01:00:20+00:00",
+      "summary": "At Microsoft's annual shareholder meeting, Brad Smith held up Digital Equipment Corp. as a company that was too slow to change. We went back to the archives and found that DEC tried voluntary buyouts before announcing layoffs in 1991. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 2.012,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "d8b81331d5d2e46e"
+     },
+     {
+      "title": "The feds went after Nintendo\u2019s \u2018lockout chip,\u2019 and the chip won",
+      "url": "https://www.geekwire.com/2026/the-feds-went-after-nintendos-lockout-chip-and-the-chip-won/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-13 15:50:03+00:00",
+      "summary": "In December 1989, a congressman asked the Justice Department to investigate Nintendo's lockout chip, which kept unlicensed games off the NES. The same fight over who controls a platform is now playing out with Amazon and AI shopping agents. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "12h ago"
+      },
+      "score": 1.5603,
+      "why": "",
+      "also_sections": [],
+      "ago": "12h ago",
+      "id": "5970a1448d161566"
+     },
+     {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-12 21:18:38+00:00",
+      "summary": "486 points \u00b7 165 comments on HN",
+      "duration_min": null,
+      "popularity": 486.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50869724",
+       "ago": "31h ago"
+      },
+      "score": 1.4406,
+      "why": "",
+      "also_sections": [],
+      "ago": "31h ago",
+      "id": "ed455fa4563c1beb"
+     },
+     {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-13 19:39:58+00:00",
+      "summary": "420 points \u00b7 190 comments on HN",
+      "duration_min": null,
+      "popularity": 420.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50880229",
+       "ago": "8h ago"
+      },
+      "score": 1.32,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "9fc7dd53bac8cf04"
+     },
+     {
+      "title": "My favorite albums of 2026",
+      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-13 15:30:00+00:00",
+      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "12h ago"
+      },
+      "score": 0.5803,
+      "why": "",
+      "also_sections": [],
+      "ago": "12h ago",
+      "id": "d2e283d4eb740830"
+     },
+     {
+      "title": "El Ni\u00f1os can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-13 12:05:14+00:00",
+      "summary": "As \"Super El Ni\u00f1o\u201d breaks records, an early-warning model can help detect disease.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 0.5099,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "da5c79b9d9288be0"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-13 23:45:15+00:00",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 2.024,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "8ca0747017ce9bea"
+     },
+     {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-13 22:16:51+00:00",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "6h ago"
+      },
+      "score": 1.2923,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "ac62eb738f9313f0"
+     },
+     {
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "source": "Import AI (Jack Clark)",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-07 14:02:45+00:00",
+      "summary": "Who decides about the moon?",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.5,
+      "extra": {
+       "ago": "6d ago"
+      },
+      "score": 1.2822,
+      "why": "",
+      "also_sections": [
+       "newsletters"
+      ],
+      "ago": "6d ago",
+      "id": "5a3da60e49834e2d"
+     },
+     {
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-10 04:44:23+00:00",
+      "summary": "December 9, 2026 \u2014 Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "3d ago"
+      },
+      "score": 0.6489,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "a4238b8a95e9aab6"
+     },
+     {
+      "title": "\ud83d\udd2c Robotics for Personal Cell Therapy with batch size = 1 \u2014 Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/multiply/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-07 22:44:03+00:00",
+      "summary": "\u201cFerraris should be rare. Cell therapy should not be rare.\u201d \u2014 Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "6d ago"
+      },
+      "score": 0.5354,
+      "why": "",
+      "also_sections": [],
+      "ago": "6d ago",
+      "id": "4292ab1b15c57bc5"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Active Listening: Learning to Move for Embodied Target Speech Extraction",
+      "url": "https://arxiv.org/abs/2612.18140",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-11 08:21:40+00:00",
+      "summary": "Conventional microphone array processing assumes a fixed sensor configuration and improves signal acquisition primarily by optimizing beamforming coefficients. In embodied perception, the observations of a mobile array depend on its pose. Changing the pose alters the relative contributions of direct sound, reverberation, and spatial interference\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.18140",
+       "arxiv_id": "2612.18140",
+       "authors": "Yuanhang Qian, Hanchen Pei, Hao Zhang, Gongping Huang",
+       "ago": "2d ago"
+      },
+      "score": 2.7869,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "7b7221bed4cf06b7"
+     },
+     {
+      "title": "Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment",
+      "url": "https://arxiv.org/abs/2612.18019",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-11 06:04:39+00:00",
+      "summary": "In noisy-reverberant conditions with multiple concurrent speakers, multi-channel target speaker extraction (MC-TSE) can be designed to enable a selective hearing experience on hearable devices by extracting, in real time, the speech of a targeted speaker the wearer wants to hear. On hearables, this is a challenging task as they are edge devices\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.18019",
+       "arxiv_id": "2612.18019",
+       "authors": "Tongtao Ling, Pengjie Shen, Shulin He, Yuxuan Ma et al.",
+       "ago": "2d ago"
+      },
+      "score": 2.7556,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "7ccb26af2e5c3e57"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
+      "url": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-13 17:11:33+00:00",
+      "summary": "\u201cIf there is one thing we can teach people, it\u2019s that writing evals is probably the most important thing.\u201d \u2014 Mike Krieger (Anthropic CPO)",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 2.4507,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "77dded83d0e98842"
+     },
+     {
+      "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+      "url": "https://arxiv.org/abs/2612.18795",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-11 16:32:14+00:00",
+      "summary": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes.\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.18795",
+       "arxiv_id": "2612.18795",
+       "authors": "Aananth Venkatesh, Saurabh Agarwal, Yoga Sri Varshan Varadharajan, Aditya Akella",
+       "ago": "2d ago"
+      },
+      "score": 1.6342,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "491549770c6bc8f7"
+     },
+     {
+      "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+      "url": "https://arxiv.org/abs/2612.17672",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-10 21:08:09+00:00",
+      "summary": "State machine refinement is a classic approach to formally verifying distributed systems. Existing refinement-based verification techniques typically require implementations under verification to closely mirror the structure of their specifications. Real-world systems, however, routinely break this correspondence: performance optimizations such\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.17672",
+       "arxiv_id": "2612.17672",
+       "authors": "Zihao Zhang, Zeyu Yang, Omar Chowdhury, Tianyin Xu et al.",
+       "ago": "3d ago"
+      },
+      "score": 1.485,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "f2045e9afba31a82"
+     },
+     {
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-09 14:00:00+00:00",
+      "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "4d ago"
+      },
+      "score": 0.5558,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "7bda6312b38a08bf"
+     },
+     {
+      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+      "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-09 14:00:00+00:00",
+      "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House\u2019s Freedom on the Net report.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "4d ago"
+      },
+      "score": 0.5558,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "b7804f40c809e947"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+      "source": "Latent Space The AI Engineer Podcast",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-06 05:37:01+00:00",
+      "summary": "What we\u2019re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "duration_min": 90,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3",
+       "ago": "7d ago"
+      },
+      "score": 1.0626,
+      "why": "",
+      "also_sections": [],
+      "ago": "7d ago",
+      "id": "8f5bd16c31652360"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "AI Broke Cybersecurity \u2014 Can It Fix It? | Mikko Hypponen | TED",
+      "url": "https://www.youtube.com/watch?v=AwqbYqltMbI",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-13 22:00:31+00:00",
+      "summary": "Cybersecurity researcher Mikko Hypponen saw AI's hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and even hacked crypto exchanges, he explains where security\u2026",
+      "duration_min": null,
+      "popularity": 100.421,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/AwqbYqltMbI/hqdefault.jpg",
+       "ago": "6h ago"
+      },
+      "score": 1.0932,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "a7bb64b9ca89453e"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-13:deep-neural-networks-for-youtube-recommendations-t",
+    "label": "Classic paper 13/15 \u00b7 Recommendation & production ML",
+    "title": "Deep Neural Networks for YouTube Recommendations \u2014 then & now",
+    "url": null,
+    "sources": [
+     {
+      "title": "Deep Neural Networks for YouTube Recommendations",
+      "url": "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45530.pdf",
+      "kind": "paper"
+     },
+     {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MTTBoRVBBUjFTVFB1VjRzNm9tUmhFVERZUWY2OWdXeVNoMnVPM1NiNWc1czRmM3loYWlKUXVGaC1URV8zUmFuTQ?oc=5",
+      "kind": "article"
+     },
+     {
+      "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "url": "https://arxiv.org/abs/2612.14239",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-13:hearables-on-device-audio-ai-4-new-papers",
+    "label": "Topic episode \u00b7 Hearables & on-device audio AI",
+    "title": "Hearables & on-device audio AI: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Active Listening: Learning to Move for Embodied Target Speech Extraction",
+      "url": "https://arxiv.org/abs/2612.18140",
+      "kind": "paper"
+     },
+     {
+      "title": "Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment",
+      "url": "https://arxiv.org/abs/2612.18019",
+      "kind": "paper"
+     },
+     {
+      "title": "Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset",
+      "url": "https://arxiv.org/abs/2612.18206",
+      "kind": "paper"
+     },
+     {
+      "title": "SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection",
+      "url": "https://arxiv.org/abs/2612.17016",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 24,
+  "read_min": 66,
+  "listen_min": 105,
+  "generated": "8:24 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "classic",
+   "topic": "Recommendation & production ML",
+   "title": "Deep Neural Networks for YouTube Recommendations \u2014 then & now",
+   "sources": [
+    {
+     "id": "classic:https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45530.pdf",
+     "title": "Deep Neural Networks for YouTube Recommendations",
+     "kind": "paper",
+     "url": "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45530.pdf",
+     "page": "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45530.pdf",
+     "source": "Classic \u00b7 Production ML"
+    },
+    {
+     "id": "269bb39099270a09",
+     "item_ids": [
+      "269bb39099270a09"
+     ],
+     "title": "SPECTER3: Embeddings for scientific search and patent retrieval - Allen Institute for Artificial Intelligence",
+     "kind": "article",
+     "section": "ai",
+     "source": "AI2 blog",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MTTBoRVBBUjFTVFB1VjRzNm9tUmhFVERZUWY2OWdXeVNoMnVPM1NiNWc1czRmM3loYWlKUXVGaC1URV8zUmFuTQ?oc=5",
+     "page": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MTTBoRVBBUjFTVFB1VjRzNm9tUmhFVERZUWY2OWdXeVNoMnVPM1NiNWc1czRmM3loYWlKUXVGaC1URV8zUmFuTQ?oc=5",
+     "topic": "Recommendation & production ML",
+     "hits": 4,
+     "score": 2.624,
+     "added": "2026-12-08"
+    },
+    {
+     "added": "2026-12-09",
+     "hits": 2,
+     "id": "arxiv:2612.14239",
+     "item_ids": [
+      "e32afec78b597681"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.14239",
+     "score": 1.8743,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+     "topic": "Recommendation & production ML",
+     "url": "https://arxiv.org/pdf/2612.14239"
+    }
+   ],
+   "date": "2026-12-13",
+   "key": "ep:2026-12-13:deep-neural-networks-for-youtube-recommendations-t",
+   "item_ids": [
+    "classic:https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45530.pdf",
+    "269bb39099270a09",
+    "e32afec78b597681"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "Hearables & on-device audio AI",
+   "title": "Hearables & on-device audio AI: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.18140",
+     "item_ids": [
+      "7b7221bed4cf06b7"
+     ],
+     "title": "Active Listening: Learning to Move for Embodied Target Speech Extraction",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.18140",
+     "page": "https://arxiv.org/abs/2612.18140",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 2.7869,
+     "added": "2026-12-13"
+    },
+    {
+     "id": "arxiv:2612.18019",
+     "item_ids": [
+      "7ccb26af2e5c3e57"
+     ],
+     "title": "Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.18019",
+     "page": "https://arxiv.org/abs/2612.18019",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 2.7556,
+     "added": "2026-12-13"
+    },
+    {
+     "id": "arxiv:2612.18206",
+     "item_ids": [
+      "b4bd488855b48cda"
+     ],
+     "title": "Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.18206",
+     "page": "https://arxiv.org/abs/2612.18206",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 2.3695,
+     "added": "2026-12-13"
+    },
+    {
+     "id": "arxiv:2612.17016",
+     "item_ids": [
+      "0e0df0e67262f5fc"
+     ],
+     "title": "SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.17016",
+     "page": "https://arxiv.org/abs/2612.17016",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 1,
+     "score": 2.3284,
+     "added": "2026-12-10"
+    }
+   ],
+   "date": "2026-12-13",
+   "key": "ep:2026-12-13:hearables-on-device-audio-ai-4-new-papers",
+   "item_ids": [
+    "7b7221bed4cf06b7",
+    "7ccb26af2e5c3e57",
+    "b4bd488855b48cda",
+    "0e0df0e67262f5fc"
+   ]
+  }
+ ]
+}
