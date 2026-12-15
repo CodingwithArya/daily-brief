@@ -1,0 +1,945 @@
+{
+ "ctx": {
+  "date_long": "Tuesday, December 15, 2026",
+  "weekday": "Tuesday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "COMMENTARY: Charting the US battery storage build-out - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFFvZjk3cEhfTkJWVHBGVElmczJINWhGTlpkc0JFTkRZRE9JVF9aXzRSdXpiVDgxOXBfaGY1TWRHVGNRZ2hyREtfTXcxd0h1X21hQWtPUS1hRGtOanFOWmRfOEVDYm5SZDk5RDBycW52QUltMEhoYXJjcFZjVVhsLXNyRXFZR3ZHbDVzQVh1MVZMaDNWZkpHYWpRdjNxNENBRExMOE91X0VYUQ?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-15 06:04:46+00:00",
+      "summary": "COMMENTARY: Charting the US battery storage build-out \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 1.553,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "929ca59774a8908c"
+     },
+     {
+      "title": "Florida joins states investigating Meta's Muse AI agent over privacy concerns - CNA",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYk5uazdyU0RxeU5xLUkxVnNOX2toSGRUSVV4MUh1Z2tRYWd1eHdoVTZoVUJQb0R3VFNpd0prcXBsbU0wbG1ldS1XMUt6eWRyVFZ3TFI2SURfUDNNc1VsT2R1RFdENkVUazhudWVLWVczcjljeW5WWUZxY1QzN28teVdPb1A5T3p3b3J3TjB1U2VTZ0JXck92cGRCaENkSDRYckFDcE5mcloyOGYycFNiMEFkVXhrR3VTNDNPQnpBWkw1SHM?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-14 23:07:35+00:00",
+      "summary": "Florida joins states investigating Meta's Muse AI agent over privacy concerns \u00a0\u00a0 CNA",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 1.282,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "cf7a2c5a2c392644"
+     },
+     {
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-15 04:14:31+00:00",
+      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "6h ago"
+      },
+      "score": 1.2594,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "51e4886f189e65b1"
+     },
+     {
+      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "source": "Quanta Magazine",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-14 14:50:19+00:00",
+      "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.1061,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "a97865139701d1ef"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Microsoft restores Azure storage after outage disrupts flights, school software and business apps",
+      "url": "https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-14 05:24:50+00:00",
+      "summary": "A failure in Microsoft\u2019s Azure Storage service disrupted cloud services around the world Sunday, and India\u2019s IndiGo canceled more than 260 flights. Microsoft said Sunday night that it had restored services. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "29h ago"
+      },
+      "score": 2.0975,
+      "why": "",
+      "also_sections": [],
+      "ago": "29h ago",
+      "id": "1ca3988e24fd2f15"
+     },
+     {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-14 17:12:31+00:00",
+      "summary": "543 points \u00b7 261 comments on HN",
+      "duration_min": null,
+      "popularity": 543.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50893169",
+       "ago": "17h ago"
+      },
+      "score": 1.6065,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "7887a50cfe26f2fc"
+     },
+     {
+      "title": "A look inside Mafix, the Seattle startup turning red-hot rocks into a carbon-removing fertilizer",
+      "url": "https://www.geekwire.com/2026/a-look-inside-mafix-the-seattle-startup-turning-red-hot-rocks-into-a-carbon-removing-fertilizer/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-14 14:54:22+00:00",
+      "summary": "Seattle startup Mafix heats rocks until they glow, turning them into a silicon fertilizer meant to toughen crops and pull CO2 from the air. The approach is a faster take on enhanced rock weathering, a carbon removal method drawing big corporate money and scientific scrutiny. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.4872,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "7f97f4e3e420d71b"
+     },
+     {
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-14 15:21:29+00:00",
+      "summary": "298 points \u00b7 122 comments on HN",
+      "duration_min": null,
+      "popularity": 298.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50891222",
+       "ago": "19h ago"
+      },
+      "score": 1.2787,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "8d930c901fd0cd11"
+     },
+     {
+      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-14 19:47:27+00:00",
+      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "15h ago"
+      },
+      "score": 1.1556,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "dfc9151094697d40"
+     },
+     {
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-14 17:00:04+00:00",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "17h ago"
+      },
+      "score": 0.888,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "d6ede1bb534fade7"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Evidence from scaling agents at Anthropic - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-15 07:59:43+00:00",
+      "summary": "Evidence from scaling agents at Anthropic \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 2.8528,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "66e203d6151493b7"
+     },
+     {
+      "title": "[AINews] OpenAI\u2019s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-15 07:03:53+00:00",
+      "summary": "December 14, 2026 \u2014 What changes when you and the model can use the same Mac at the same time?",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 1.5016,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "27223cb455dd0271"
+     },
+     {
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "source": "Interconnects (Nathan Lambert",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-14 13:46:03+00:00",
+      "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "21h ago"
+      },
+      "score": 1.3603,
+      "why": "",
+      "also_sections": [],
+      "ago": "21h ago",
+      "id": "ed86357ab2650bef"
+     },
+     {
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-14 23:01:10+00:00",
+      "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 1.2927,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "08cc21bfd3597e7b"
+     },
+     {
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-14 23:52:55+00:00",
+      "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 0.944,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "5796f869764844d2"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
+      "url": "https://arxiv.org/abs/2612.22680",
+      "source": "arXiv \u2014 Gollakota / lab authors",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-14 16:54:05+00:00",
+      "summary": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direction, distance-based auditory segregation is poorly served by human perception, particularly in noisy, multi-talker scenarios.\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 2.5,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.22680",
+       "arxiv_id": "2612.22680",
+       "authors": "Malek Itani, Tuochao Chen, Arun Raghavan, Riya Yerramilli et al.",
+       "ago": "17h ago"
+      },
+      "score": 5.7806,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "9ca5fcd9237ec85c"
+     },
+     {
+      "title": "SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes",
+      "url": "https://arxiv.org/abs/2612.22501",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-14 15:31:33+00:00",
+      "summary": "Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance,\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.22501",
+       "arxiv_id": "2612.22501",
+       "authors": "Xiang Lin, Chong Feng, Jiu Sha, Ge Shi et al.",
+       "ago": "19h ago"
+      },
+      "score": 3.9498,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "07be8e8a4abeabf1"
+     },
+     {
+      "title": "Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System",
+      "url": "https://arxiv.org/abs/2612.20439",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-13 05:16:38+00:00",
+      "summary": "Every configuration change that reaches a network device in Amazon's fulfillment centers and logistics facilities is released only after review. Network development engineers either review the diff manually, or encode a known-safe pattern once as a rule in CRAFT, a production engine that then auto-reviews every future matching diff. Authoring one\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.20439",
+       "arxiv_id": "2612.20439",
+       "authors": "Yao Zhang, Hugo Tinoco, Said van de Klundert, Nikita Rozanov et al.",
+       "ago": "2d ago"
+      },
+      "score": 3.2351,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "c8fb737bc422533c"
+     },
+     {
+      "title": "Open-Ear Active Noise Cancellation on Wireless Smart Glasses",
+      "url": "https://arxiv.org/abs/2612.22696",
+      "source": "arXiv \u2014 Gollakota / lab authors",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-14 17:03:38+00:00",
+      "summary": "We present the first wireless active noise cancellation (ANC) system for open-ear smart glasses. Our glasses cancel environmental noise at the wearer's ears while keeping the ear canal open, and run entirely on the glasses without any wired connection to external hardware. We evaluate our system live on five people in five different rooms, with\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 2.5,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.22696",
+       "arxiv_id": "2612.22696",
+       "authors": "Vishal Choudhari, Malek Itani, Elliot Metcalf, Irtaza Shahid et al.",
+       "ago": "17h ago"
+      },
+      "score": 2.2255,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "4d5832bf47ab4efc"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+      "url": "https://arxiv.org/abs/2612.22688",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-14 16:59:20+00:00",
+      "summary": "Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading can expand GPU memory capacity using host memory (i.e., hierarchical KV caching), the host-GPU interconnect bandwidth is the bottleneck. To overcome this, existing offloading systems propose to reduce the KV cache\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.22688",
+       "arxiv_id": "2612.22688",
+       "authors": "Yikang Yue, Yuqi Xue, Chen Wang, Alaa Youssef et al.",
+       "ago": "17h ago"
+      },
+      "score": 2.4025,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "334780f6fc59c86b"
+     },
+     {
+      "title": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
+      "url": "https://arxiv.org/abs/2612.22447",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-14 15:13:59+00:00",
+      "summary": "Large language model (LLM) serving moves key-value (KV) caches between GPU and CPU memory to support long contexts and concurrent requests. While one request's cache moves in the background, other requests rely on small CPU--GPU transfers to continue decoding. Confidential computing (CC) protects data during execution and CPU--GPU communication,\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.22447",
+       "arxiv_id": "2612.22447",
+       "authors": "Tsubasa Takahashi, Shumpei Shiina, Haruka Takahashi, Takuya Hayashi",
+       "ago": "19h ago"
+      },
+      "score": 2.3761,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "f99450d954293bb4"
+     },
+     {
+      "title": "How OpenAI Built ChatGPT\u2019s Ad Stack: An Intro to Chat-Based Ad Systems",
+      "url": "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-14 16:30:43+00:00",
+      "summary": "We spoke with Ritendra Datta and Karthik Gopalratnam, Members of Technical Staff at OpenAI, who worked on the system and wrote OpenAI\u2019s engineering post about it.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "18h ago"
+      },
+      "score": 1.4904,
+      "why": "",
+      "also_sections": [],
+      "ago": "18h ago",
+      "id": "1fb868b44ae2c7e7"
+     },
+     {
+      "title": "Building for the next era: Updates to Cloudflare\u2019s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-14 17:16:25+00:00",
+      "summary": "AI-driven attacks now move in minutes. We\u2019ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "17h ago"
+      },
+      "score": 0.8914,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "8392378e243b1f48"
+     },
+     {
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "source": "Meta Engineering",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-14 17:00:41+00:00",
+      "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities \u2014 checking whether implementations meet the privacy requirements they are built against. We\u2019re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase. By bringing the AI-assisted techniques [...]\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "17h ago"
+      },
+      "score": 0.8899,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "05d8df10861dbb50"
+     },
+     {
+      "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "source": "Meta Engineering",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-14 16:59:59+00:00",
+      "summary": "We\u2019re sharing how we applied the methodology we recently used to migrate Meta\u2019s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still. In our previous post, we [...] Read More... The post From Batch to Streaming: Reusing a Migration\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "17h ago"
+      },
+      "score": 0.8899,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "309f5c099e05e36d"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Python 3.15 and the Future of the Language",
+      "url": "https://softwareengineeringdaily.com/podcasts/python-3-15-and-the-future-of-the-language/",
+      "source": "Software Engineering Daily",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-15 10:00:00+00:00",
+      "summary": "Python is the most popular programming language in the world, which means each new release touches millions of developers and codebases. The latest release is version 3.15, and it brings big improvements across usability, performance, and modernization. Headlining the release are lazy imports,\u2026",
+      "duration_min": 52,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "audio": "https://media.transistor.fm/aa7e8945/bff0c668.mp3",
+       "ago": "just now"
+      },
+      "score": 1.1686,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "3b7f8640b24acdf4"
+     },
+     {
+      "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+      "url": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
+      "source": "Huberman Lab",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-14 09:00:00+00:00",
+      "summary": "Dr. Daniel Lieberman, PhD, is a professor of Human Evolutionary Biology at Harvard University and a renowned expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health. He explains how a \u201cmismatch\u201d between our evolved\u2026",
+      "duration_min": 147,
+      "popularity": 0.0,
+      "weight": 0.7,
+      "extra": {
+       "audio": "https://traffic.megaphone.fm/SCIM1139986728.mp3",
+       "ago": "25h ago"
+      },
+      "score": 0.5927,
+      "why": "",
+      "also_sections": [],
+      "ago": "25h ago",
+      "id": "17efbeb4a9775eaa"
+     },
+     {
+      "title": "Trump's G20 At Doral, Congress' Unfinished Business, WH Hearing On Fed Governor Cook",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077990/trumps-g20-at-doral-congress-unfinished-business-wh-hearing-on-fed-governor-cook",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-14 11:19:49+00:00",
+      "summary": "President Trump hosts world leaders at his Florida golf club for the G20 summit this week, where he\u2019s expected to extend a trade truce with China as his administration faces bipartisan criticism over its handling of AI chip exports. Congress has one final legislative week before Democrats take\u2026",
+      "duration_min": 14,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/cb7146f2-dc9a-446a-b5f6-33d466b4e8e8/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=cb7146f2-dc9a-446a-b5f6-33d466b4e8e8&feed=HMwRVgVt&t=podcast&e=nx-s1-6077990&p=510318&d=849&size=13600017",
+       "ago": "23h ago"
+      },
+      "score": 0.4957,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "c639ed66c5aeafa6"
+     },
+     {
+      "title": "377 | Slavoj \u017di\u017eek on Ideology, Fascism, Humanism, and History",
+      "url": "https://preposterousuniverse.com/podcast/2026/12/14/377-slavoj-zizek-on-ideology-fascism-humanism-and-history/",
+      "source": "Sean Carroll's Mindscape",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-14 12:48:00+00:00",
+      "summary": "Sometimes a podcast episode is not easy to summarize. In November I was asked to serve as host of a live discussion in Washington DC with philosopher Slavoj \u017di\u017eek, sponsored by How To Academy . \u017di\u017eek is a renowned scholar and commentator, studying psychoanalysis and phenomenology but also\u2026",
+      "duration_min": 106,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/1d1ac211-8392-45fe-82db-99fa7f77076e/slavoj_zizek.mp3?dest-id=5264190",
+       "ago": "22h ago"
+      },
+      "score": 0.2774,
+      "why": "",
+      "also_sections": [],
+      "ago": "22h ago",
+      "id": "e68a6cc9296b8083"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+      "source": "Fireship",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-14 17:44:23+00:00",
+      "summary": "Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIPMCP for $25 in free credits: https://apify.it/fireship-mcp OpenAI just dropped GPT-6.3 Astra 24 days after its last flop... let's find out if it\u2026",
+      "duration_min": null,
+      "popularity": 1239.131,
+      "weight": 1.2,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/kQf7sUyjQ_o/hqdefault.jpg",
+       "ago": "17h ago"
+      },
+      "score": 2.5553,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "03dd1689ae99713a"
+     },
+     {
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "source": "Two Minute Papers",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-14 08:23:10+00:00",
+      "summary": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts\u2026",
+      "duration_min": null,
+      "popularity": 184.253,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i1.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg",
+       "ago": "26h ago"
+      },
+      "score": 1.7047,
+      "why": "",
+      "also_sections": [],
+      "ago": "26h ago",
+      "id": "e3baea8da4b9b921"
+     },
+     {
+      "title": "Who Should Profit When AI Comes to Town? | Brian Janous | TED",
+      "url": "https://www.youtube.com/watch?v=Gos4iY0LpNo",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-15 04:00:39+00:00",
+      "summary": "AI data centers are popping up across the US \u2014 and the people living next to them are increasingly upset. Brian Janous, whose company finds land for some of the biggest data centers, hears those objections firsthand. He proposes a solution that\u2026",
+      "duration_min": null,
+      "popularity": 22.788,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/Gos4iY0LpNo/hqdefault.jpg",
+       "ago": "6h ago"
+      },
+      "score": 0.9047,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "497d1f15b8d55a61"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-15:wireless-acoustic-sensing-4-new-papers",
+    "label": "Topic episode \u00b7 Wireless & acoustic sensing",
+    "title": "Wireless & acoustic sensing: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "SenZea: Decoding wearable physiological signatures of health deterioration in the elderly",
+      "url": "https://arxiv.org/abs/2612.20929",
+      "kind": "paper"
+     },
+     {
+      "title": "A battery-free gastric-resident robot with on-demand submucosal interfacing",
+      "url": "https://arxiv.org/abs/2612.19706",
+      "kind": "paper"
+     },
+     {
+      "title": "microHAR: Pushing the Limits of Human Activity Recognition with Under 5K Parameters",
+      "url": "https://arxiv.org/abs/2612.19694",
+      "kind": "paper"
+     },
+     {
+      "title": "Beyond Arithmetic Averaging: Comparator-Aware Evaluation of Adaptive Routing for Wearable Heart-Rate Estimation",
+      "url": "https://arxiv.org/abs/2612.18566",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-15:on-device-efficient-ml-4-new-papers",
+    "label": "Topic episode \u00b7 On-device & efficient ML",
+    "title": "On-device & efficient ML: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+      "url": "https://arxiv.org/abs/2612.19471",
+      "kind": "paper"
+     },
+     {
+      "title": "Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference",
+      "url": "https://arxiv.org/abs/2612.21969",
+      "kind": "paper"
+     },
+     {
+      "title": "Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization",
+      "url": "https://arxiv.org/abs/2612.21533",
+      "kind": "paper"
+     },
+     {
+      "title": "Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models",
+      "url": "https://arxiv.org/abs/2612.21229",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 32,
+  "read_min": 75,
+  "listen_min": 364,
+  "generated": "2:49 AM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "Wireless & acoustic sensing",
+   "title": "Wireless & acoustic sensing: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.20929",
+     "item_ids": [
+      "1f8c6a4347d15bc8"
+     ],
+     "title": "SenZea: Decoding wearable physiological signatures of health deterioration in the elderly",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.20929",
+     "page": "https://arxiv.org/abs/2612.20929",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 2.7007,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.19706",
+     "item_ids": [
+      "54d178d0b8ba604e"
+     ],
+     "title": "A battery-free gastric-resident robot with on-demand submucosal interfacing",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.19706",
+     "page": "https://arxiv.org/abs/2612.19706",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 2.6806,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.19694",
+     "item_ids": [
+      "480cf380347a84d6"
+     ],
+     "title": "microHAR: Pushing the Limits of Human Activity Recognition with Under 5K Parameters",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.19694",
+     "page": "https://arxiv.org/abs/2612.19694",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 1,
+     "score": 2.4703,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.18566",
+     "item_ids": [
+      "3e8ba605d96cbff1"
+     ],
+     "title": "Beyond Arithmetic Averaging: Comparator-Aware Evaluation of Adaptive Routing for Wearable Heart-Rate Estimation",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.18566",
+     "page": "https://arxiv.org/abs/2612.18566",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 2.4302,
+     "added": "2026-12-13"
+    }
+   ],
+   "date": "2026-12-15",
+   "key": "ep:2026-12-15:wireless-acoustic-sensing-4-new-papers",
+   "item_ids": [
+    "1f8c6a4347d15bc8",
+    "54d178d0b8ba604e",
+    "480cf380347a84d6",
+    "3e8ba605d96cbff1"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "On-device & efficient ML",
+   "title": "On-device & efficient ML: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.19471",
+     "item_ids": [
+      "f593b22daaf8c537"
+     ],
+     "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.19471",
+     "page": "https://arxiv.org/abs/2612.19471",
+     "topic": "On-device & efficient ML",
+     "hits": 2,
+     "score": 2.9837,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.21969",
+     "item_ids": [
+      "02866d395a08f506"
+     ],
+     "title": "Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.21969",
+     "page": "https://arxiv.org/abs/2612.21969",
+     "topic": "On-device & efficient ML",
+     "hits": 2,
+     "score": 2.5706,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.21533",
+     "item_ids": [
+      "4b105e844fff50ef"
+     ],
+     "title": "Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.21533",
+     "page": "https://arxiv.org/abs/2612.21533",
+     "topic": "On-device & efficient ML",
+     "hits": 2,
+     "score": 2.4915,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.21229",
+     "item_ids": [
+      "5a3c2bffa7691c1f"
+     ],
+     "title": "Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.21229",
+     "page": "https://arxiv.org/abs/2612.21229",
+     "topic": "On-device & efficient ML",
+     "hits": 4,
+     "score": 2.3936,
+     "added": "2026-12-15"
+    }
+   ],
+   "date": "2026-12-15",
+   "key": "ep:2026-12-15:on-device-efficient-ml-4-new-papers",
+   "item_ids": [
+    "f593b22daaf8c537",
+    "02866d395a08f506",
+    "4b105e844fff50ef",
+    "5a3c2bffa7691c1f"
+   ]
+  }
+ ]
+}
