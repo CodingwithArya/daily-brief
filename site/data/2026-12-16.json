@@ -1,0 +1,877 @@
+{
+ "ctx": {
+  "date_long": "Wednesday, December 16, 2026",
+  "weekday": "Wednesday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-16 19:26:16+00:00",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 1.8402,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "b7b0c6e567efb40c"
+     },
+     {
+      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-16 19:52:28+00:00",
+      "summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.6959,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "0114b171d281b5c0"
+     },
+     {
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-16 13:00:03+00:00",
+      "summary": "A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "8h ago"
+      },
+      "score": 1.6939,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "bbff8a6896d5c7da"
+     },
+     {
+      "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-16 19:43:25+00:00",
+      "summary": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 1.3128,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "1dae5ebc0dbf98c3"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Research from UW Nobel laureate David Baker among publications flagged by AI for errors",
+      "url": "https://www.geekwire.com/2026/research-from-uw-nobel-laureate-david-baker-among-publications-flagged-by-ai-for-errors/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-16 16:26:57+00:00",
+      "summary": "A startup scanned more than a million papers for numbers that look like they came from a random number generator instead of real measurements, and it flagged 500 - including two figures in a Nature paper from Nobel laureate David Baker's lab. Baker says his lab is investigating how the numbers were introduced and has published a corrected version of one figure. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.664,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "2dcea3452db61f0b"
+     },
+     {
+      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-16 15:19:06+00:00",
+      "summary": "338 points \u00b7 95 comments on HN",
+      "duration_min": null,
+      "popularity": 338.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50920909",
+       "ago": "6h ago"
+      },
+      "score": 1.5976,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "07fc61cf5d9f9304"
+     },
+     {
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-16 18:58:40+00:00",
+      "summary": "1367 points \u00b7 307 comments on HN",
+      "duration_min": null,
+      "popularity": 1367.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50924202",
+       "ago": "2h ago"
+      },
+      "score": 1.4708,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "bb39e611ba3a8401"
+     },
+     {
+      "title": "Brinc plans to add robotic battery swapping to its 911 drone stations",
+      "url": "https://www.geekwire.com/2026/brinc-plans-to-add-robotic-battery-swapping-to-its-911-drone-stations/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-16 14:45:21+00:00",
+      "summary": "Brinc's Responder drones, which police and fire departments send to 911 calls, will get a fresh battery in less than 90 seconds instead of recharging after each flight. Current customers get the upgrade at no extra cost starting in 2027. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "6h ago"
+      },
+      "score": 1.1318,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "1ef6e816917091f7"
+     },
+     {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-16 16:33:19+00:00",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.1241,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "b58f395e0bf10354"
+     },
+     {
+      "title": "Alexa is coming to the Amazon Photos app",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-16 20:06:29+00:00",
+      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 0.7973,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "5341db90a6b10234"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Advancing the Model Hardware Standard with Arm - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-16 15:58:11+00:00",
+      "summary": "Advancing the Model Hardware Standard with Arm \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.8082,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "5058acbe39c23a82"
+     },
+     {
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-16 05:41:34+00:00",
+      "summary": "Policy principles for embedding independent evaluators in frontier AI companies \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 1.3854,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "3111c88ab2933257"
+     },
+     {
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-15 22:50:58+00:00",
+      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "22h ago"
+      },
+      "score": 1.3033,
+      "why": "",
+      "also_sections": [],
+      "ago": "22h ago",
+      "id": "d86a8d41c41d1a2d"
+     },
+     {
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "source": "Interconnects (Nathan Lambert",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-15 12:02:51+00:00",
+      "summary": "+ a constant acceleration in local model adoption across 2026.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "33h ago"
+      },
+      "score": 1.0499,
+      "why": "",
+      "also_sections": [],
+      "ago": "33h ago",
+      "id": "480a0368e37e074d"
+     },
+     {
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-15 22:27:05+00:00",
+      "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "23h ago"
+      },
+      "score": 1.0063,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "fba660963eb558b6"
+     },
+     {
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-16 05:10:37+00:00",
+      "summary": "December 15, 2026 \u2014 Four documents in 20 minutes. What happens if you leave a few pieces out?",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 0.9867,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "532c9cd437113018"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move",
+      "url": "https://arxiv.org/abs/2612.19604",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-12 03:33:06+00:00",
+      "summary": "A listener's head rotation or translation changes the perceived direction or distance of a sound source even when the source itself stays fixed. Both listener motion and source motion therefore change what is heard. Existing spatial audio benchmarks primarily assess source localization and tracking, with limited coverage of the acoustic\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.19604",
+       "arxiv_id": "2612.19604",
+       "authors": "Zhengding Luo, Haowen Li, Haozhe Ma, Yanghao Zhou et al.",
+       "ago": "4d ago"
+      },
+      "score": 2.6297,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "81cb72167bc29a1e"
+     },
+     {
+      "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+      "url": "https://arxiv.org/abs/2612.19471",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-11 23:03:09+00:00",
+      "summary": "Roadside and edge GPUs can serve large language model (LLM) queries for vehicles and IoT devices, with a cloud GPU for overflow. A digital twin of the edge can decide which requests the edge admits. An admitted request holds the edge GPU for its whole decode, so when another job slows the GPU, rebuilding the twin repairs only later decisions. The\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.19471",
+       "arxiv_id": "2612.19471",
+       "authors": "Tharun Kumar Korine Palli, Shilpa Golla",
+       "ago": "4d ago"
+      },
+      "score": 2.5862,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "f593b22daaf8c537"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+      "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-16 16:30:39+00:00",
+      "summary": "In this article, we\u2019ll look at how Uber improved AI agent skills.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 3.0125,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "74f8784d8a691730"
+     },
+     {
+      "title": "Building AI agents with Angie Jones",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "source": "The Pragmatic Engineer",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-16 17:06:32+00:00",
+      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 2.4429,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "536cad4750415f17"
+     },
+     {
+      "title": "RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer",
+      "url": "https://arxiv.org/abs/2612.24571",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-15 14:36:41+00:00",
+      "summary": "RH-H3 Infinite sustains end-to-end 1:1 audiovisual generation with the 33B MiniMax-H3 diffusion transformer on eight RTX 5090 GPUs across two PCIe switches without NVLink. Two runs each produced 600.167 s of stereo audio and 768 x 1,344 video at 24 fps. From the first request after warm-up to local publication, they took 596.061 and 596.697 s\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.24571",
+       "arxiv_id": "2612.24571",
+       "authors": "Haonan Li, Linxin Guo, Hongyuan Liang, Haojie Ren et al.",
+       "ago": "31h ago"
+      },
+      "score": 1.9188,
+      "why": "",
+      "also_sections": [],
+      "ago": "31h ago",
+      "id": "aef25d1b331fee07"
+     },
+     {
+      "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+      "url": "https://arxiv.org/abs/2612.24307",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-14 08:43:50+00:00",
+      "summary": "Studying, developing, and deploying large language models (LLMs) requires analyzing their behavior and internal representations. As LLMs are deployed widely, even rare model failure modes can have outsized impact, and researchers need scalable systems for LLM safety and alignment research. We present SIEVE (Scalable Interpretability \\& EValuation\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.24307",
+       "arxiv_id": "2612.24307",
+       "authors": "Jonathan F. Jao, Victoria R. Li, Yuxin Xie, Edward Sun et al.",
+       "ago": "2d ago"
+      },
+      "score": 1.8746,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "df22b0bd5ccb9550"
+     },
+     {
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-16 14:00:00+00:00",
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 1.5195,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "727ba521d56f1110"
+     },
+     {
+      "title": "One dev, a new language, three months: the story of Exact",
+      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+      "source": "The Pragmatic Engineer",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-15 17:37:25+00:00",
+      "summary": "The creator of Expo built a new \u201cAI-native\u201d language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "28h ago"
+      },
+      "score": 1.169,
+      "why": "",
+      "also_sections": [],
+      "ago": "28h ago",
+      "id": "2ec4fe86c1d0b755"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Alex Pretti Murder Charges, G20 Summit Wraps, Ukraine And Russia Swap Prisoners",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080846/alex-pretti-murder-charges-g20-summit-wraps-ukraine-and-russia-swap-prisoners",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-16 11:07:16+00:00",
+      "summary": "Minnesota prosecutors have filed murder charges against a Border Patrol agent in the killing of Alex Pretti, setting up a potential legal battle with the federal government. The G20 summit in Miami ended without major breakthroughs as President Trump and Chinese President Xi Jinping discussed\u2026",
+      "duration_min": 13,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5e5f4144-9e1c-47d9-a99e-d56ee28e7d40/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5e5f4144-9e1c-47d9-a99e-d56ee28e7d40&feed=HMwRVgVt&t=podcast&e=nx-s1-6080846&p=510318&d=758&size=12137160",
+       "ago": "10h ago"
+      },
+      "score": 0.9227,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "18200dbc1dca5897"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "DeepSeek\u2019s New AI: This Is Where It Gets Insane",
+      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "source": "Two Minute Papers",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-16 10:26:22+00:00",
+      "summary": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers \ud83d\udcdd DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664\u2026",
+      "duration_min": null,
+      "popularity": 178.691,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
+       "ago": "11h ago"
+      },
+      "score": 1.835,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "bf03de5b21e6f29a"
+     },
+     {
+      "title": "Did the US just spend 4 years forcing China to build its own Nvidia?",
+      "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+      "source": "Fireship",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-16 21:15:00+00:00",
+      "summary": "Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. Try it free: https://www.switchagents.ai/rooms DeepSeek just quietly shipped V4.1 Flash, the first model it admits\u2026",
+      "duration_min": null,
+      "popularity": 16.24,
+      "weight": 1.2,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/gDui2Yjezmo/hqdefault.jpg",
+       "ago": "just now"
+      },
+      "score": 1.7812,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "2a274d15ff6dd291"
+     },
+     {
+      "title": "The Most Terrifying Virus on Earth",
+      "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+      "source": "Kurzgesagt",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-15 15:00:07+00:00",
+      "summary": "Sources & further reading: https://sites.google.com/view/sources-hiv/ This video was made possible through a grant by Gates Ventures. Thanks to John Green for voicing this video: https://www.youtube.com/@vlogbrothers Mupedzanyika is also known as\u2026",
+      "duration_min": null,
+      "popularity": 5333.78,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i1.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
+       "ago": "30h ago"
+      },
+      "score": 1.4219,
+      "why": "",
+      "also_sections": [],
+      "ago": "30h ago",
+      "id": "0f01a37d67bcf27f"
+     },
+     {
+      "title": "Who is in the Bureaucracy?: Crash Course US Government #11",
+      "url": "https://www.youtube.com/watch?v=gClQ3ZAiPQY",
+      "source": "CrashCourse",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-15 17:00:11+00:00",
+      "summary": "The bureaucracy gets a bad rap\u2014but what actually is it? In this episode of Crash Course: Big Questions on U.S. Government, we\u2019ll take a tour through one of the most misunderstood parts of our government, and discover why its slow-moving,\u2026",
+      "duration_min": null,
+      "popularity": 57.438,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/gClQ3ZAiPQY/hqdefault.jpg",
+       "ago": "28h ago"
+      },
+      "score": 1.0991,
+      "why": "",
+      "also_sections": [],
+      "ago": "28h ago",
+      "id": "9b31be265465a3c6"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-16:hearables-on-device-audio-ai-4-new-papers",
+    "label": "Topic episode \u00b7 Hearables & on-device audio AI",
+    "title": "Hearables & on-device audio AI: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
+      "url": "https://arxiv.org/abs/2612.22680",
+      "kind": "paper"
+     },
+     {
+      "title": "SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes",
+      "url": "https://arxiv.org/abs/2612.22501",
+      "kind": "paper"
+     },
+     {
+      "title": "MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move",
+      "url": "https://arxiv.org/abs/2612.19604",
+      "kind": "paper"
+     },
+     {
+      "title": "Open-Ear Active Noise Cancellation on Wireless Smart Glasses",
+      "url": "https://arxiv.org/abs/2612.22696",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-16:llm-serving-ml-infrastructure-4-new-papers",
+    "label": "Topic episode \u00b7 LLM serving & ML infrastructure",
+    "title": "LLM serving & ML infrastructure: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+      "url": "https://arxiv.org/abs/2612.22688",
+      "kind": "paper"
+     },
+     {
+      "title": "vkdispatch: Cross-Platform GPU Code Generation and Fused FFTs in Python",
+      "url": "https://arxiv.org/abs/2612.21127",
+      "kind": "paper"
+     },
+     {
+      "title": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
+      "url": "https://arxiv.org/abs/2612.22447",
+      "kind": "paper"
+     },
+     {
+      "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
+      "url": "https://arxiv.org/abs/2612.24831",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 29,
+  "read_min": 72,
+  "listen_min": 73,
+  "generated": "1:44 PM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "Hearables & on-device audio AI",
+   "title": "Hearables & on-device audio AI: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.22680",
+     "item_ids": [
+      "9ca5fcd9237ec85c"
+     ],
+     "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.22680",
+     "page": "https://arxiv.org/abs/2612.22680",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 5.7806,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.22501",
+     "item_ids": [
+      "07be8e8a4abeabf1"
+     ],
+     "title": "SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.22501",
+     "page": "https://arxiv.org/abs/2612.22501",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 3,
+     "score": 3.9498,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.19604",
+     "item_ids": [
+      "81cb72167bc29a1e"
+     ],
+     "title": "MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.19604",
+     "page": "https://arxiv.org/abs/2612.19604",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 3.0463,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.22696",
+     "item_ids": [
+      "4d5832bf47ab4efc"
+     ],
+     "title": "Open-Ear Active Noise Cancellation on Wireless Smart Glasses",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 Gollakota / lab authors",
+     "url": "https://arxiv.org/pdf/2612.22696",
+     "page": "https://arxiv.org/abs/2612.22696",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 2.2255,
+     "added": "2026-12-15"
+    }
+   ],
+   "date": "2026-12-16",
+   "key": "ep:2026-12-16:hearables-on-device-audio-ai-4-new-papers",
+   "item_ids": [
+    "9ca5fcd9237ec85c",
+    "07be8e8a4abeabf1",
+    "81cb72167bc29a1e",
+    "4d5832bf47ab4efc"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "LLM serving & ML infrastructure",
+   "title": "LLM serving & ML infrastructure: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.22688",
+     "item_ids": [
+      "334780f6fc59c86b"
+     ],
+     "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.22688",
+     "page": "https://arxiv.org/abs/2612.22688",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 6,
+     "score": 2.6694,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.21127",
+     "item_ids": [
+      "263ae6ff9cb1e45e"
+     ],
+     "title": "vkdispatch: Cross-Platform GPU Code Generation and Fused FFTs in Python",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.21127",
+     "page": "https://arxiv.org/abs/2612.21127",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 2,
+     "score": 2.5118,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.22447",
+     "item_ids": [
+      "f99450d954293bb4"
+     ],
+     "title": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.22447",
+     "page": "https://arxiv.org/abs/2612.22447",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 4,
+     "score": 2.3761,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.24831",
+     "item_ids": [
+      "c75c761267bf861a"
+     ],
+     "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.24831",
+     "page": "https://arxiv.org/abs/2612.24831",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 2,
+     "score": 2.3712,
+     "added": "2026-12-15"
+    }
+   ],
+   "date": "2026-12-16",
+   "key": "ep:2026-12-16:llm-serving-ml-infrastructure-4-new-papers",
+   "item_ids": [
+    "334780f6fc59c86b",
+    "263ae6ff9cb1e45e",
+    "f99450d954293bb4",
+    "c75c761267bf861a"
+   ]
+  }
+ ]
+}
