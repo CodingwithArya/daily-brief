@@ -1,0 +1,847 @@
+{
+ "ctx": {
+  "date_long": "Thursday, December 17, 2026",
+  "weekday": "Thursday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "Music labels seek to overturn OpenAI's landmark court win in India - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-17 11:47:50+00:00",
+      "summary": "Music labels seek to overturn OpenAI's landmark court win in India \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "6h ago"
+      },
+      "score": 1.1428,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "681746cdb67dcf34"
+     },
+     {
+      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-17 10:00:00+00:00",
+      "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "8h ago"
+      },
+      "score": 1.0867,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "6b6c5f88db60b00f"
+     },
+     {
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-17 17:46:04+00:00",
+      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0764,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "b96fbd80a59faf1d"
+     },
+     {
+      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says By Reuters - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVVYcWJ5dC1OdHpBZmp5Y3VZYkk3eV9mYVA4WG42OGk2d29QTVc5dV9VZUE1OV9qUTN1aVktXzR0UkZUTGNhS2lmN3AtTjdyaUY3VlJlYkR2Rzd0QmFsSmFFU2taVzNpbXRGTUZkSnJWa0hmRTZleExMN0hKcjJ0UXJSMDBNQW5mZjdMNGhoQmpZVVNBRlNMc3lGNUVpYVFHYTJ5MDRZdnJrMHFwdjJic1ZsNGtCLVJoemZVcXk4YkVjeGQxN3BqV1dRZEY0MDJ2WHpGbWZGdDFWOUlo?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-16 21:55:34+00:00",
+      "summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says By Reuters \u00a0\u00a0 Investing.com",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "20h ago"
+      },
+      "score": 1.0495,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "44526e44eb8b992c"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Microsoft says its own security scan set off Sunday\u2019s Azure storage outage",
+      "url": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-17 02:25:40+00:00",
+      "summary": "Microsoft\u2019s preliminary review traces Sunday\u2019s Azure outage to a dormant bug in software that manages its storage servers. An internal security scan set it off. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 2.6959,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "4a79954805fc59df"
+     },
+     {
+      "title": "Andy Jassy says Amazon will likely move delivery operations out of NYC if bill passes",
+      "url": "https://www.geekwire.com/2026/andy-jassy-says-amazon-will-likely-move-delivery-operations-out-of-nyc-if-bill-passes/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-17 16:53:55+00:00",
+      "summary": "The Amazon CEO says a New York City bill aimed at its subcontracted delivery network would be \"untenable\" to operate under. The City Council votes Thursday. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.8655,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "b05994102512718b"
+     },
+     {
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-17 09:18:12+00:00",
+      "summary": "569 points \u00b7 280 comments on HN",
+      "duration_min": null,
+      "popularity": 569.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50933107",
+       "ago": "9h ago"
+      },
+      "score": 1.8331,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "5305cc29dec7770c"
+     },
+     {
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-17 15:01:06+00:00",
+      "summary": "489 points \u00b7 257 comments on HN",
+      "duration_min": null,
+      "popularity": 489.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50936753",
+       "ago": "3h ago"
+      },
+      "score": 1.7081,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "883d468a91081744"
+     },
+     {
+      "title": "Hands-on with Microsoft\u2019s faster, lighter, Rust-based Xbox PC app",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-17 14:10:45+00:00",
+      "summary": "Microsoft\u2019s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 1.2604,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "6f7f24996da01336"
+     },
+     {
+      "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-17 13:30:00+00:00",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 0.9264,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "beea060f09140f09"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Introducing Claude Conjectures - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-17 17:02:10+00:00",
+      "summary": "Introducing Claude Conjectures \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 2.0648,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "aa5f6576c47264cb"
+     },
+     {
+      "title": "The State of Agent Engineering \u2014 Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://latent.space/p/langchain-agents/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-17 14:07:52+00:00",
+      "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That\u2019s Harrison Chase\u2019s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 1.9235,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "e5a779891157d71a"
+     },
+     {
+      "title": "\ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "url": "https://latent.space/p/dyno/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-17 02:22:56+00:00",
+      "summary": "What\u2019s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they\u2019ve spent years on a decept...",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 1.7818,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "eb17e396c005eb5b"
+     },
+     {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-16 23:54:15+00:00",
+      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments ,\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "18h ago"
+      },
+      "score": 1.421,
+      "why": "",
+      "also_sections": [],
+      "ago": "18h ago",
+      "id": "fed92c12d487b7ce"
+     },
+     {
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-16 22:17:40+00:00",
+      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "20h ago"
+      },
+      "score": 1.069,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "845cebba0bd75abb"
+     },
+     {
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "source": "Google Research blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-16 21:50:44+00:00",
+      "summary": "Earth AI",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "20h ago"
+      },
+      "score": 0.5821,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "fa3cb8f4cc193f30"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Impact of Joint Reciprocity Calibration Errors on Backscatter Communication in Distributed MIMO",
+      "url": "https://arxiv.org/abs/2612.26267",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-16 10:00:59+00:00",
+      "summary": "This paper investigates how joint reciprocity calibration errors degrade coherent beamforming gain and direct-link interference suppression in a distributed antenna system serving a passive backscatter device. A signal model incorporating phase calibration uncertainty is developed, assuming that the reciprocity calibration takes place by\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.26267",
+       "arxiv_id": "2612.26267",
+       "authors": "Ahmet Kaplan, Diana P. M. Osorio, Erik G. Larsson",
+       "ago": "32h ago"
+      },
+      "score": 3.385,
+      "why": "",
+      "also_sections": [],
+      "ago": "32h ago",
+      "id": "29d84aa290cac271"
+     },
+     {
+      "title": "Adaptive Whitening for Online Independent Vector Analysis in Blind Speech Separation Scenarios",
+      "url": "https://arxiv.org/abs/2612.26447",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-16 12:11:57+00:00",
+      "summary": "This paper addresses online blind speech separation. It proposes an efficient combining of adaptive whitening with nonholonomic natural-gradient independent vector analysis (NG-IVA). Recursive mean and covariance estimates are used to extract and whiten the dominant L-dimensional source subspace before applying the square NG-IVA update. The\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.26447",
+       "arxiv_id": "2612.26447",
+       "authors": "Idriss Merah, Ahmed-Zakaria Ghecham",
+       "ago": "30h ago"
+      },
+      "score": 2.9017,
+      "why": "",
+      "also_sections": [],
+      "ago": "30h ago",
+      "id": "67474a4733297a93"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+      "source": "The Pragmatic Engineer",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-17 18:23:06+00:00",
+      "summary": "Inside Microsoft\u2019s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp\u2019s biggest-ever outage & security incident, and more",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 3.3587,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "e5556e6553d52953"
+     },
+     {
+      "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+      "url": "https://arxiv.org/abs/2612.26616",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-16 14:04:34+00:00",
+      "summary": "Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by up to 2.26x at 128K by partitioning O(S^2) Indexer queries across ranks, but native CP replicates persistent KV caches across all N_cp ranks, creating cascading three-tier redundancy across GPU HBM (L1), Host HiCache (L2), and Prefill-to-Decode (P->D) transfer. Prior\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.26616",
+       "arxiv_id": "2612.26616",
+       "authors": "Hao Yin, Yichen Wang, Fangyong Jin, Hanrui Zhang et al.",
+       "ago": "28h ago"
+      },
+      "score": 1.6508,
+      "why": "",
+      "also_sections": [],
+      "ago": "28h ago",
+      "id": "869f8a1965f3bea1"
+     },
+     {
+      "title": "SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs",
+      "url": "https://arxiv.org/abs/2612.19820",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-12 10:11:03+00:00",
+      "summary": "Agentic workflows run as DAGs of dependent LLM calls, increasingly on a single on-device GPU where only a handful of calls are active at once and speculative decoding turns idle compute into lower latency. Existing systems size its key knob, the per-step verification budget, locally -- per call or per batch -- for token throughput or per-request\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.19820",
+       "arxiv_id": "2612.19820",
+       "authors": "Tianao Li, Yizhou Luo, Yanbo Wang, Yuxuan Wang et al.",
+       "ago": "5d ago"
+      },
+      "score": 1.4064,
+      "why": "",
+      "also_sections": [],
+      "ago": "5d ago",
+      "id": "1b1c49678c525aeb"
+     },
+     {
+      "title": "FanOut and FanIn: Two Shapes of Distribution",
+      "url": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-17 16:30:41+00:00",
+      "summary": "In this article, we\u2019re going to look at these patterns in more detail.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.1845,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "fa7ca76813d9ca30"
+     },
+     {
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "source": "Meta Engineering",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-17 00:30:37+00:00",
+      "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we\u2019ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low. This blog post [...] Read More... The post A Framework\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "17h ago"
+      },
+      "score": 0.8893,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "5a24afdabc98c83a"
+     },
+     {
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-16 14:01:07+00:00",
+      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "28h ago"
+      },
+      "score": 0.8334,
+      "why": "",
+      "also_sections": [],
+      "ago": "28h ago",
+      "id": "b051117816f00f27"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Inside Meta\u2019s Open-Source Build System",
+      "url": "https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/",
+      "source": "Software Engineering Daily",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-17 10:00:00+00:00",
+      "summary": "Modern software rarely uses a single programming language. A real project might stitch together Rust, C++, Python, and more, and each language arrives with its own build tool that knows nothing about the others. Once a codebase grows large enough, getting all of those pieces to compile together\u2026",
+      "duration_min": 53,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "audio": "https://media.transistor.fm/28d7c44b/7a20e98e.mp3",
+       "ago": "8h ago"
+      },
+      "score": 1.1178,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "2531719b3ebd550a"
+     },
+     {
+      "title": "Lutnick Testifies On Capitol Hill, Trump Vetoes Epstein Bill, SCOTUS E. Jean Carroll",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6082276/lutnick-testifies-on-capitol-hill-trump-vetoes-epstein-bill-scotus-e-jean-carroll",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-17 10:57:21+00:00",
+      "summary": "Commerce Secretary Howard Lutnick faces bipartisan scrutiny on Capitol Hill today over his department\u2019s handling of AI chip export restrictions and China\u2019s access to advanced American technology. President Trump vetoed a bill aimed at forcing the release of more Jeffrey Epstein files, setting up a\u2026",
+      "duration_min": 13,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/dde2a839-7b61-4a59-b947-b8b05ccc7d2c/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=dde2a839-7b61-4a59-b947-b8b05ccc7d2c&feed=HMwRVgVt&t=podcast&e=nx-s1-6082276&p=510318&d=764&size=12233709",
+       "ago": "7h ago"
+      },
+      "score": 0.7174,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "03ea2ad2f19f3847"
+     },
+     {
+      "title": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
+      "url": "https://www.hubermanlab.com/episode/essentials-how-your-brains-reward-circuits-shape-behavior-and-addiction-robert-malenka",
+      "source": "Huberman Lab",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-17 09:00:00+00:00",
+      "summary": "In this episode of Huberman Lab Essentials, my guest is Dr. Robert Malenka, MD, PhD, a Professor of Psychiatry and Behavioral Sciences at Stanford School of Medicine, and an expert in neuroplasticity and reward circuitry. We discuss how dopamine and serotonin influence motivation and behavior, how\u2026",
+      "duration_min": 37,
+      "popularity": 0.0,
+      "weight": 0.7,
+      "extra": {
+       "audio": "https://traffic.megaphone.fm/SCIM7141271032.mp3",
+       "ago": "9h ago"
+      },
+      "score": 0.6574,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "049b9e5aa6da1306"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "This solution defies* expectations",
+      "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+      "source": "3Blue1Brown",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-16 22:51:55+00:00",
+      "summary": "Did I say defies? I meant \"makes clever use of\". Virtual career fair: https://3b1b.com/talent Patreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888 An equally valuable form of support is to simply share\u2026",
+      "duration_min": null,
+      "popularity": 602.195,
+      "weight": 1.5,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
+       "ago": "19h ago"
+      },
+      "score": 1.9201,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "43f446d49ec3779b"
+     },
+     {
+      "title": "The Clean Energy Juggernaut You Didn\u2019t Know About | Barry Smitherman | TED",
+      "url": "https://www.youtube.com/watch?v=4uED8_Grp3I",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-16 16:00:09+00:00",
+      "summary": "Texas pumps more oil and gas than any other state in America \u2014 yet on many days, more than half of its electricity comes from zero-carbon sources. Texas energy regulator Barry Smitherman explores how the Lone Star State became a surprising leader\u2026",
+      "duration_min": null,
+      "popularity": 95.076,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i1.ytimg.com/vi/4uED8_Grp3I/hqdefault.jpg",
+       "ago": "26h ago"
+      },
+      "score": 0.914,
+      "why": "",
+      "also_sections": [],
+      "ago": "26h ago",
+      "id": "a09b322ced234e93"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-17:practical-lessons-from-predicting-clicks-on-ads-at",
+    "label": "Classic paper 14/15 \u00b7 Recommendation & production ML",
+    "title": "Practical Lessons from Predicting Clicks on Ads at Facebook \u2014 then & now",
+    "url": null,
+    "sources": [
+     {
+      "title": "Practical Lessons from Predicting Clicks on Ads at Facebook",
+      "url": "https://quinonero.net/Publications/predicting-clicks-facebook.pdf",
+      "kind": "paper"
+     },
+     {
+      "title": "SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty",
+      "url": "https://arxiv.org/abs/2612.20394",
+      "kind": "paper"
+     },
+     {
+      "title": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval",
+      "url": "https://arxiv.org/abs/2612.23488",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-17:ai-agents-tool-use-3-new-papers-1-more",
+    "label": "Topic episode \u00b7 AI agents & tool use",
+    "title": "AI agents & tool use: 3 new papers + 1 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System",
+      "url": "https://arxiv.org/abs/2612.20439",
+      "kind": "paper"
+     },
+     {
+      "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+      "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+      "kind": "article"
+     },
+     {
+      "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+      "url": "https://arxiv.org/abs/2612.22802",
+      "kind": "paper"
+     },
+     {
+      "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+      "url": "https://arxiv.org/abs/2612.25038",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 29,
+  "read_min": 72,
+  "listen_min": 133,
+  "generated": "10:26 AM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "classic",
+   "topic": "Recommendation & production ML",
+   "title": "Practical Lessons from Predicting Clicks on Ads at Facebook \u2014 then & now",
+   "sources": [
+    {
+     "id": "classic:https://quinonero.net/Publications/predicting-clicks-facebook.pdf",
+     "title": "Practical Lessons from Predicting Clicks on Ads at Facebook",
+     "kind": "paper",
+     "url": "https://quinonero.net/Publications/predicting-clicks-facebook.pdf",
+     "page": "https://quinonero.net/Publications/predicting-clicks-facebook.pdf",
+     "source": "Classic \u00b7 Production ML"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 1,
+     "id": "arxiv:2612.20394",
+     "item_ids": [
+      "5d3e5ebf29ed8b2f"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.20394",
+     "score": 1.8618,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty",
+     "topic": "Recommendation & production ML",
+     "url": "https://arxiv.org/pdf/2612.20394"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 5,
+     "id": "arxiv:2612.23488",
+     "item_ids": [
+      "51b3baa196bdb7fa"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.23488",
+     "score": 1.4845,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval",
+     "topic": "Recommendation & production ML",
+     "url": "https://arxiv.org/pdf/2612.23488"
+    }
+   ],
+   "date": "2026-12-17",
+   "key": "ep:2026-12-17:practical-lessons-from-predicting-clicks-on-ads-at",
+   "item_ids": [
+    "classic:https://quinonero.net/Publications/predicting-clicks-facebook.pdf",
+    "5d3e5ebf29ed8b2f",
+    "51b3baa196bdb7fa"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "AI agents & tool use",
+   "title": "AI agents & tool use: 3 new papers + 1 more",
+   "sources": [
+    {
+     "id": "arxiv:2612.20439",
+     "item_ids": [
+      "c8fb737bc422533c"
+     ],
+     "title": "Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.20439",
+     "page": "https://arxiv.org/abs/2612.20439",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 3.2351,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "74f8784d8a691730",
+     "item_ids": [
+      "74f8784d8a691730"
+     ],
+     "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+     "kind": "article",
+     "section": "swe",
+     "source": "ByteByteGo newsletter",
+     "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+     "page": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+     "topic": "AI agents & tool use",
+     "hits": 3,
+     "score": 3.0125,
+     "added": "2026-12-16"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 2,
+     "id": "arxiv:2612.22802",
+     "item_ids": [
+      "beba240e7a7331e1"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.22802",
+     "score": 2.6853,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+     "topic": "AI agents & tool use",
+     "url": "https://arxiv.org/pdf/2612.22802"
+    },
+    {
+     "id": "arxiv:2612.25038",
+     "item_ids": [
+      "07110195de706b9c"
+     ],
+     "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.25038",
+     "page": "https://arxiv.org/abs/2612.25038",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 2.6564,
+     "added": "2026-12-15"
+    }
+   ],
+   "date": "2026-12-17",
+   "key": "ep:2026-12-17:ai-agents-tool-use-3-new-papers-1-more",
+   "item_ids": [
+    "c8fb737bc422533c",
+    "74f8784d8a691730",
+    "beba240e7a7331e1",
+    "07110195de706b9c"
+   ]
+  }
+ ]
+}
