@@ -1,0 +1,868 @@
+{
+ "ctx": {
+  "date_long": "Friday, December 18, 2026",
+  "weekday": "Friday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "Amazon Pay's India CEO resigns - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MSTdSSWVqZWpSRzhHYU9fTnB6dkFoa3dHTGVsV3ZsRE5zNFJyUTlJNnlpTUhxa1M5Y005R0hjeVBzanl3b1VEVGUybm5RaktUWXBDVFpKX0tibHlYMk5LODJKNFZYRFByQ1NGMk5hb3RNZnJraU51SVMwazZENUU?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-18 08:09:04+00:00",
+      "summary": "Amazon Pay's India CEO resigns \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "9h ago"
+      },
+      "score": 1.0428,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "4831507f512536af"
+     },
+     {
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-18 16:25:48+00:00",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.042,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "238bce0d11926a6e"
+     },
+     {
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-18 16:24:32+00:00",
+      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.0413,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "8336fd152ab954e7"
+     },
+     {
+      "title": "CVC nears takeover bid for H&F-backed Verisure a year after IPO, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcF9MLTZRUThHclViNjJHeHNBTnczdjBleFhBRnNueElyUjJOa2JjdVcybml4aFpPcEE3NW9fVVFuX3NyUmR3Q2RxXzV1cmM3T0QzaUgxMzQ2a01EZktDTlBFc1pVXzluMTZLbTNkOWF0VHBXVDkzSVNUcE52RmthQm5FV1ZPRXYxRDNoX20tR0VHRTF4SDJKWDFnb2x3d2o2cUVCdHNXWTdtc1I3UjJj?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-18 16:49:42+00:00",
+      "summary": "CVC nears takeover bid for H&F-backed Verisure a year after IPO, sources say \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 0.9593,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "337f067f0f2a9bb0"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "AWS discloses role in OpenAI containment testing amid broader push to secure agents",
+      "url": "https://www.geekwire.com/2026/aws-discloses-role-in-openai-containment-testing-amid-broader-push-to-secure-agents/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-17 18:49:20+00:00",
+      "summary": "Amazon Web Services says it helped OpenAI test whether its most powerful AI models could break out of the AWS systems where they\u2019re trained. In early rounds, agents reached an outside target, AWS told GeekWire. By the final rounds, they couldn\u2019t reach it. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "23h ago"
+      },
+      "score": 1.8573,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "d36bcb3a402647a3"
+     },
+     {
+      "title": "Robotic barista maker Artly raises $8.8M to sell the AI that trains its coffee robots",
+      "url": "https://www.geekwire.com/2026/robotic-barista-maker-artly-raises-8-8m-to-sell-the-ai-that-trains-its-coffee-robots/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-18 16:16:55+00:00",
+      "summary": "The Seattle startup has served more than 1 million cups of coffee and now wants businesses to use its software to teach robots other jobs. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.848,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "79cee14296f683c6"
+     },
+     {
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-18 13:33:32+00:00",
+      "summary": "776 points \u00b7 219 comments on HN",
+      "duration_min": null,
+      "popularity": 776.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50951237",
+       "ago": "4h ago"
+      },
+      "score": 1.4086,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "3deb4702086e2cbd"
+     },
+     {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-18 16:33:12+00:00",
+      "summary": "253 points \u00b7 202 comments on HN",
+      "duration_min": null,
+      "popularity": 253.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50953587",
+       "ago": "1h ago"
+      },
+      "score": 1.4012,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "fb9ba942e81c1ff6"
+     },
+     {
+      "title": "Anthropic wants to solve biology. It needs scientists\u2019 help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-18 17:00:22+00:00",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.3892,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "b92221d49b5db082"
+     },
+     {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-18 17:23:52+00:00",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.2504,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "0d7711ded4b49aca"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3 - Allen Institute for Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZSkRnTmlrSjFxZ3BKbnVmN2JWaDVMVFdCaDJMdUtRTkVZdlV6SHhRbmtoNTZrSFI1WEFJMlNHdEstT29hcjIwZVRENXU?oc=5",
+      "source": "AI2 blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-18 01:42:00+00:00",
+      "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3 \u00a0\u00a0 Allen Institute for Artificial Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 2.3702,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "acee16eac457bb45"
+     },
+     {
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-18 07:10:13+00:00",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "10h ago"
+      },
+      "score": 2.0762,
+      "why": "",
+      "also_sections": [],
+      "ago": "10h ago",
+      "id": "de7de3995ac22724"
+     },
+     {
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-18 17:59:00+00:00",
+      "summary": "Databricks continues to evolve its \u2018Data + AI\u2019 platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.5386,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "b060433a3bc04a57"
+     },
+     {
+      "title": "[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-18 03:39:31+00:00",
+      "summary": "December 17, 2026 \u2014 Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic\u2019s unreleased Model 7.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "14h ago"
+      },
+      "score": 1.4,
+      "why": "",
+      "also_sections": [],
+      "ago": "14h ago",
+      "id": "1222a7e2b195d983"
+     },
+     {
+      "title": "Inside Anthropic \\ Episode 3 - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hMFg2WTBVTm9tUTZEYnVWMWV4TFdnNExwa3Z1Z3dVd3I3dkxnQ1ZhbjVYZUJ6eHp1WGlZS091WC1DOU1vSGRwUm9MUV9ZNnRSbGdFcEZjc1ExRmVCZGlRb2xpbVlKNkpqdmZ6WHBVcHRlc2pX?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-17 17:44:23+00:00",
+      "summary": "Inside Anthropic \\ Episode 3 \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "24h ago"
+      },
+      "score": 1.1709,
+      "why": "",
+      "also_sections": [],
+      "ago": "24h ago",
+      "id": "d0f7a749be188b04"
+     },
+     {
+      "title": "Your thoughts on AI - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CcmJ6ZlhFUFdKakVweXFkZjBfQmY5OUIyOTNjTGx5U0QtUzJ6Y3lERDhUeFpTSUdOZmxFTXdwV0RlWXZSREN1S2R5VHFXcTV0VlJIRExzVTBHRW5iUkgwbm93bnpYcms?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-17 06:22:15+00:00",
+      "summary": "Your thoughts on AI \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "35h ago"
+      },
+      "score": 0.991,
+      "why": "",
+      "also_sections": [],
+      "ago": "35h ago",
+      "id": "7cc17c5d043d79ff"
+     }
+    ]
+   },
+   {
+    "id": "papers_hot",
+    "title": "\ud83d\udd25 Papers everyone is talking about (HF Daily Papers)",
+    "items": [
+     {
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "source": "HF Daily Papers",
+      "section": "papers_hot",
+      "kind": "paper",
+      "published": "2026-12-17 11:26:37+00:00",
+      "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.",
+      "duration_min": null,
+      "popularity": 39.0,
+      "weight": 1.0,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.29072",
+       "arxiv_id": "2612.29072",
+       "authors": "Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang",
+       "ago": "30h ago"
+      },
+      "score": 1.4252,
+      "why": "",
+      "also_sections": [],
+      "ago": "30h ago",
+      "id": "2c6e940355758f3e"
+     },
+     {
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "source": "HF Daily Papers",
+      "section": "papers_hot",
+      "kind": "paper",
+      "published": "2026-12-17 12:08:15+00:00",
+      "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
+      "duration_min": null,
+      "popularity": 58.0,
+      "weight": 1.0,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.29160",
+       "arxiv_id": "2612.29160",
+       "authors": "Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu",
+       "ago": "29h ago"
+      },
+      "score": 1.2932,
+      "why": "",
+      "also_sections": [],
+      "ago": "29h ago",
+      "id": "2e42b90dc685c398"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+      "url": "https://arxiv.org/abs/2612.27764",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-17 02:17:09+00:00",
+      "summary": "Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, creating new opportunities for personalized health monitoring. However, translating an individual's anomalous wearable patterns into interpretable explanations of what may have contributed to those changes, and determining whether such relationships\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.27764",
+       "arxiv_id": "2612.27764",
+       "authors": "Farnaz Sadat Mirnezami, Heidar Davoudi, Ali Neshati",
+       "ago": "1d ago"
+      },
+      "score": 3.7404,
+      "why": "",
+      "also_sections": [],
+      "ago": "1d ago",
+      "id": "6069fd69d7bed046"
+     },
+     {
+      "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
+      "url": "https://arxiv.org/abs/2612.27663",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-16 23:53:16+00:00",
+      "summary": "Prompt-based contextual biasing, which gives a speech large language model (speech LLM) a list of relevant names in its prompt, improves automatic speech recognition, but current models are too large and too slow with long lists for devices such as wearables. We bring prompt-based biasing to a small streaming speech LLM through two parallel\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.27663",
+       "arxiv_id": "2612.27663",
+       "authors": "Mohammad Sadegh Rasooli, Chao-Wei Huang, Suwon Shon",
+       "ago": "1d ago"
+      },
+      "score": 3.6895,
+      "why": "",
+      "also_sections": [],
+      "ago": "1d ago",
+      "id": "e17ded7d12d8067f"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+      "url": "https://arxiv.org/abs/2612.29390",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-17 18:50:32+00:00",
+      "summary": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200 sessions triggered persistent KV-cache\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.29390",
+       "arxiv_id": "2612.29390",
+       "authors": "Akshat Valse, Mahdi Samani, Ali Jannesari",
+       "ago": "23h ago"
+      },
+      "score": 2.3221,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "6f16eb4eb1a50153"
+     },
+     {
+      "title": "DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models",
+      "url": "https://arxiv.org/abs/2612.28692",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-17 13:45:31+00:00",
+      "summary": "Scheduling large language model (LLM) training on decentralized GPU clusters is challenging under heterogeneous devices, nonuniform networks, and changing workloads. Existing schedulers adapt at high cost: optimization-based methods require heavy re-profiling, reinforcement learning incurs costly exploration, and LLM-assisted schedulers add high\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.28692",
+       "arxiv_id": "2612.28692",
+       "authors": "Zihan Chang, Shuibing He, Weixu Zong, Wenjiong Wang",
+       "ago": "28h ago"
+      },
+      "score": 2.2511,
+      "why": "",
+      "also_sections": [],
+      "ago": "28h ago",
+      "id": "d65bf93f881535b3"
+     },
+     {
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-18 16:45:08+00:00",
+      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.7834,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "8c3a8c7f781d816b"
+     },
+     {
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-16 14:00:00+00:00",
+      "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "2d ago"
+      },
+      "score": 0.7277,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "ac34910a547049bf"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Lutnick Shifts Blame For Chip Smuggling, Epstein Veto Override, Mangione Sentencing",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6084783/lutnick-shifts-blame-for-chip-smuggling-epstein-veto-override-mangione-sentencing",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-18 10:51:23+00:00",
+      "summary": "Commerce Secretary Howard Lutnick blames other Trump administration officials for delays in cracking down on AI chip smuggling to China, as lawmakers expand their investigation into the Nvidia scandal. Congress overrides President Trump\u2019s veto of a bipartisan bill aimed at releasing more Jeffrey\u2026",
+      "duration_min": 13,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/538196bf-2ced-461b-848f-33294c58f1ab/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=538196bf-2ced-461b-848f-33294c58f1ab&feed=HMwRVgVt&t=podcast&e=nx-s1-6084783&p=510318&d=754&size=12076138",
+       "ago": "7h ago"
+      },
+      "score": 0.7218,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "4708403370337b13"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "A 1973 decision will send millions of computers back to 1901...",
+      "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+      "source": "Fireship",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-18 17:06:49+00:00",
+      "summary": "Freebuff is a 100% free and unlimited coding agent built on open models. Try it: https://freebuff.com/b/fireship On January 19th, 2038, a few hundred million 32-bit computers will run out of seconds and reset to 1901, so here's how a decision made\u2026",
+      "duration_min": null,
+      "popularity": 44.704,
+      "weight": 1.2,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/I0wufgGa6VI/hqdefault.jpg",
+       "ago": "1h ago"
+      },
+      "score": 2.2263,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "e1ed160b606cff29"
+     },
+     {
+      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "source": "AI Explained",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-17 18:39:07+00:00",
+      "summary": "Anthropic\u2019s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested\u2026",
+      "duration_min": null,
+      "popularity": 187.34,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i4.ytimg.com/vi/7GZkLqD6qJg/hqdefault.jpg",
+       "ago": "23h ago"
+      },
+      "score": 1.8026,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "c920157e192ad5ef"
+     },
+     {
+      "title": "Why Government Is Slow \u2014 and How to Fix It | Li Hongyi | TED",
+      "url": "https://www.youtube.com/watch?v=jnPW7v75wEY",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-17 16:00:38+00:00",
+      "summary": "Government is slow at solving problems \u2014 and technologist Li Hongyi wants to fix that. In a quick talk, he introduces his experimental team in the Singaporean government, which visits schools, hospitals, fire stations and communities with one goal:\u2026",
+      "duration_min": null,
+      "popularity": 79.753,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/jnPW7v75wEY/hqdefault.jpg",
+       "ago": "26h ago"
+      },
+      "score": 0.9157,
+      "why": "",
+      "also_sections": [],
+      "ago": "26h ago",
+      "id": "160030829dfe8427"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-18:wireless-acoustic-sensing-4-new-papers",
+    "label": "Topic episode \u00b7 Wireless & acoustic sensing",
+    "title": "Wireless & acoustic sensing: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+      "url": "https://arxiv.org/abs/2612.27764",
+      "kind": "paper"
+     },
+     {
+      "title": "X-MECH: Compact Multimodal Wearable Representations for Participant-Independent Activity Recognition and Explainability Assessment",
+      "url": "https://arxiv.org/abs/2612.27497",
+      "kind": "paper"
+     },
+     {
+      "title": "Impact of Joint Reciprocity Calibration Errors on Backscatter Communication in Distributed MIMO",
+      "url": "https://arxiv.org/abs/2612.26267",
+      "kind": "paper"
+     },
+     {
+      "title": "Estimating Operator Fatigue During Manual Assembly with a State-Space Model of Wearable Eye-Tracking Signals",
+      "url": "https://arxiv.org/abs/2612.26384",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-18:on-device-efficient-ml-4-new-papers",
+    "label": "Topic episode \u00b7 On-device & efficient ML",
+    "title": "On-device & efficient ML: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
+      "url": "https://arxiv.org/abs/2612.27663",
+      "kind": "paper"
+     },
+     {
+      "title": "Edge AI-Enabled Task-Oriented Semantic Communications for Next-Generation Wireless Mobile Networks",
+      "url": "https://arxiv.org/abs/2612.25655",
+      "kind": "paper"
+     },
+     {
+      "title": "SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.24385",
+      "kind": "paper"
+     },
+     {
+      "title": "The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models",
+      "url": "https://arxiv.org/abs/2612.24159",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 28,
+  "read_min": 72,
+  "listen_min": 58,
+  "generated": "10:07 AM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "Wireless & acoustic sensing",
+   "title": "Wireless & acoustic sensing: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.27764",
+     "item_ids": [
+      "6069fd69d7bed046"
+     ],
+     "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.27764",
+     "page": "https://arxiv.org/abs/2612.27764",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 3.7404,
+     "added": "2026-12-18"
+    },
+    {
+     "id": "arxiv:2612.27497",
+     "item_ids": [
+      "297a82506d7864ed"
+     ],
+     "title": "X-MECH: Compact Multimodal Wearable Representations for Participant-Independent Activity Recognition and Explainability Assessment",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.27497",
+     "page": "https://arxiv.org/abs/2612.27497",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 3.6162,
+     "added": "2026-12-18"
+    },
+    {
+     "id": "arxiv:2612.26267",
+     "item_ids": [
+      "29d84aa290cac271"
+     ],
+     "title": "Impact of Joint Reciprocity Calibration Errors on Backscatter Communication in Distributed MIMO",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.26267",
+     "page": "https://arxiv.org/abs/2612.26267",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 3.385,
+     "added": "2026-12-17"
+    },
+    {
+     "id": "arxiv:2612.26384",
+     "item_ids": [
+      "ef6c6116f78c07a6"
+     ],
+     "title": "Estimating Operator Fatigue During Manual Assembly with a State-Space Model of Wearable Eye-Tracking Signals",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.26384",
+     "page": "https://arxiv.org/abs/2612.26384",
+     "topic": "Wireless & acoustic sensing",
+     "hits": 2,
+     "score": 2.8878,
+     "added": "2026-12-17"
+    }
+   ],
+   "date": "2026-12-18",
+   "key": "ep:2026-12-18:wireless-acoustic-sensing-4-new-papers",
+   "item_ids": [
+    "6069fd69d7bed046",
+    "297a82506d7864ed",
+    "29d84aa290cac271",
+    "ef6c6116f78c07a6"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "On-device & efficient ML",
+   "title": "On-device & efficient ML: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.27663",
+     "item_ids": [
+      "e17ded7d12d8067f"
+     ],
+     "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.27663",
+     "page": "https://arxiv.org/abs/2612.27663",
+     "topic": "On-device & efficient ML",
+     "hits": 2,
+     "score": 3.6895,
+     "added": "2026-12-18"
+    },
+    {
+     "id": "arxiv:2612.25655",
+     "item_ids": [
+      "023a2b330ad0d92a"
+     ],
+     "title": "Edge AI-Enabled Task-Oriented Semantic Communications for Next-Generation Wireless Mobile Networks",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.25655",
+     "page": "https://arxiv.org/abs/2612.25655",
+     "topic": "On-device & efficient ML",
+     "hits": 4,
+     "score": 2.7036,
+     "added": "2026-12-17"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 1,
+     "id": "arxiv:2612.24385",
+     "item_ids": [
+      "43fdfbced84f1d2e"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.24385",
+     "score": 2.6668,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning",
+     "topic": "On-device & efficient ML",
+     "url": "https://arxiv.org/pdf/2612.24385"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 2,
+     "id": "arxiv:2612.24159",
+     "item_ids": [
+      "b2c56efb98cc2abe"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.24159",
+     "score": 2.6287,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models",
+     "topic": "On-device & efficient ML",
+     "url": "https://arxiv.org/pdf/2612.24159"
+    }
+   ],
+   "date": "2026-12-18",
+   "key": "ep:2026-12-18:on-device-efficient-ml-4-new-papers",
+   "item_ids": [
+    "e17ded7d12d8067f",
+    "023a2b330ad0d92a",
+    "43fdfbced84f1d2e",
+    "b2c56efb98cc2abe"
+   ]
+  }
+ ]
+}
