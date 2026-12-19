@@ -1,0 +1,822 @@
+{
+ "ctx": {
+  "date_long": "Saturday, December 19, 2026",
+  "weekday": "Saturday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-19 10:00:00+00:00",
+      "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "7h ago"
+      },
+      "score": 1.7463,
+      "why": "",
+      "also_sections": [],
+      "ago": "7h ago",
+      "id": "4980d15ecb357811"
+     },
+     {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-19 17:22:40+00:00",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0909,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "c60fd9b9442b9da0"
+     },
+     {
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-19 15:59:59+00:00",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.0439,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "0eef9bac106a1256"
+     },
+     {
+      "title": "NYC nears passage of bill that could reshape Amazon's delivery model, Reuters reports - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xUE5BSG93dDVTTmVaWlU3OUJyRWE0OHY4bktvYUNlV1F4Z0RuSW45UXNnUmpsYzdKSmpQcmg2c3lUT3A5TmMyVmNZY190eXNqNmc?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-19 05:57:45+00:00",
+      "summary": "NYC nears passage of bill that could reshape Amazon's delivery model, Reuters reports \u00a0\u00a0 Digg",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 0.9977,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "9543d80ad6b6cd53"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Mitnc \u2013 MIT for everyone except Anthropic license",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-19 16:14:51+00:00",
+      "summary": "398 points \u00b7 122 comments on HN",
+      "duration_min": null,
+      "popularity": 398.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50966598",
+       "ago": "1h ago"
+      },
+      "score": 2.2184,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "d608a5b0482f64b6"
+     },
+     {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-19 14:06:24+00:00",
+      "summary": "759 points \u00b7 297 comments on HN",
+      "duration_min": null,
+      "popularity": 759.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50965083",
+       "ago": "3h ago"
+      },
+      "score": 2.1611,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "c8674f293dc35d69"
+     },
+     {
+      "title": "UW Nobel laureate David Baker identifies 3 additional papers with \u2018potentially concerning\u2019 data",
+      "url": "https://www.geekwire.com/2026/uw-nobel-laureate-david-baker-identifies-3-additional-papers-with-potentially-concerning-data/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-19 03:58:50+00:00",
+      "summary": "After a startup that uses AI to scan scientific literature for errors flagged a paper from David Baker's lab at the University of Washington, the Nobel laureate reviewed more than 200 publications and found potential problems in three more. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "13h ago"
+      },
+      "score": 1.8996,
+      "why": "",
+      "also_sections": [],
+      "ago": "13h ago",
+      "id": "bdf345e6d5c69fbc"
+     },
+     {
+      "title": "We asked Claude to pick our top 5 podcast moments of the year, and then it joined the conversation",
+      "url": "https://www.geekwire.com/2026/we-asked-claude-to-pick-our-top-5-podcast-moments-of-the-year-and-then-it-joined-the-conversation/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-19 16:17:30+00:00",
+      "summary": "On the GeekWire Podcast: Claude picks our top five moments of 2026, from Bill Gates on the risks of AI to a police car pulling up mid-recording in Cleveland, then joins the show through voice mode to explain its choices and take our pushback. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.3409,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "32f3759fba9bbe90"
+     },
+     {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-19 15:00:00+00:00",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 0.7726,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "62ac0a4ffafce5f9"
+     },
+     {
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-19 12:15:32+00:00",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 0.6775,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "52117e3d6a73e087"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": "Interconnects (Nathan Lambert",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-19 14:24:43+00:00",
+      "summary": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 2.2898,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "33e277dfbecce901"
+     },
+     {
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-19 06:17:33+00:00",
+      "summary": "December 18, 2026 \u2014 OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "11h ago"
+      },
+      "score": 1.4285,
+      "why": "",
+      "also_sections": [],
+      "ago": "11h ago",
+      "id": "6ec7d4fe59984e00"
+     },
+     {
+      "title": "Expanding our safeguards on AI research - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-19 01:45:19+00:00",
+      "summary": "Expanding our safeguards on AI research \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "15h ago"
+      },
+      "score": 1.3907,
+      "why": "",
+      "also_sections": [],
+      "ago": "15h ago",
+      "id": "05efb1ce48bd8ca5"
+     },
+     {
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-17 15:00:00+00:00",
+      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "2d ago"
+      },
+      "score": 1.1297,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "606349267fad2b65"
+     },
+     {
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-18 21:31:00+00:00",
+      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "20h ago"
+      },
+      "score": 0.764,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "0b2c48c6533b0eca"
+     },
+     {
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-18 19:58:31+00:00",
+      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "21h ago"
+      },
+      "score": 0.7411,
+      "why": "",
+      "also_sections": [],
+      "ago": "21h ago",
+      "id": "b286d466627a310f"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "X-MECH: Compact Multimodal Wearable Representations for Participant-Independent Activity Recognition and Explainability Assessment",
+      "url": "https://arxiv.org/abs/2612.27497",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-16 20:19:07+00:00",
+      "summary": "Reducing wearable signals to summary statistics raises two questions: how well do the resulting classifiers generalize to unseen participants, and which sensor groups contribute to recognition? We evaluated X-MECH using 26 mean and standard-deviation descriptors derived from 13 PAMAP2 wearable channels over 200-record activity-aligned windows.\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.27497",
+       "arxiv_id": "2612.27497",
+       "authors": "Franka Anyama Undie, Victor Agorye Undie, Akomaye Jeremiah Ikwen, Michelle Uke Eraye",
+       "ago": "2d ago"
+      },
+      "score": 3.1956,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "297a82506d7864ed"
+     },
+     {
+      "title": "Mental Health Effects of a Wearable Heartbeat-Synchronized Haptic Device",
+      "url": "https://arxiv.org/abs/2612.27892",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-17 04:39:35+00:00",
+      "summary": "Interoception, the capacity to sense and process internal bodily signals, is strongly linked to emotional experience and mental health, but whether amplifying access to bodily signals causally improves mental well-being remains unknown. We conducted a preregistered, within-subject wearable intervention testing whether everyday cardiac haptic\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.27892",
+       "arxiv_id": "2612.27892",
+       "authors": "Minsol Michelle Kim, Nathan W Whitmore, Phoebe Chua, Yuyang S Zhang et al.",
+       "ago": "2d ago"
+      },
+      "score": 2.4443,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "db01bb5cdb9d4308"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-19 11:16:31+00:00",
+      "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing history. For a recommender, that makes\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "6h ago"
+      },
+      "score": 1.8975,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "27e08b379d34eb0c"
+     },
+     {
+      "title": "Harvest Early, Cool Late: Thermal-Aware LLM Co-Serving for Tool-Calling Agents on Fanless Devices",
+      "url": "https://arxiv.org/abs/2612.28004",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-17 06:21:40+00:00",
+      "summary": "Personal AI environments increasingly co-serve interactive tool-calling agents and deferrable background tasks on a shared local large language model (LLM) engine, making external tool waits natural windows for background backfilling. In a characterization trace on a fanless laptop, continuous backfilling inflates foreground post-tool\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.28004",
+       "arxiv_id": "2612.28004",
+       "authors": "Difan Tan, Hua Wang, Changlin Wan, Ke Zhou",
+       "ago": "2d ago"
+      },
+      "score": 1.8915,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "c95f4427f0aecd10"
+     },
+     {
+      "title": "EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.27311",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-16 15:40:32+00:00",
+      "summary": "LLM inference services must sustain high throughput on a fixed compute budget while meeting latency requirements. Throughput gains may come at the cost of higher latency or lower generation quality, and deployed changes can shift performance bottlenecks. Given these dependencies, effective optimization requires continually reassessing bottlenecks\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.27311",
+       "arxiv_id": "2612.27311",
+       "authors": "Daili Hua, Guoqing Jiang, Liwei Chen, Zhiheng Qin et al.",
+       "ago": "3d ago"
+      },
+      "score": 1.7573,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "64fb93593489392e"
+     },
+     {
+      "title": "EP237: Top AI Lab Model Families",
+      "url": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-19 16:31:17+00:00",
+      "summary": "Every top AI lab now offers a family of models, and most of them go beyond text.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.191,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "71268658245a28c1"
+     },
+     {
+      "title": "Programmable Flow Protection is now generally available",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-14 14:00:00+00:00",
+      "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "5d ago"
+      },
+      "score": 0.5293,
+      "why": "",
+      "also_sections": [],
+      "ago": "5d ago",
+      "id": "f8fa86859db5c7a1"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "An FAA Whistleblower, AI Chips Smuggled to China, Amazon in NYC",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6085180/an-faa-whistleblower-ai-chips-smuggled-to-china-amazon-in-nyc",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-19 13:50:10+00:00",
+      "summary": "Congress approved new aviation safety laws after last year\u2019s deadly midair collision in D.C., while a whistleblower raised concerns over new AI-enhanced air traffic control software. Commerce Secretary Howard Lutnick tried to deflect the blame for advanced AI chips getting smuggled into China. New\u2026",
+      "duration_min": 16,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/8a954968-56da-4485-b716-2482e567a716/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=8a954968-56da-4485-b716-2482e567a716&feed=HMwRVgVt&t=podcast&e=nx-s1-6085180&p=510318&d=979&size=15669334",
+       "ago": "3h ago"
+      },
+      "score": 1.1184,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "811fc8f66fd5d61c"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "12 Must-Know Skills for Building AI Agents",
+      "url": "https://www.youtube.com/watch?v=-7M4JuxdWwc",
+      "source": "ByteByteGo",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-19 16:00:06+00:00",
+      "summary": "Visit antigravity.google to learn more and download today. Terms apply.",
+      "duration_min": null,
+      "popularity": 1.736,
+      "weight": 1.3,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/-7M4JuxdWwc/hqdefault.jpg",
+       "ago": "1h ago"
+      },
+      "score": 2.9144,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "58fc91d865e83da1"
+     },
+     {
+      "title": "Meet the Chemists Saving Endangered Animals | Tim Cernak | TED",
+      "url": "https://www.youtube.com/watch?v=ejRUjfyCYrA",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-18 16:00:34+00:00",
+      "summary": "We\u2019re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces conservation chemistry: a new field that aims to make life-saving\u2026",
+      "duration_min": null,
+      "popularity": 39.652,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/ejRUjfyCYrA/hqdefault.jpg",
+       "ago": "25h ago"
+      },
+      "score": 0.9183,
+      "why": "",
+      "also_sections": [],
+      "ago": "25h ago",
+      "id": "6eeae0c2ad686040"
+     }
+    ]
+   }
+  ],
+  "queue": [
+   {
+    "label": "Neural Networks: Zero to Hero \u00b7 9/9 (Saturday evening)",
+    "title": "Let's reproduce GPT-2 (124M)",
+    "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
+    "note": "Code along \u2014 don't just watch."
+   }
+  ],
+  "episodes": [
+   {
+    "key": "ep:2026-12-19:hearables-on-device-audio-ai-4-new-papers",
+    "label": "Topic episode \u00b7 Hearables & on-device audio AI",
+    "title": "Hearables & on-device audio AI: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Adaptive Whitening for Online Independent Vector Analysis in Blind Speech Separation Scenarios",
+      "url": "https://arxiv.org/abs/2612.26447",
+      "kind": "paper"
+     },
+     {
+      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+      "url": "https://arxiv.org/abs/2612.18324",
+      "kind": "paper"
+     },
+     {
+      "title": "BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment",
+      "url": "https://arxiv.org/abs/2612.21810",
+      "kind": "paper"
+     },
+     {
+      "title": "Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models",
+      "url": "https://arxiv.org/abs/2612.21820",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-19:distributed-systems-databases-3-new-papers-1-more",
+    "label": "Topic episode \u00b7 Distributed systems & databases",
+    "title": "Distributed systems & databases: 3 new papers + 1 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference",
+      "url": "https://arxiv.org/abs/2612.21497",
+      "kind": "paper"
+     },
+     {
+      "title": "Microsoft says its own security scan set off Sunday\u2019s Azure storage outage",
+      "url": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/",
+      "kind": "article"
+     },
+     {
+      "title": "QNDB: A Prototype Open-Source Quantum-Native Database Engine for Fault-Tolerant Data Management and Grover-Accelerated Query Processing",
+      "url": "https://arxiv.org/abs/2612.25012",
+      "kind": "paper"
+     },
+     {
+      "title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
+      "url": "https://arxiv.org/abs/2612.27335",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 26,
+  "read_min": 69,
+  "listen_min": 46,
+  "generated": "9:38 AM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "Hearables & on-device audio AI",
+   "title": "Hearables & on-device audio AI: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.26447",
+     "item_ids": [
+      "67474a4733297a93"
+     ],
+     "title": "Adaptive Whitening for Online Independent Vector Analysis in Blind Speech Separation Scenarios",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.26447",
+     "page": "https://arxiv.org/abs/2612.26447",
+     "topic": "Hearables & on-device audio AI",
+     "hits": 2,
+     "score": 2.9017,
+     "added": "2026-12-17"
+    },
+    {
+     "added": "2026-12-13",
+     "hits": 2,
+     "id": "arxiv:2612.18324",
+     "item_ids": [
+      "e667c5804294c4b0"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.18324",
+     "score": 2.0354,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+     "topic": "Hearables & on-device audio AI",
+     "url": "https://arxiv.org/pdf/2612.18324"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 2,
+     "id": "arxiv:2612.21810",
+     "item_ids": [
+      "c765ca11a8dc6f81"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.21810",
+     "score": 1.865,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment",
+     "topic": "Hearables & on-device audio AI",
+     "url": "https://arxiv.org/pdf/2612.21810"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 2,
+     "id": "arxiv:2612.21820",
+     "item_ids": [
+      "a5b581e21ab96708"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.21820",
+     "score": 1.5269,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models",
+     "topic": "Hearables & on-device audio AI",
+     "url": "https://arxiv.org/pdf/2612.21820"
+    }
+   ],
+   "date": "2026-12-19",
+   "key": "ep:2026-12-19:hearables-on-device-audio-ai-4-new-papers",
+   "item_ids": [
+    "67474a4733297a93",
+    "e667c5804294c4b0",
+    "c765ca11a8dc6f81",
+    "a5b581e21ab96708"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "Distributed systems & databases",
+   "title": "Distributed systems & databases: 3 new papers + 1 more",
+   "sources": [
+    {
+     "added": "2026-12-15",
+     "hits": 3,
+     "id": "arxiv:2612.21497",
+     "item_ids": [
+      "431aad459931f826"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.21497",
+     "score": 2.4795,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference",
+     "topic": "Distributed systems & databases",
+     "url": "https://arxiv.org/pdf/2612.21497"
+    },
+    {
+     "added": "2026-12-17",
+     "hits": 2,
+     "id": "4a79954805fc59df",
+     "item_ids": [
+      "4a79954805fc59df"
+     ],
+     "kind": "article",
+     "page": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/",
+     "score": 2.6959,
+     "section": "tech",
+     "source": "GeekWire",
+     "title": "Microsoft says its own security scan set off Sunday\u2019s Azure storage outage",
+     "topic": "Distributed systems & databases",
+     "url": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/"
+    },
+    {
+     "id": "arxiv:2612.25012",
+     "item_ids": [
+      "bc3f7baf73750e4b"
+     ],
+     "title": "QNDB: A Prototype Open-Source Quantum-Native Database Engine for Fault-Tolerant Data Management and Grover-Accelerated Query Processing",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.25012",
+     "page": "https://arxiv.org/abs/2612.25012",
+     "topic": "Distributed systems & databases",
+     "hits": 2,
+     "score": 2.3214,
+     "added": "2026-12-15"
+    },
+    {
+     "id": "arxiv:2612.27335",
+     "item_ids": [
+      "e9bc71d774cecfdc"
+     ],
+     "title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.27335",
+     "page": "https://arxiv.org/abs/2612.27335",
+     "topic": "Distributed systems & databases",
+     "hits": 2,
+     "score": 2.2433,
+     "added": "2026-12-18"
+    }
+   ],
+   "date": "2026-12-19",
+   "key": "ep:2026-12-19:distributed-systems-databases-3-new-papers-1-more",
+   "item_ids": [
+    "431aad459931f826",
+    "4a79954805fc59df",
+    "bc3f7baf73750e4b",
+    "e9bc71d774cecfdc"
+   ]
+  }
+ ]
+}
