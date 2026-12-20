@@ -1,0 +1,713 @@
+{
+ "ctx": {
+  "date_long": "Sunday, December 20, 2026",
+  "weekday": "Sunday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "OpenAI faces harsher demands from lenders, FT reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-20 12:04:20+00:00",
+      "summary": "OpenAI faces harsher demands from lenders, FT reports \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.1744,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "1d00d609401ab78f"
+     },
+     {
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-20 17:12:28+00:00",
+      "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0802,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "673bec9ea0414d89"
+     },
+     {
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-20 16:23:27+00:00",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.0524,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "67fe8d7ef1175a1c"
+     },
+     {
+      "title": "Anthropic launches Claude desktop dictation and live translation betas, Reuters reports - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UQUFwdXdlRHNfbmZUazEwZGZCOFd2czJWSUxfMzhaWVQ0TlJZTW95UGpuUmRLWHV1Wnh2S2MxOWNVOVdrbHkxZUtWZXl0QmNDcEE?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-19 17:57:29+00:00",
+      "summary": "Anthropic launches Claude desktop dictation and live translation betas, Reuters reports \u00a0\u00a0 Digg",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "23h ago"
+      },
+      "score": 0.9857,
+      "why": "",
+      "also_sections": [],
+      "ago": "23h ago",
+      "id": "b8965414286ddf98"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Boeing\u2019s swept-wing bomber wowed Seattle, and then the Army hid it",
+      "url": "https://www.geekwire.com/2026/boeings-swept-wing-bomber-wowed-seattle-and-then-the-army-hid-it/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-20 17:11:47+00:00",
+      "summary": "Boeing's XB-47 jet bomber made its first flight from Seattle's Boeing Field on Dec. 17, 1947, then vanished under a secrecy ban. Its swept wings and podded engines set the basic shape of large jetliners. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 2.4738,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "cd44770f1ca89f20"
+     },
+     {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-20 12:37:23+00:00",
+      "summary": "1029 points \u00b7 424 comments on HN",
+      "duration_min": null,
+      "popularity": 1029.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50976255",
+       "ago": "5h ago"
+      },
+      "score": 2.0595,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "4216ecf8fae65e40"
+     },
+     {
+      "title": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-20 16:41:00+00:00",
+      "summary": "261 points \u00b7 220 comments on HN",
+      "duration_min": null,
+      "popularity": 261.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50978627",
+       "ago": "1h ago"
+      },
+      "score": 1.387,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "9cd9f5edad646389"
+     },
+     {
+      "title": "Week in Review: Most popular stories on GeekWire for the week of Dec. 13, 2026",
+      "url": "https://www.geekwire.com/2026/geekwire-weekly-roundup-2026-12-13/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-20 16:00:02+00:00",
+      "summary": "See the technology stories that people were reading on GeekWire for the week of Dec. 13, 2026. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.323,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "0b3a2477670e768a"
+     },
+     {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-20 11:59:15+00:00",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 0.7029,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "c42d35410246bad7"
+     },
+     {
+      "title": "What drove 2026\u2019s extraordinary heat and storms? El Ni\u00f1o is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-20 12:05:36+00:00",
+      "summary": "Average global surface air temperature for an entire month was more than 2\u00b0 Celsius.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 0.6715,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "7bd352c1bdcf22bc"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-18 15:00:00+00:00",
+      "summary": "Watch the annotated episode on YouTube: \ud83d\udcfa When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "2d ago"
+      },
+      "score": 0.8063,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "8fff96b7d4825e00"
+     },
+     {
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-19 23:56:01+00:00",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags:\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "17h ago"
+      },
+      "score": 0.8014,
+      "why": "",
+      "also_sections": [],
+      "ago": "17h ago",
+      "id": "baac0e432306c582"
+     },
+     {
+      "title": "Quoting Maciej Ceg\u0142owski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-19 21:53:24+00:00",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 0.7677,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "baa2613111b0f553"
+     },
+     {
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-17 08:45:17+00:00",
+      "summary": "December 16, 2026 \u2014 Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "3d ago"
+      },
+      "score": 0.6925,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "dc5b507735c8b3a5"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Estimating Operator Fatigue During Manual Assembly with a State-Space Model of Wearable Eye-Tracking Signals",
+      "url": "https://arxiv.org/abs/2612.26384",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-16 11:23:36+00:00",
+      "summary": "Wearable eye tracking may help monitor operator fatigue during repetitive manual work, but estimates must generalize to people not seen during model training. Twenty-two adults completed a morning and a post-lunch assembly session while wearing an eye tracker and rated their sleepiness approximately every five minutes on the Stanford Sleepiness\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.26384",
+       "arxiv_id": "2612.26384",
+       "authors": "Margaret Bowen, Shengbo Kang, Leonardo Venturoso, Isabella Soraruf et al.",
+       "ago": "4d ago"
+      },
+      "score": 2.0196,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "ef6c6116f78c07a6"
+     },
+     {
+      "title": "Edge AI-Enabled Task-Oriented Semantic Communications for Next-Generation Wireless Mobile Networks",
+      "url": "https://arxiv.org/abs/2612.25655",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-16 00:04:31+00:00",
+      "summary": "Task-oriented semantic communication reduces network load by transmitting only task-relevant semantic information rather than all raw data, and its effectiveness depends on the matched knowledge bases (KBs) between the transmitter and receiver. However, KB matching cannot always be guaranteed in dynamic mobile networks due to changing user\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.25655",
+       "arxiv_id": "2612.25655",
+       "authors": "Hong Chen, Iqra Batool, Fang Fang, Xianbin Wang",
+       "ago": "4d ago"
+      },
+      "score": 1.932,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "023a2b330ad0d92a"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference",
+      "url": "https://arxiv.org/abs/2612.28329",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-17 10:17:04+00:00",
+      "summary": "Hybrid CPU--GPU inference serves a Mixture-of-Experts (MoE) model too large for GPU memory by computing some experts on the host CPU. With tensor parallelism, one GPU adds the CPU experts' output to its partial before the all-reduce of the partials, so the all-reduce waits for the CPU, the slowest party in small-batch decode; no hybrid system we\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.28329",
+       "arxiv_id": "2612.28329",
+       "authors": "Siju Samuel",
+       "ago": "3d ago"
+      },
+      "score": 1.4836,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "4af6120e2cb81fd6"
+     },
+     {
+      "title": "Chigusa: Efficient Multiprogramming for Local Generative AI Applications with Cooperative Runtimes",
+      "url": "https://arxiv.org/abs/2612.27712",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-17 01:08:08+00:00",
+      "summary": "Users increasingly run generative AI (GenAI) inference on personal devices for cost, latency, and privacy reasons. As with traditional multiprogramming, they also want to run multiple GenAI applications concurrently. Together, they easily exceed GPU compute and memory capacity. Existing approaches fall into two extremes. Inference runtimes can\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.27712",
+       "arxiv_id": "2612.27712",
+       "authors": "Kaiwen Xue, Xunjie Wang, Shiqi He, Rishika Varma Kalidindi et al.",
+       "ago": "3d ago"
+      },
+      "score": 1.4232,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "065202007050f183"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "How AI Agents Could Change Online Shopping | Tom Gruber | TED",
+      "url": "https://www.youtube.com/watch?v=U4C3aJNQ1wI",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-20 16:00:33+00:00",
+      "summary": "The world of e-commerce is full of algorithms and advertisements designed to trick you into buying things you probably don't need. What if there's another way? Computer scientist Tom Gruber reimagines the personal shopper: a new kind of AI agent\u2026",
+      "duration_min": null,
+      "popularity": 0.994,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/U4C3aJNQ1wI/hqdefault.jpg",
+       "ago": "1h ago"
+      },
+      "score": 1.1191,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "fb700f57b1e5105c"
+     }
+    ]
+   },
+   {
+    "id": "newsletters",
+    "title": "\ud83d\udcec Sunday newsletter catch-up",
+    "items": [
+     {
+      "title": "\ud83e\udde0 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+      "source": "Lenny's Newsletter",
+      "section": "newsletters",
+      "kind": "article",
+      "published": "2026-12-19 16:10:03+00:00",
+      "summary": "Community Wisdom 310",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "25h ago"
+      },
+      "score": 1.0174,
+      "why": "",
+      "also_sections": [],
+      "ago": "25h ago",
+      "id": "809cf9ad5ca22a35"
+     },
+     {
+      "title": "I want your feedback",
+      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+      "source": "Lenny's Newsletter",
+      "section": "newsletters",
+      "kind": "article",
+      "published": "2026-12-15 20:02:30+00:00",
+      "summary": "Take the 2026 readers\u2019 survey\u2014fabulous prizes await!",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "4d ago"
+      },
+      "score": 0.6488,
+      "why": "",
+      "also_sections": [],
+      "ago": "4d ago",
+      "id": "343b01aaba902762"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-20:llm-serving-ml-infrastructure-4-new-papers",
+    "label": "Topic episode \u00b7 LLM serving & ML infrastructure",
+    "title": "LLM serving & ML infrastructure: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+      "url": "https://arxiv.org/abs/2612.29390",
+      "kind": "paper"
+     },
+     {
+      "title": "ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference",
+      "url": "https://arxiv.org/abs/2612.26034",
+      "kind": "paper"
+     },
+     {
+      "title": "PULSE: Memory Contention-Aware Resource Orchestration for Video Analytics on a Shared AI-RAN GPU",
+      "url": "https://arxiv.org/abs/2612.23636",
+      "kind": "paper"
+     },
+     {
+      "title": "SpeCo: Unifying Draft Model Training for Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.23918",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-20:ai-agents-tool-use-2-new-papers-2-more",
+    "label": "Topic episode \u00b7 AI agents & tool use",
+    "title": "AI agents & tool use: 2 new papers + 2 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "12 Must-Know Skills for Building AI Agents",
+      "url": "https://www.youtube.com/watch?v=-7M4JuxdWwc",
+      "kind": "video"
+     },
+     {
+      "title": "Evidence from scaling agents at Anthropic - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+      "kind": "article"
+     },
+     {
+      "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.28783",
+      "kind": "paper"
+     },
+     {
+      "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
+      "url": "https://arxiv.org/abs/2612.21580",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 21,
+  "read_min": 60,
+  "listen_min": 15,
+  "generated": "9:46 AM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "LLM serving & ML infrastructure",
+   "title": "LLM serving & ML infrastructure: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.29390",
+     "item_ids": [
+      "6f16eb4eb1a50153"
+     ],
+     "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.29390",
+     "page": "https://arxiv.org/abs/2612.29390",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 4,
+     "score": 2.5801,
+     "added": "2026-12-18"
+    },
+    {
+     "id": "arxiv:2612.26034",
+     "item_ids": [
+      "37252c6773407220"
+     ],
+     "title": "ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.26034",
+     "page": "https://arxiv.org/abs/2612.26034",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 2,
+     "score": 2.4017,
+     "added": "2026-12-17"
+    },
+    {
+     "id": "arxiv:2612.23636",
+     "item_ids": [
+      "e0fdb78615ed56f9"
+     ],
+     "title": "PULSE: Memory Contention-Aware Resource Orchestration for Video Analytics on a Shared AI-RAN GPU",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.23636",
+     "page": "https://arxiv.org/abs/2612.23636",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 2,
+     "score": 2.2646,
+     "added": "2026-12-15"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 2,
+     "id": "arxiv:2612.23918",
+     "item_ids": [
+      "2667cddbadb3b8df"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.23918",
+     "score": 2.2386,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "SpeCo: Unifying Draft Model Training for Speculative Decoding",
+     "topic": "LLM serving & ML infrastructure",
+     "url": "https://arxiv.org/pdf/2612.23918"
+    }
+   ],
+   "date": "2026-12-20",
+   "key": "ep:2026-12-20:llm-serving-ml-infrastructure-4-new-papers",
+   "item_ids": [
+    "6f16eb4eb1a50153",
+    "37252c6773407220",
+    "e0fdb78615ed56f9",
+    "2667cddbadb3b8df"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "AI agents & tool use",
+   "title": "AI agents & tool use: 2 new papers + 2 more",
+   "sources": [
+    {
+     "id": "58fc91d865e83da1",
+     "item_ids": [
+      "58fc91d865e83da1"
+     ],
+     "title": "12 Must-Know Skills for Building AI Agents",
+     "kind": "video",
+     "section": "watch",
+     "source": "ByteByteGo",
+     "url": "https://www.youtube.com/watch?v=-7M4JuxdWwc",
+     "page": "https://www.youtube.com/watch?v=-7M4JuxdWwc",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 2.9144,
+     "added": "2026-12-19"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 2,
+     "id": "66e203d6151493b7",
+     "item_ids": [
+      "66e203d6151493b7"
+     ],
+     "kind": "article",
+     "page": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+     "score": 2.8528,
+     "section": "ai",
+     "source": "Anthropic news",
+     "title": "Evidence from scaling agents at Anthropic - Anthropic",
+     "topic": "AI agents & tool use",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5"
+    },
+    {
+     "id": "arxiv:2612.28783",
+     "item_ids": [
+      "f0cb3676679985b4"
+     ],
+     "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.28783",
+     "page": "https://arxiv.org/abs/2612.28783",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 2.5123,
+     "added": "2026-12-18"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 3,
+     "id": "arxiv:2612.21580",
+     "item_ids": [
+      "59c4f7640f0cac95"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.21580",
+     "score": 2.5024,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
+     "topic": "AI agents & tool use",
+     "url": "https://arxiv.org/pdf/2612.21580"
+    }
+   ],
+   "date": "2026-12-20",
+   "key": "ep:2026-12-20:ai-agents-tool-use-2-new-papers-2-more",
+   "item_ids": [
+    "58fc91d865e83da1",
+    "66e203d6151493b7",
+    "f0cb3676679985b4",
+    "59c4f7640f0cac95"
+   ]
+  }
+ ]
+}
