@@ -1,0 +1,919 @@
+{
+ "ctx": {
+  "date_long": "Tuesday, December 22, 2026",
+  "weekday": "Tuesday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-22 16:12:09+00:00",
+      "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 1.9576,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "403c3006df1608fb"
+     },
+     {
+      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+      "source": "Reuters (via Google News)",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-22 06:06:54+00:00",
+      "summary": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement \u00a0\u00a0 Reuters",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "13h ago"
+      },
+      "score": 1.2168,
+      "why": "",
+      "also_sections": [],
+      "ago": "13h ago",
+      "id": "424b4fd29e251bb7"
+     },
+     {
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-22 19:51:49+00:00",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0981,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "e31f415a104d4c73"
+     },
+     {
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-22 18:05:19+00:00",
+      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.0375,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "864a8e4b8a732818"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "UW Medicine and a Seattle venture firm want hospitals, not startups, to set the health tech agenda",
+      "url": "https://www.geekwire.com/2026/uw-medicine-and-a-seattle-venture-firm-want-hospitals-not-startups-to-set-the-health-tech-agenda/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-22 15:11:23+00:00",
+      "summary": "UW Medicine and a Seattle venture studio are teaming up to let the health system decide what tech gets built, and to pay it for helping, starting with a tool for coordinating complex rehab cases. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 2.6586,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "329d6fa026164005"
+     },
+     {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-21 19:52:37+00:00",
+      "summary": "924 points \u00b7 266 comments on HN",
+      "duration_min": null,
+      "popularity": 924.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=50996047",
+       "ago": "24h ago"
+      },
+      "score": 1.9348,
+      "why": "",
+      "also_sections": [],
+      "ago": "24h ago",
+      "id": "71764760ee5e080d"
+     },
+     {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-22 07:34:38+00:00",
+      "summary": "1226 points \u00b7 338 comments on HN",
+      "duration_min": null,
+      "popularity": 1226.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=51002983",
+       "ago": "12h ago"
+      },
+      "score": 1.7995,
+      "why": "",
+      "also_sections": [],
+      "ago": "12h ago",
+      "id": "b441cd3bb9720430"
+     },
+     {
+      "title": "Good grief: A real Starbucks photo of Snoopy mugs got flagged as AI and the trail led to Adobe",
+      "url": "https://www.geekwire.com/2026/good-grief-a-real-starbucks-photo-of-snoopy-mugs-got-flagged-as-ai-and-the-trail-led-to-adobe/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-22 16:26:03+00:00",
+      "summary": "Seattle photographer Joshua Trujillo recounts how a Starbucks handout image got caught up in a growing fight over AI-powered editing tools. Adobe now lets users turn those features off. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 1.7564,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "4c017fc11b2b7938"
+     },
+     {
+      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+      "source": "Ars Technica",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-22 14:12:21+00:00",
+      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.8,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 1.4758,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "a580ceccb67c785b"
+     },
+     {
+      "title": "Mathematicians challenge OpenAI to show their receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-22 19:43:10+00:00",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0731,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "17308d4c212a4b00"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Working around monitors with CoT control - Anthropic Alignment Blog",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-22 17:24:10+00:00",
+      "summary": "Working around monitors with CoT control \u00a0\u00a0 Anthropic Alignment Blog",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 2.4373,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "0283c2a166f746ed"
+     },
+     {
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "source": "Latent Space",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-22 03:18:21+00:00",
+      "summary": "December 21, 2026 \u2014 Opus leads on intelligence and cost efficiency as developers push back on Anthropic\u2019s pretraining safeguards.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "16h ago"
+      },
+      "score": 2.1701,
+      "why": "",
+      "also_sections": [],
+      "ago": "16h ago",
+      "id": "47ee5c7a801b4c8d"
+     },
+     {
+      "title": "OSS Scanner: Early results and updates - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ?oc=5",
+      "source": "Anthropic news",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-22 18:07:16+00:00",
+      "summary": "OSS Scanner: Early results and updates \u00a0\u00a0 Anthropic",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 2.0394,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "574bc948d616324b"
+     },
+     {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-21 23:47:39+00:00",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "20h ago"
+      },
+      "score": 1.3751,
+      "why": "",
+      "also_sections": [],
+      "ago": "20h ago",
+      "id": "1cb9231608734d99"
+     },
+     {
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-21 23:59:32+00:00",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "19h ago"
+      },
+      "score": 1.0738,
+      "why": "",
+      "also_sections": [],
+      "ago": "19h ago",
+      "id": "4ba1099e8c12c901"
+     },
+     {
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "source": "Google Research blog",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-22 15:57:40+00:00",
+      "summary": "Machine Intelligence",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 0.8834,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "42986ca7bf65b985"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.34111",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-21 06:21:10+00:00",
+      "summary": "Intelligent end devices, such as robots, vehicles, and drones, increasingly require latency-sensitive and computation-intensive large language model (LLM) inference services. Token offloading enables collaborative inference between end devices and edge servers across both prefill and decode. During prefill, prompt tokens are partitioned into\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.34111",
+       "arxiv_id": "2612.34111",
+       "authors": "Zengzipeng Tang, Yuxuan Sun, Jialin Dong, Sheng Zhou et al.",
+       "ago": "1d ago"
+      },
+      "score": 3.7897,
+      "why": "",
+      "also_sections": [],
+      "ago": "1d ago",
+      "id": "bc7fadd0ab36ee39"
+     },
+     {
+      "title": "Wren: A 22k-Parameter Intelligibility Gate for Always-On Wearable Audio on a Microcontroller",
+      "url": "https://arxiv.org/abs/2612.33478",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-20 16:54:12+00:00",
+      "summary": "Always-on audio devices that feed an AI memory capture mostly silence, noise, music and speech that no recogniser can transcribe. The usual on-device filter is a voice activity detector (VAD), which asks whether someone is speaking. We ask instead whether the speech is clear enough to be worth keeping, and answer with Wren, a five-class\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.33478",
+       "arxiv_id": "2612.33478",
+       "authors": "Jian Tian",
+       "ago": "2d ago"
+      },
+      "score": 3.2796,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "fe8a08195689b073"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents",
+      "url": "https://arxiv.org/abs/2612.34363",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-21 09:22:26+00:00",
+      "summary": "Multi-agent large language model (LLM) services often share long contexts from one specialized model to another. Recomputing the receiver's key-value (KV) cache repeats prefix work, but existing state-of-the-art migration methods repair the cache only on the receiver and leave sender compute idle. We present \\solution, which co-schedules sender\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.34363",
+       "arxiv_id": "2612.34363",
+       "authors": "Zixuan Chen, Haiping Wang, Yuxin Qi, Zirui Wan et al.",
+       "ago": "34h ago"
+      },
+      "score": 2.1696,
+      "why": "",
+      "also_sections": [],
+      "ago": "34h ago",
+      "id": "74e4decdf08cfdb5"
+     },
+     {
+      "title": "Model as Inference Advisor: Leveraging LLM Semantics for Agentic KV Cache Scheduling",
+      "url": "https://arxiv.org/abs/2612.33167",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-20 11:49:07+00:00",
+      "summary": "Agentic workloads powered by Large Language Models (LLMs) are becoming increasingly critical; however, their long contexts and concurrent executions generate massive key-value (KV) caches, imposing severe GPU memory pressure. To alleviate this bottleneck, hierarchical KV cache offloading and scheduling are imperative. Existing scheduling policies\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.33167",
+       "arxiv_id": "2612.33167",
+       "authors": "Zewen Huang, Xiangwen Zhuge, Yingkun Hu, Zheng Yang et al.",
+       "ago": "2d ago"
+      },
+      "score": 1.9233,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "2c0e712b44e5787d"
+     },
+     {
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-22 18:28:16+00:00",
+      "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.3864,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "79405cc53c1a7f18"
+     },
+     {
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source": "Cloudflare blog",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-22 17:10:18+00:00",
+      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 1.3743,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "cf6d5288e36e947a"
+     },
+     {
+      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "source": "The Pragmatic Engineer",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-22 15:35:03+00:00",
+      "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers \u2013 plus links to 36 more essays by hands-on software professionals",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "4h ago"
+      },
+      "score": 1.3598,
+      "why": "",
+      "also_sections": [],
+      "ago": "4h ago",
+      "id": "06640b6151222509"
+     },
+     {
+      "title": "How To Make A Stronger Model By Stitching Together Multiple Models",
+      "url": "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
+      "source": "ByteByteGo newsletter",
+      "section": "swe",
+      "kind": "article",
+      "published": "2026-12-22 16:30:46+00:00",
+      "summary": "In this article, we\u2019re going to look at this in detail.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "ago": "3h ago"
+      },
+      "score": 1.1728,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "e8385e69b04ae3fb"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Sergey Levine \u2013 Will we unlock general-purpose robotics in 2027?",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "source": "Dwarkesh Podcast",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-22 17:17:06+00:00",
+      "summary": "Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world\u2019s leading experts on RL. I pushed him on whether the big labs are just going to eat robotics. AIs\u2026",
+      "duration_min": 71,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "audio": "https://api.substack.com/feed/podcast/230458923/0ecfe437405b853df27db74ebbda5dbe.mp3",
+       "ago": "2h ago"
+      },
+      "score": 1.788,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "3a7f556b66288217"
+     },
+     {
+      "title": "Leading Engineering Teams Through AI Adoption",
+      "url": "https://softwareengineeringdaily.com/podcasts/leading-engineering-teams-through-ai-adoption/",
+      "source": "Software Engineering Daily",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-22 10:00:00+00:00",
+      "summary": "For many companies adopting AI, the instinct is to treat it as a tooling problem, where it\u2019s a matter of buying the right assistant and switching it on. However, in a large engineering organization, a view is emerging that the real challenge with AI is managing how people use it. Teams move\u2026",
+      "duration_min": 52,
+      "popularity": 0.0,
+      "weight": 1.2,
+      "extra": {
+       "audio": "https://media.transistor.fm/01857584/c2045269.mp3",
+       "ago": "9h ago"
+      },
+      "score": 0.8951,
+      "why": "",
+      "also_sections": [],
+      "ago": "9h ago",
+      "id": "1cf93813007935c6"
+     },
+     {
+      "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088649/christmas-storm-eisenkot-meets-with-trump-subsidies-for-stay-at-home-parents",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-22 10:59:13+00:00",
+      "summary": "A powerful storm threatens to disrupt Christmas travel across the country with heavy rain, snow and dramatic temperature drops. Israeli Prime Minister Gadi Eisenkot meets President Trump for the first time, with Gaza and Iran high on the agenda. The Trump administration proposes extending\u2026",
+      "duration_min": 13,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/9a007a18-d23a-42f5-8c1c-c4caf7dffc58/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=9a007a18-d23a-42f5-8c1c-c4caf7dffc58&feed=HMwRVgVt&t=podcast&e=nx-s1-6088649&p=510318&d=793&size=12702660",
+       "ago": "8h ago"
+      },
+      "score": 0.6893,
+      "why": "",
+      "also_sections": [],
+      "ago": "8h ago",
+      "id": "0e7a0260e79cf05a"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "What Is Harness Engineering?",
+      "url": "https://www.youtube.com/watch?v=v5Uqw_HnVL4",
+      "source": "ByteByteGo",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-22 16:30:30+00:00",
+      "summary": "Visit antigravity.google to learn more and download today. Terms apply. 00:00 What Is Harness Engineering? 00:31 What is a harness? 01:16 Sponsor: Google Antigravity 01:57 1. Agent loop 02:24 2. Context management 02:55 3. Tools 03:25 4. Memory\u2026",
+      "duration_min": null,
+      "popularity": 10.865,
+      "weight": 1.3,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/v5Uqw_HnVL4/hqdefault.jpg",
+       "ago": "3h ago"
+      },
+      "score": 2.1194,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "5d403551b5491b8e"
+     },
+     {
+      "title": "Are the big labs about to eat robotics? \u2013 Sergey Levine",
+      "url": "https://www.youtube.com/watch?v=ZEheHVY89Iw",
+      "source": "Dwarkesh Patel",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-22 17:45:41+00:00",
+      "summary": "Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world\u2019s leading experts on RL. I pushed him on whether\u2026",
+      "duration_min": null,
+      "popularity": 11.947,
+      "weight": 0.9,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/ZEheHVY89Iw/hqdefault.jpg",
+       "ago": "2h ago"
+      },
+      "score": 1.8418,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "bd06502bdb90b754"
+     },
+     {
+      "title": "AI Is Running Out Of Impossible Math Problems",
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "source": "Two Minute Papers",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-22 17:09:08+00:00",
+      "summary": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers \ud83d\udcdd The paper iis available here:\u2026",
+      "duration_min": null,
+      "popularity": 14.152,
+      "weight": 1.0,
+      "extra": {
+       "thumb": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
+       "ago": "2h ago"
+      },
+      "score": 1.6463,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "a00424816379f695"
+     },
+     {
+      "title": "Why Your Flying Car Will Be Electric | Actually Possible | TED",
+      "url": "https://www.youtube.com/watch?v=QtqM8g6kbTo",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-22 16:00:27+00:00",
+      "summary": "Kids today may never have to fill up a gas tank. TED science curator David Biello sits down with three curious kids to explore the electric technology that could make that possible. From silent school buses and battery-powered boats to flying cars,\u2026",
+      "duration_min": null,
+      "popularity": 13.01,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i2.ytimg.com/vi/QtqM8g6kbTo/hqdefault.jpg",
+       "ago": "3h ago"
+      },
+      "score": 0.8784,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "93338548f1bf0497"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-22:on-device-efficient-ml-4-new-papers",
+    "label": "Topic episode \u00b7 On-device & efficient ML",
+    "title": "On-device & efficient ML: 4 new papers",
+    "url": null,
+    "sources": [
+     {
+      "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.34111",
+      "kind": "paper"
+     },
+     {
+      "title": "SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators",
+      "url": "https://arxiv.org/abs/2612.31236",
+      "kind": "paper"
+     },
+     {
+      "title": "CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models",
+      "url": "https://arxiv.org/abs/2612.24005",
+      "kind": "paper"
+     },
+     {
+      "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.23758",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-22:distributed-systems-databases-2-new-papers-2-more",
+    "label": "Topic episode \u00b7 Distributed systems & databases",
+    "title": "Distributed systems & databases: 2 new papers + 2 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.26137",
+      "kind": "paper"
+     },
+     {
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "kind": "article"
+     },
+     {
+      "title": "Microsoft restores Azure storage after outage disrupts flights, school software and business apps",
+      "url": "https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/",
+      "kind": "article"
+     },
+     {
+      "title": "Binary and Majority Consensus with Programmable Matter",
+      "url": "https://arxiv.org/abs/2612.24063",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 31,
+  "read_min": 72,
+  "listen_min": 196,
+  "generated": "11:55 AM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "On-device & efficient ML",
+   "title": "On-device & efficient ML: 4 new papers",
+   "sources": [
+    {
+     "id": "arxiv:2612.34111",
+     "item_ids": [
+      "bc7fadd0ab36ee39"
+     ],
+     "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.34111",
+     "page": "https://arxiv.org/abs/2612.34111",
+     "topic": "On-device & efficient ML",
+     "hits": 2,
+     "score": 3.7897,
+     "added": "2026-12-22"
+    },
+    {
+     "id": "arxiv:2612.31236",
+     "item_ids": [
+      "be61c800ae8569cd"
+     ],
+     "title": "SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.31236",
+     "page": "https://arxiv.org/abs/2612.31236",
+     "topic": "On-device & efficient ML",
+     "hits": 3,
+     "score": 3.0982,
+     "added": "2026-12-21"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 2,
+     "id": "arxiv:2612.24005",
+     "item_ids": [
+      "4b72605d7e03de76"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.24005",
+     "score": 2.6007,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models",
+     "topic": "On-device & efficient ML",
+     "url": "https://arxiv.org/pdf/2612.24005"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 2,
+     "id": "arxiv:2612.23758",
+     "item_ids": [
+      "3e403a6ffb26137d"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.23758",
+     "score": 2.5504,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
+     "topic": "On-device & efficient ML",
+     "url": "https://arxiv.org/pdf/2612.23758"
+    }
+   ],
+   "date": "2026-12-22",
+   "key": "ep:2026-12-22:on-device-efficient-ml-4-new-papers",
+   "item_ids": [
+    "bc7fadd0ab36ee39",
+    "be61c800ae8569cd",
+    "4b72605d7e03de76",
+    "3e403a6ffb26137d"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "Distributed systems & databases",
+   "title": "Distributed systems & databases: 2 new papers + 2 more",
+   "sources": [
+    {
+     "added": "2026-12-17",
+     "hits": 1,
+     "id": "arxiv:2612.26137",
+     "item_ids": [
+      "069a151b7959b0db"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.26137",
+     "score": 2.0971,
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "title": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
+     "topic": "Distributed systems & databases",
+     "url": "https://arxiv.org/pdf/2612.26137"
+    },
+    {
+     "id": "6919c9aee6665ec3",
+     "item_ids": [
+      "6919c9aee6665ec3"
+     ],
+     "title": "Datasette Files (Datasette Advent Day 21)",
+     "kind": "article",
+     "section": "ai",
+     "source": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+     "page": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+     "topic": "Distributed systems & databases",
+     "hits": 2,
+     "score": 2.2508,
+     "added": "2026-12-21"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 2,
+     "id": "1ca3988e24fd2f15",
+     "item_ids": [
+      "1ca3988e24fd2f15"
+     ],
+     "kind": "article",
+     "page": "https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/",
+     "score": 2.0975,
+     "section": "tech",
+     "source": "GeekWire",
+     "title": "Microsoft restores Azure storage after outage disrupts flights, school software and business apps",
+     "topic": "Distributed systems & databases",
+     "url": "https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/"
+    },
+    {
+     "added": "2026-12-15",
+     "hits": 2,
+     "id": "arxiv:2612.24063",
+     "item_ids": [
+      "769e96824f60d5e5"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.24063",
+     "score": 1.7238,
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "title": "Binary and Majority Consensus with Programmable Matter",
+     "topic": "Distributed systems & databases",
+     "url": "https://arxiv.org/pdf/2612.24063"
+    }
+   ],
+   "date": "2026-12-22",
+   "key": "ep:2026-12-22:distributed-systems-databases-2-new-papers-2-more",
+   "item_ids": [
+    "069a151b7959b0db",
+    "6919c9aee6665ec3",
+    "1ca3988e24fd2f15",
+    "769e96824f60d5e5"
+   ]
+  }
+ ]
+}
