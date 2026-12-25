@@ -18,166 +18,6 @@
   "2026-12-21": 14
  },
  "episode_log": {
-  "2026-11-24": [
-   {
-    "date": "2026-11-24",
-    "item_ids": [
-     "527cc08f4e73a304",
-     "2606a68edd1cfbcf",
-     "0b9a070473d53361",
-     "a5a2311a41434100"
-    ],
-    "key": "ep:2026-11-24:wireless-acoustic-sensing-4-new-papers",
-    "kind": "topic",
-    "sources": [
-     {
-      "added": "2026-11-24",
-      "hits": 2,
-      "id": "arxiv:2611.30774",
-      "item_ids": [
-       "527cc08f4e73a304"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.30774",
-      "score": 2.8658,
-      "section": "lab",
-      "source": "arXiv \u2014 your lab's area",
-      "title": "Connected but Late: Sample Age of Commercial BLE Wearables under Wi-Fi Coexistence for Real-Time Clinical Applications",
-      "topic": "Wireless & acoustic sensing",
-      "url": "https://arxiv.org/pdf/2611.30774"
-     },
-     {
-      "added": "2026-11-24",
-      "hits": 2,
-      "id": "arxiv:2611.28883",
-      "item_ids": [
-       "2606a68edd1cfbcf"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.28883",
-      "score": 2.8464,
-      "section": "lab",
-      "source": "arXiv \u2014 your lab's area",
-      "title": "Health Ikigai: Semantic Conversational Interfaces for Wearable Health Data to Support Behavioral Change for Senior Indian",
-      "topic": "Wireless & acoustic sensing",
-      "url": "https://arxiv.org/pdf/2611.28883"
-     },
-     {
-      "added": "2026-11-24",
-      "hits": 2,
-      "id": "arxiv:2611.30956",
-      "item_ids": [
-       "0b9a070473d53361"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.30956",
-      "score": 1.8107,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "Leveraging Fast Healthcare Interoperability Resources (FHIR) for the Exchange of Wearable Inertial Sensor Data: Design and Development Study",
-      "topic": "Wireless & acoustic sensing",
-      "url": "https://arxiv.org/pdf/2611.30956"
-     },
-     {
-      "added": "2026-11-24",
-      "hits": 2,
-      "id": "arxiv:2611.28791",
-      "item_ids": [
-       "a5a2311a41434100"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.28791",
-      "score": 1.7554,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "ArrythML-II: An Optimized TinyML Framework for ECG Arrhythmia Detection and Multi-Class Beat Classification on Wearable Devices",
-      "topic": "Wireless & acoustic sensing",
-      "url": "https://arxiv.org/pdf/2611.28791"
-     }
-    ],
-    "title": "Wireless & acoustic sensing: 4 new papers",
-    "topic": "Wireless & acoustic sensing"
-   },
-   {
-    "date": "2026-11-24",
-    "item_ids": [
-     "6b80c444d334bb44",
-     "2962e094166d1911",
-     "8131aa30077e4fc8",
-     "c66a2a010c44810d"
-    ],
-    "key": "ep:2026-11-24:recommendation-production-ml-3-new-papers-1-more",
-    "kind": "topic",
-    "sources": [
-     {
-      "added": "2026-11-17",
-      "hits": 2,
-      "id": "arxiv:2611.21032",
-      "item_ids": [
-       "6b80c444d334bb44"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.21032",
-      "score": 3.1155,
-      "section": "lab",
-      "source": "arXiv \u2014 your lab's area",
-      "title": "EE-Motion: An EEG-based Web Architecture for Live Affective Music Recommendation",
-      "topic": "Recommendation & production ML",
-      "url": "https://arxiv.org/pdf/2611.21032"
-     },
-     {
-      "added": "2026-11-24",
-      "hits": 2,
-      "id": "2962e094166d1911",
-      "item_ids": [
-       "2962e094166d1911"
-      ],
-      "kind": "article",
-      "page": "https://www.geekwire.com/2026/more-art-less-artificial-seattle-art-museum-billboards-troll-tech-ads-and-tell-people-to-look-up/",
-      "score": 2.929,
-      "section": "tech",
-      "source": "GeekWire",
-      "title": "More art, less artificial: Seattle Art Museum billboards troll tech ads and tell people to look up",
-      "topic": "Recommendation & production ML",
-      "url": "https://www.geekwire.com/2026/more-art-less-artificial-seattle-art-museum-billboards-troll-tech-ads-and-tell-people-to-look-up/"
-     },
-     {
-      "added": "2026-11-24",
-      "hits": 2,
-      "id": "arxiv:2611.31043",
-      "item_ids": [
-       "8131aa30077e4fc8"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.31043",
-      "score": 2.3804,
-      "section": "lab",
-      "source": "arXiv \u2014 your lab's area",
-      "title": "What Do Sound Event Embeddings Reveal? Auditing Speaker Leakage in Audio Representations",
-      "topic": "Recommendation & production ML",
-      "url": "https://arxiv.org/pdf/2611.31043"
-     },
-     {
-      "added": "2026-11-18",
-      "hits": 3,
-      "id": "arxiv:2611.21920",
-      "item_ids": [
-       "c66a2a010c44810d"
-      ],
-      "kind": "paper",
-      "page": "https://arxiv.org/abs/2611.21920",
-      "score": 1.6382,
-      "section": "pool",
-      "source": "arXiv \u2014 efficient / on-device / audio ML",
-      "title": "KVUse: Reusable-KV User Memory for Efficient LLM Recommenders",
-      "topic": "Recommendation & production ML",
-      "url": "https://arxiv.org/pdf/2611.21920"
-     }
-    ],
-    "title": "Recommendation & production ML: 3 new papers + 1 more",
-    "topic": "Recommendation & production ML"
-   }
-  ],
   "2026-11-25": [
    {
     "date": "2026-11-25",
@@ -4507,6 +4347,166 @@
     "title": "LLM reasoning & test-time compute: 3 new papers + 1 more",
     "topic": "LLM reasoning & test-time compute"
    }
+  ],
+  "2026-12-25": [
+   {
+    "date": "2026-12-25",
+    "item_ids": [
+     "3f4a5d690da673bb",
+     "742d08954e34e4a6",
+     "6ce4fba28a7a2211",
+     "f7aaee85f99a2e80"
+    ],
+    "key": "ep:2026-12-25:on-device-efficient-ml-4-new-papers",
+    "kind": "topic",
+    "sources": [
+     {
+      "added": "2026-12-23",
+      "hits": 2,
+      "id": "arxiv:2612.36465",
+      "item_ids": [
+       "3f4a5d690da673bb"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2612.36465",
+      "score": 3.8264,
+      "section": "lab",
+      "source": "arXiv \u2014 your lab's area",
+      "title": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
+      "topic": "On-device & efficient ML",
+      "url": "https://arxiv.org/pdf/2612.36465"
+     },
+     {
+      "added": "2026-12-24",
+      "hits": 2,
+      "id": "arxiv:2612.38922",
+      "item_ids": [
+       "742d08954e34e4a6"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2612.38922",
+      "score": 2.8771,
+      "section": "lab",
+      "source": "arXiv \u2014 your lab's area",
+      "title": "Group-based WSN with the use of LoRa for long-range communications",
+      "topic": "On-device & efficient ML",
+      "url": "https://arxiv.org/pdf/2612.38922"
+     },
+     {
+      "added": "2026-12-18",
+      "hits": 4,
+      "id": "arxiv:2612.28330",
+      "item_ids": [
+       "6ce4fba28a7a2211"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2612.28330",
+      "score": 2.4497,
+      "section": "pool",
+      "source": "arXiv \u2014 efficient / on-device / audio ML",
+      "title": "FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration",
+      "topic": "On-device & efficient ML",
+      "url": "https://arxiv.org/pdf/2612.28330"
+     },
+     {
+      "added": "2026-12-18",
+      "hits": 1,
+      "id": "arxiv:2612.27526",
+      "item_ids": [
+       "f7aaee85f99a2e80"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2612.27526",
+      "score": 2.4192,
+      "section": "lab",
+      "source": "arXiv \u2014 your lab's area",
+      "title": "Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2",
+      "topic": "On-device & efficient ML",
+      "url": "https://arxiv.org/pdf/2612.27526"
+     }
+    ],
+    "title": "On-device & efficient ML: 4 new papers",
+    "topic": "On-device & efficient ML"
+   },
+   {
+    "date": "2026-12-25",
+    "item_ids": [
+     "112d611b14b0f416",
+     "0b15c6ccce474f0d",
+     "f1699bef7a531815",
+     "4af6120e2cb81fd6"
+    ],
+    "key": "ep:2026-12-25:training-scaling-4-new-papers",
+    "kind": "topic",
+    "sources": [
+     {
+      "added": "2026-12-22",
+      "hits": 1,
+      "id": "arxiv:2612.35519",
+      "item_ids": [
+       "112d611b14b0f416"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2612.35519",
+      "score": 2.5541,
+      "section": "pool",
+      "source": "arXiv \u2014 efficient / on-device / audio ML",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "topic": "Training & scaling",
+      "url": "https://arxiv.org/pdf/2612.35519"
+     },
+     {
+      "added": "2026-12-24",
+      "hits": 3,
+      "id": "arxiv:2612.38596",
+      "item_ids": [
+       "0b15c6ccce474f0d"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2612.38596",
+      "score": 2.4078,
+      "section": "pool",
+      "source": "arXiv \u2014 efficient / on-device / audio ML",
+      "title": "KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration",
+      "topic": "Training & scaling",
+      "url": "https://arxiv.org/pdf/2612.38596"
+     },
+     {
+      "added": "2026-12-23",
+      "hits": 3,
+      "id": "arxiv:2612.37426",
+      "item_ids": [
+       "f1699bef7a531815"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2612.37426",
+      "score": 2.1847,
+      "section": "pool",
+      "source": "arXiv \u2014 efficient / on-device / audio ML",
+      "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
+      "topic": "Training & scaling",
+      "url": "https://arxiv.org/pdf/2612.37426"
+     },
+     {
+      "added": "2026-12-18",
+      "hits": 2,
+      "id": "arxiv:2612.28329",
+      "item_ids": [
+       "4af6120e2cb81fd6"
+      ],
+      "kind": "paper",
+      "page": "https://arxiv.org/abs/2612.28329",
+      "score": 2.123,
+      "section": "swe",
+      "source": "arXiv \u2014 distributed systems",
+      "title": "Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference",
+      "topic": "Training & scaling",
+      "url": "https://arxiv.org/pdf/2612.28329"
+     }
+    ],
+    "title": "Training & scaling: 4 new papers",
+    "topic": "Training & scaling"
+   }
   ]
  },
  "pod_pool": {
@@ -4670,22 +4670,6 @@
    "topic": "AI agents & tool use",
    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
   },
-  "5305cc29dec7770c": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "5305cc29dec7770c",
-   "item_ids": [
-    "5305cc29dec7770c"
-   ],
-   "kind": "article",
-   "page": "https://news.ycombinator.com/item?id=50933107",
-   "score": 1.8331,
-   "section": "tech",
-   "source": "Hacker News",
-   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-   "topic": "LLM serving & ML infrastructure",
-   "url": "https://news.ycombinator.com/item?id=50933107"
-  },
   "54640eda3720078d": {
    "added": "2026-12-23",
    "hits": 2,
@@ -4814,22 +4798,6 @@
    "topic": "AI agents & tool use",
    "url": "https://commontraces.org/"
   },
-  "76c879caa8eb9917": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "76c879caa8eb9917",
-   "item_ids": [
-    "76c879caa8eb9917"
-   ],
-   "kind": "article",
-   "page": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-   "score": 0.6776,
-   "section": "tech",
-   "source": "The Verge",
-   "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-   "topic": "On-device & efficient ML",
-   "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"
-  },
   "86761cf8babbdff4": {
    "added": "2026-12-18",
    "hits": 2,
@@ -4909,390 +4877,6 @@
    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
    "topic": "Interpretability & safety",
    "url": "https://news.ycombinator.com/item?id=51020354"
-  },
-  "arxiv:2612.25280": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.25280",
-   "item_ids": [
-    "21ab988c4ce4ca76"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.25280",
-   "score": 1.031,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Zero Entropy Speculative Decoding",
-   "topic": "LLM serving & ML infrastructure",
-   "url": "https://arxiv.org/pdf/2612.25280"
-  },
-  "arxiv:2612.25365": {
-   "added": "2026-12-17",
-   "hits": 1,
-   "id": "arxiv:2612.25365",
-   "item_ids": [
-    "597fa4aa9e27278d"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.25365",
-   "score": 2.0932,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Exploring Hardware Support for Ternary LLMs in CPUs",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.25365"
-  },
-  "arxiv:2612.25524": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.25524",
-   "item_ids": [
-    "5f6c3bd2da0ad1b5"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.25524",
-   "score": 1.212,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "FED-HELM: Federated Identification of Harmonic Load Models from Grid-Edge Waveform Sensors",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.25524"
-  },
-  "arxiv:2612.25732": {
-   "added": "2026-12-17",
-   "hits": 1,
-   "id": "arxiv:2612.25732",
-   "item_ids": [
-    "6b58b2e9fd9e95c9"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.25732",
-   "score": 1.3966,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Learned Rotations for Low-Bandwidth Pipeline-Parallel GRPO",
-   "topic": "LLM reasoning & test-time compute",
-   "url": "https://arxiv.org/pdf/2612.25732"
-  },
-  "arxiv:2612.25816": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.25816",
-   "item_ids": [
-    "1ad955abc8449600"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.25816",
-   "score": 2.0342,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.25816"
-  },
-  "arxiv:2612.25885": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.25885",
-   "item_ids": [
-    "2f475e73b6a1b81d"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.25885",
-   "score": 0.9941,
-   "section": "swe",
-   "source": "arXiv \u2014 distributed systems",
-   "title": "Foundations of State Replication Without a Change Log",
-   "topic": "Distributed systems & databases",
-   "url": "https://arxiv.org/pdf/2612.25885"
-  },
-  "arxiv:2612.25904": {
-   "added": "2026-12-17",
-   "hits": 4,
-   "id": "arxiv:2612.25904",
-   "item_ids": [
-    "799a7be66fae3fbf"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.25904",
-   "score": 2.0564,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models",
-   "topic": "LLM reasoning & test-time compute",
-   "url": "https://arxiv.org/pdf/2612.25904"
-  },
-  "arxiv:2612.25909": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.25909",
-   "item_ids": [
-    "e99c89ca4e69a780"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.25909",
-   "score": 0.7913,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "DSpruce: Shortlist-Restricted Serial Correction for Parallel Block Speculative Decoding",
-   "topic": "LLM serving & ML infrastructure",
-   "url": "https://arxiv.org/pdf/2612.25909"
-  },
-  "arxiv:2612.26032": {
-   "added": "2026-12-17",
-   "hits": 4,
-   "id": "arxiv:2612.26032",
-   "item_ids": [
-    "1f88cf63a0810cd5"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26032",
-   "score": 2.4014,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.26032"
-  },
-  "arxiv:2612.26085": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.26085",
-   "item_ids": [
-    "6b1a5ac812124516"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26085",
-   "score": 1.4462,
-   "section": "swe",
-   "source": "arXiv \u2014 distributed systems",
-   "title": "EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving",
-   "topic": "LLM serving & ML infrastructure",
-   "url": "https://arxiv.org/pdf/2612.26085"
-  },
-  "arxiv:2612.26162": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.26162",
-   "item_ids": [
-    "1f7c00c8ca4d215b"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26162",
-   "score": 1.1309,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding",
-   "topic": "LLM serving & ML infrastructure",
-   "url": "https://arxiv.org/pdf/2612.26162"
-  },
-  "arxiv:2612.26169": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.26169",
-   "item_ids": [
-    "f78aab1c62e008b5"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26169",
-   "score": 1.778,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "DJSCC-DiVeQ: Differentiable Hard Quantization for Constellation-Constrained Semantic Image Transmission",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.26169"
-  },
-  "arxiv:2612.26205": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.26205",
-   "item_ids": [
-    "343a99f91b87cf86"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26205",
-   "score": 1.2969,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "CipherFlute: Embedding Secrets in Everyday Objects with 3D-Printed Whistles That Can Be Decoded Without Special Equipment",
-   "topic": "Recommendation & production ML",
-   "url": "https://arxiv.org/pdf/2612.26205"
-  },
-  "arxiv:2612.26220": {
-   "added": "2026-12-17",
-   "hits": 3,
-   "id": "arxiv:2612.26220",
-   "item_ids": [
-    "fb21ccd2efb35d9d"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26220",
-   "score": 2.1103,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity",
-   "topic": "LLM reasoning & test-time compute",
-   "url": "https://arxiv.org/pdf/2612.26220"
-  },
-  "arxiv:2612.26262": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.26262",
-   "item_ids": [
-    "4c53b7304500d5cf"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26262",
-   "score": 1.4642,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "AcousticCompass: Matched Representations Reveal Gain Direction in Audio Language Models",
-   "topic": "Hearables & on-device audio AI",
-   "url": "https://arxiv.org/pdf/2612.26262"
-  },
-  "arxiv:2612.26319": {
-   "added": "2026-12-17",
-   "hits": 1,
-   "id": "arxiv:2612.26319",
-   "item_ids": [
-    "893add66f1540c7c"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26319",
-   "score": 1.4698,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Factor Reuse Leaks: Recovering TEE-Shielded Models from Obfuscated Weights",
-   "topic": "LLM serving & ML infrastructure",
-   "url": "https://arxiv.org/pdf/2612.26319"
-  },
-  "arxiv:2612.26350": {
-   "added": "2026-12-17",
-   "hits": 1,
-   "id": "arxiv:2612.26350",
-   "item_ids": [
-    "8f96ea829bcb9db7"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26350",
-   "score": 2.1266,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
-   "topic": "Training & scaling",
-   "url": "https://arxiv.org/pdf/2612.26350"
-  },
-  "arxiv:2612.26372": {
-   "added": "2026-12-17",
-   "hits": 3,
-   "id": "arxiv:2612.26372",
-   "item_ids": [
-    "67334ac6a7445396"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26372",
-   "score": 2.2939,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Online Context Distillation: Learning from a Single Forward Pass",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.26372"
-  },
-  "arxiv:2612.26528": {
-   "added": "2026-12-17",
-   "hits": 1,
-   "id": "arxiv:2612.26528",
-   "item_ids": [
-    "1774b38abcf359c5"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26528",
-   "score": 1.3034,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models",
-   "topic": "LLM serving & ML infrastructure",
-   "url": "https://arxiv.org/pdf/2612.26528"
-  },
-  "arxiv:2612.26616": {
-   "added": "2026-12-17",
-   "hits": 3,
-   "id": "arxiv:2612.26616",
-   "item_ids": [
-    "869f8a1965f3bea1"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26616",
-   "score": 1.6508,
-   "section": "swe",
-   "source": "arXiv \u2014 distributed systems",
-   "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
-   "topic": "LLM serving & ML infrastructure",
-   "url": "https://arxiv.org/pdf/2612.26616"
-  },
-  "arxiv:2612.26652": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.26652",
-   "item_ids": [
-    "03fe0d05f0e11d11"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26652",
-   "score": 2.5074,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.26652"
-  },
-  "arxiv:2612.26688": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.26688",
-   "item_ids": [
-    "93392212f70c85a2"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.26688",
-   "score": 0.9921,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Audio-Compass: Reference-free Component-wise Evaluator for Audio-Text Semantic Alignment",
-   "topic": "Interpretability & safety",
-   "url": "https://arxiv.org/pdf/2612.26688"
-  },
-  "arxiv:2612.27215": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "arxiv:2612.27215",
-   "item_ids": [
-    "b539527721c0fe11"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.27215",
-   "score": 2.0616,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.27215"
-  },
-  "arxiv:2612.27526": {
-   "added": "2026-12-18",
-   "hits": 1,
-   "id": "arxiv:2612.27526",
-   "item_ids": [
-    "f7aaee85f99a2e80"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.27526",
-   "score": 2.4192,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.27526"
   },
   "arxiv:2612.27532": {
    "added": "2026-12-18",
@@ -5581,38 +5165,6 @@
    "title": "RouteSizer: Sizing Wide Expert Parallelism from Routing Statistics in Mixture-of-Experts Inference",
    "topic": "LLM serving & ML infrastructure",
    "url": "https://arxiv.org/pdf/2612.28236"
-  },
-  "arxiv:2612.28329": {
-   "added": "2026-12-18",
-   "hits": 2,
-   "id": "arxiv:2612.28329",
-   "item_ids": [
-    "4af6120e2cb81fd6"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.28329",
-   "score": 2.123,
-   "section": "swe",
-   "source": "arXiv \u2014 distributed systems",
-   "title": "Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference",
-   "topic": "Training & scaling",
-   "url": "https://arxiv.org/pdf/2612.28329"
-  },
-  "arxiv:2612.28330": {
-   "added": "2026-12-18",
-   "hits": 4,
-   "id": "arxiv:2612.28330",
-   "item_ids": [
-    "6ce4fba28a7a2211"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.28330",
-   "score": 2.4497,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.28330"
   },
   "arxiv:2612.28590": {
    "added": "2026-12-18",
@@ -7150,22 +6702,6 @@
    "topic": "Recommendation & production ML",
    "url": "https://arxiv.org/pdf/2612.35317"
   },
-  "arxiv:2612.35519": {
-   "added": "2026-12-22",
-   "hits": 1,
-   "id": "arxiv:2612.35519",
-   "item_ids": [
-    "112d611b14b0f416"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.35519",
-   "score": 2.5541,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-   "topic": "Training & scaling",
-   "url": "https://arxiv.org/pdf/2612.35519"
-  },
   "arxiv:2612.35527": {
    "added": "2026-12-22",
    "hits": 3,
@@ -7390,22 +6926,6 @@
    "topic": "Training & scaling",
    "url": "https://arxiv.org/pdf/2612.36444"
   },
-  "arxiv:2612.36465": {
-   "added": "2026-12-23",
-   "hits": 2,
-   "id": "arxiv:2612.36465",
-   "item_ids": [
-    "3f4a5d690da673bb"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.36465",
-   "score": 3.8264,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.36465"
-  },
   "arxiv:2612.36638": {
    "added": "2026-12-23",
    "hits": 1,
@@ -7582,22 +7102,6 @@
    "topic": "On-device & efficient ML",
    "url": "https://arxiv.org/pdf/2612.37417"
   },
-  "arxiv:2612.37426": {
-   "added": "2026-12-23",
-   "hits": 3,
-   "id": "arxiv:2612.37426",
-   "item_ids": [
-    "f1699bef7a531815"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.37426",
-   "score": 2.1847,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
-   "topic": "Training & scaling",
-   "url": "https://arxiv.org/pdf/2612.37426"
-  },
   "arxiv:2612.37644": {
    "added": "2026-12-23",
    "hits": 1,
@@ -7648,7 +7152,7 @@
   },
   "arxiv:2612.37815": {
    "added": "2026-12-24",
-   "hits": 2,
+   "hits": 1,
    "id": "arxiv:2612.37815",
    "item_ids": [
     "ae9aa04af4906346"
@@ -7659,7 +7163,7 @@
    "section": "swe",
    "source": "arXiv \u2014 distributed systems",
    "title": "Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in vLLM",
-   "topic": "LLM serving & ML infrastructure",
+   "topic": "AI agents & tool use",
    "url": "https://arxiv.org/pdf/2612.37815"
   },
   "arxiv:2612.38017": {
@@ -7838,22 +7342,6 @@
    "topic": "Distributed systems & databases",
    "url": "https://arxiv.org/pdf/2612.38512"
   },
-  "arxiv:2612.38596": {
-   "added": "2026-12-24",
-   "hits": 3,
-   "id": "arxiv:2612.38596",
-   "item_ids": [
-    "0b15c6ccce474f0d"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.38596",
-   "score": 2.4078,
-   "section": "pool",
-   "source": "arXiv \u2014 efficient / on-device / audio ML",
-   "title": "KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration",
-   "topic": "Training & scaling",
-   "url": "https://arxiv.org/pdf/2612.38596"
-  },
   "arxiv:2612.38664": {
    "added": "2026-12-24",
    "hits": 1,
@@ -7933,22 +7421,6 @@
    "title": "WPPG: Viterbi decoding makes visibility-graph pulse detection in the photoplethysmogram precise",
    "topic": "Wireless & acoustic sensing",
    "url": "https://arxiv.org/pdf/2612.38873"
-  },
-  "arxiv:2612.38922": {
-   "added": "2026-12-24",
-   "hits": 2,
-   "id": "arxiv:2612.38922",
-   "item_ids": [
-    "742d08954e34e4a6"
-   ],
-   "kind": "paper",
-   "page": "https://arxiv.org/abs/2612.38922",
-   "score": 2.8771,
-   "section": "lab",
-   "source": "arXiv \u2014 your lab's area",
-   "title": "Group-based WSN with the use of LoRa for long-range communications",
-   "topic": "On-device & efficient ML",
-   "url": "https://arxiv.org/pdf/2612.38922"
   },
   "arxiv:2612.38927": {
    "added": "2026-12-24",
@@ -8110,21 +7582,421 @@
    "topic": "LLM serving & ML infrastructure",
    "url": "https://arxiv.org/pdf/2612.39729"
   },
-  "beea060f09140f09": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "beea060f09140f09",
+  "arxiv:2612.39825": {
+   "added": "2026-12-25",
+   "hits": 3,
+   "id": "arxiv:2612.39825",
    "item_ids": [
-    "beea060f09140f09"
+    "eabb06de47221432"
    ],
-   "kind": "article",
-   "page": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "score": 0.9264,
-   "section": "tech",
-   "source": "The Verge",
-   "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.39825",
+   "score": 1.7839,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+   "topic": "On-device & efficient ML",
+   "url": "https://arxiv.org/pdf/2612.39825"
+  },
+  "arxiv:2612.39895": {
+   "added": "2026-12-25",
+   "hits": 1,
+   "id": "arxiv:2612.39895",
+   "item_ids": [
+    "3d024b220e63cbee"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.39895",
+   "score": 2.626,
+   "section": "lab",
+   "source": "arXiv \u2014 your lab's area",
+   "title": "Living with Domestic Volumetric AI Companions: Feature and Role Expectations in Early-Adopter Communities",
+   "topic": "Multimodal & vision-language",
+   "url": "https://arxiv.org/pdf/2612.39895"
+  },
+  "arxiv:2612.39960": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.39960",
+   "item_ids": [
+    "723b4c30438b3b0e"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.39960",
+   "score": 2.2515,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
+   "topic": "On-device & efficient ML",
+   "url": "https://arxiv.org/pdf/2612.39960"
+  },
+  "arxiv:2612.40067": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40067",
+   "item_ids": [
+    "973bf1b1b8f37c5b"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40067",
+   "score": 1.9771,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
+   "topic": "Training & scaling",
+   "url": "https://arxiv.org/pdf/2612.40067"
+  },
+  "arxiv:2612.40182": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40182",
+   "item_ids": [
+    "c3a996974886ab82"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40182",
+   "score": 1.3928,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "Godwit: Burning Model Weights for KV Cache During a Single Generation",
+   "topic": "LLM serving & ML infrastructure",
+   "url": "https://arxiv.org/pdf/2612.40182"
+  },
+  "arxiv:2612.40198": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40198",
+   "item_ids": [
+    "0285e274b0c10e65"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40198",
+   "score": 0.6974,
+   "section": "swe",
+   "source": "arXiv \u2014 distributed systems",
+   "title": "Everett: Exact and Efficient State Restoration for Autoregressive World Models",
+   "topic": "Multimodal & vision-language",
+   "url": "https://arxiv.org/pdf/2612.40198"
+  },
+  "arxiv:2612.40235": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40235",
+   "item_ids": [
+    "3b68e81b3fa2123e"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40235",
+   "score": 1.7124,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
    "topic": "AI agents & tool use",
-   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+   "url": "https://arxiv.org/pdf/2612.40235"
+  },
+  "arxiv:2612.40324": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40324",
+   "item_ids": [
+    "f7ff036fd97a0278"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40324",
+   "score": 0.7871,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention",
+   "topic": "Training & scaling",
+   "url": "https://arxiv.org/pdf/2612.40324"
+  },
+  "arxiv:2612.40345": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40345",
+   "item_ids": [
+    "8ae9d75ba456e436"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40345",
+   "score": 1.0152,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "Fast Touch Processing via Tactile Token Pruning",
+   "topic": "On-device & efficient ML",
+   "url": "https://arxiv.org/pdf/2612.40345"
+  },
+  "arxiv:2612.40458": {
+   "added": "2026-12-25",
+   "hits": 6,
+   "id": "arxiv:2612.40458",
+   "item_ids": [
+    "769e8f9ad2d41568"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40458",
+   "score": 1.4332,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
+   "topic": "LLM serving & ML infrastructure",
+   "url": "https://arxiv.org/pdf/2612.40458"
+  },
+  "arxiv:2612.40477": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40477",
+   "item_ids": [
+    "46c73295661b8a00"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40477",
+   "score": 1.2755,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models",
+   "topic": "Training & scaling",
+   "url": "https://arxiv.org/pdf/2612.40477"
+  },
+  "arxiv:2612.40502": {
+   "added": "2026-12-25",
+   "hits": 3,
+   "id": "arxiv:2612.40502",
+   "item_ids": [
+    "b16705a682eb51fd"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40502",
+   "score": 1.7565,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+   "topic": "LLM serving & ML infrastructure",
+   "url": "https://arxiv.org/pdf/2612.40502"
+  },
+  "arxiv:2612.40521": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40521",
+   "item_ids": [
+    "0bc7043023f625f0"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40521",
+   "score": 1.007,
+   "section": "swe",
+   "source": "arXiv \u2014 distributed systems",
+   "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
+   "topic": "Training & scaling",
+   "url": "https://arxiv.org/pdf/2612.40521"
+  },
+  "arxiv:2612.40527": {
+   "added": "2026-12-25",
+   "hits": 3,
+   "id": "arxiv:2612.40527",
+   "item_ids": [
+    "d78e29ed563933af"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40527",
+   "score": 1.0072,
+   "section": "swe",
+   "source": "arXiv \u2014 distributed systems",
+   "title": "RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes",
+   "topic": "AI agents & tool use",
+   "url": "https://arxiv.org/pdf/2612.40527"
+  },
+  "arxiv:2612.40640": {
+   "added": "2026-12-25",
+   "hits": 1,
+   "id": "arxiv:2612.40640",
+   "item_ids": [
+    "6bd1fc2b5d31b723"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40640",
+   "score": 1.8046,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation",
+   "topic": "Training & scaling",
+   "url": "https://arxiv.org/pdf/2612.40640"
+  },
+  "arxiv:2612.40677": {
+   "added": "2026-12-25",
+   "hits": 1,
+   "id": "arxiv:2612.40677",
+   "item_ids": [
+    "304eace8d44a449b"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40677",
+   "score": 1.4542,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "TorchSpec: A Framework for Disaggregated Speculative Decode Training",
+   "topic": "LLM serving & ML infrastructure",
+   "url": "https://arxiv.org/pdf/2612.40677"
+  },
+  "arxiv:2612.40738": {
+   "added": "2026-12-25",
+   "hits": 3,
+   "id": "arxiv:2612.40738",
+   "item_ids": [
+    "725a38df8eb1ec32"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40738",
+   "score": 2.1128,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization",
+   "topic": "On-device & efficient ML",
+   "url": "https://arxiv.org/pdf/2612.40738"
+  },
+  "arxiv:2612.40826": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40826",
+   "item_ids": [
+    "87e178799b2e0a04"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40826",
+   "score": 1.3238,
+   "section": "swe",
+   "source": "arXiv \u2014 distributed systems",
+   "title": "PanPipe: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training",
+   "topic": "Training & scaling",
+   "url": "https://arxiv.org/pdf/2612.40826"
+  },
+  "arxiv:2612.40873": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40873",
+   "item_ids": [
+    "a9a6755fe9bc4840"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40873",
+   "score": 0.7381,
+   "section": "swe",
+   "source": "arXiv \u2014 distributed systems",
+   "title": "A Queue-Theoretic Framework for High-Throughput Computed Tomography",
+   "topic": "LLM serving & ML infrastructure",
+   "url": "https://arxiv.org/pdf/2612.40873"
+  },
+  "arxiv:2612.40897": {
+   "added": "2026-12-25",
+   "hits": 1,
+   "id": "arxiv:2612.40897",
+   "item_ids": [
+    "b5716cd031545fe7"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40897",
+   "score": 1.6431,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips",
+   "topic": "On-device & efficient ML",
+   "url": "https://arxiv.org/pdf/2612.40897"
+  },
+  "arxiv:2612.40938": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40938",
+   "item_ids": [
+    "38fa169f457ca0c1"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40938",
+   "score": 1.8127,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
+   "topic": "On-device & efficient ML",
+   "url": "https://arxiv.org/pdf/2612.40938"
+  },
+  "arxiv:2612.40980": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.40980",
+   "item_ids": [
+    "c5cf251c0ebdbf8e"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40980",
+   "score": 1.4891,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+   "topic": "On-device & efficient ML",
+   "url": "https://arxiv.org/pdf/2612.40980"
+  },
+  "arxiv:2612.40988": {
+   "added": "2026-12-25",
+   "hits": 3,
+   "id": "arxiv:2612.40988",
+   "item_ids": [
+    "2386aa9345ad345b"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.40988",
+   "score": 1.341,
+   "section": "swe",
+   "source": "arXiv \u2014 distributed systems",
+   "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
+   "topic": "Recommendation & production ML",
+   "url": "https://arxiv.org/pdf/2612.40988"
+  },
+  "arxiv:2612.41052": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.41052",
+   "item_ids": [
+    "525dae38510175eb"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.41052",
+   "score": 1.6626,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "topic": "Multimodal & vision-language",
+   "url": "https://arxiv.org/pdf/2612.41052"
+  },
+  "arxiv:2612.41054": {
+   "added": "2026-12-25",
+   "hits": 3,
+   "id": "arxiv:2612.41054",
+   "item_ids": [
+    "b42388c76ab33421"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.41054",
+   "score": 2.1617,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing",
+   "topic": "LLM reasoning & test-time compute",
+   "url": "https://arxiv.org/pdf/2612.41054"
+  },
+  "arxiv:2612.41317": {
+   "added": "2026-12-25",
+   "hits": 2,
+   "id": "arxiv:2612.41317",
+   "item_ids": [
+    "90a1f14bf5342f6a"
+   ],
+   "kind": "paper",
+   "page": "https://arxiv.org/abs/2612.41317",
+   "score": 1.5265,
+   "section": "pool",
+   "source": "arXiv \u2014 efficient / on-device / audio ML",
+   "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+   "topic": "AI agents & tool use",
+   "url": "https://arxiv.org/pdf/2612.41317"
   },
   "c239d2e73714f2e5": {
    "added": "2026-12-24",
@@ -8222,38 +8094,6 @@
    "topic": "AI agents & tool use",
    "url": "https://www.youtube.com/watch?v=I0wufgGa6VI"
   },
-  "e5a779891157d71a": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "e5a779891157d71a",
-   "item_ids": [
-    "e5a779891157d71a"
-   ],
-   "kind": "article",
-   "page": "https://latent.space/p/langchain-agents/",
-   "score": 1.9235,
-   "section": "ai",
-   "source": "Latent Space",
-   "title": "The State of Agent Engineering \u2014 Harrison Chase & Julia Schottenstein, LangChain",
-   "topic": "AI agents & tool use",
-   "url": "https://latent.space/p/langchain-agents/"
-  },
-  "eb17e396c005eb5b": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "eb17e396c005eb5b",
-   "item_ids": [
-    "eb17e396c005eb5b"
-   ],
-   "kind": "article",
-   "page": "https://latent.space/p/dyno/",
-   "score": 1.7818,
-   "section": "ai",
-   "source": "Latent Space",
-   "title": "\ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
-   "topic": "LLM serving & ML infrastructure",
-   "url": "https://latent.space/p/dyno/"
-  },
   "fb700f57b1e5105c": {
    "added": "2026-12-20",
    "hits": 2,
@@ -8269,22 +8109,6 @@
    "title": "How AI Agents Could Change Online Shopping | Tom Gruber | TED",
    "topic": "AI agents & tool use",
    "url": "https://www.youtube.com/watch?v=U4C3aJNQ1wI"
-  },
-  "fed92c12d487b7ce": {
-   "added": "2026-12-17",
-   "hits": 2,
-   "id": "fed92c12d487b7ce",
-   "item_ids": [
-    "fed92c12d487b7ce"
-   ],
-   "kind": "article",
-   "page": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-   "score": 1.421,
-   "section": "ai",
-   "source": "Simon Willison",
-   "title": "Datasette Enrichments (Datasette Advent Day 16)",
-   "topic": "AI agents & tool use",
-   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
   }
  },
  "podcasted": {
@@ -8725,9 +8549,12 @@
   "arxiv:2612.27311": "2026-12-21",
   "arxiv:2612.27335": "2026-12-19",
   "arxiv:2612.27497": "2026-12-18",
+  "arxiv:2612.27526": "2026-12-25",
   "arxiv:2612.27663": "2026-12-18",
   "arxiv:2612.27764": "2026-12-18",
   "arxiv:2612.27892": "2026-12-21",
+  "arxiv:2612.28329": "2026-12-25",
+  "arxiv:2612.28330": "2026-12-25",
   "arxiv:2612.28692": "2026-12-24",
   "arxiv:2612.28783": "2026-12-20",
   "arxiv:2612.28884": "2026-12-21",
@@ -8737,15 +8564,20 @@
   "arxiv:2612.33478": "2026-12-24",
   "arxiv:2612.34111": "2026-12-22",
   "arxiv:2612.34363": "2026-12-23",
+  "arxiv:2612.35519": "2026-12-25",
   "arxiv:2612.35933": "2026-12-23",
   "arxiv:2612.36110": "2026-12-23",
   "arxiv:2612.36299": "2026-12-23",
+  "arxiv:2612.36465": "2026-12-25",
   "arxiv:2612.36498": "2026-12-23",
   "arxiv:2612.37091": "2026-12-23",
   "arxiv:2612.37103": "2026-12-24",
+  "arxiv:2612.37426": "2026-12-25",
   "arxiv:2612.37545": "2026-12-24",
   "arxiv:2612.37607": "2026-12-23",
   "arxiv:2612.38281": "2026-12-24",
+  "arxiv:2612.38596": "2026-12-25",
+  "arxiv:2612.38922": "2026-12-25",
   "arxiv:2612.39165": "2026-12-24",
   "b968b5b006655aeb": "2026-12-02",
   "bcd5b28050a65d2a": "2026-11-04",
@@ -8798,6 +8630,7 @@
   "yt:aiexplained-official": "UCNJ1Ymd5yFuUPtn21xtRbbw"
  },
  "seen": {
+  "0012ea027fa854ef": "2026-12-25",
   "00192d15d834b903": "2026-12-07",
   "004b0485ead9bebe": "2026-12-24",
   "0114b171d281b5c0": "2026-12-16",
@@ -8844,10 +8677,8 @@
   "12704152aacf0c4a": "2026-12-07",
   "12b229bd67840bb8": "2026-12-23",
   "130099018c78206b": "2026-12-21",
-  "1372fb104537e40b": "2026-12-03",
   "13c3fc951862a2c1": "2026-12-07",
   "15bc7d46f4b64ff9": "2026-12-06",
-  "15ea415018def09e": "2026-12-03",
   "160030829dfe8427": "2026-12-18",
   "16f6e494be0bc3c4": "2026-12-09",
   "1717187d115910c9": "2026-12-09",
@@ -8855,6 +8686,7 @@
   "17b875dca0c84754": "2026-12-04",
   "17efbeb4a9775eaa": "2026-12-15",
   "18200dbc1dca5897": "2026-12-16",
+  "19871437a22f7b43": "2026-12-25",
   "1ad1d7163ec89565": "2026-12-21",
   "1b1c49678c525aeb": "2026-12-17",
   "1ca3988e24fd2f15": "2026-12-15",
@@ -8880,7 +8712,6 @@
   "250573c39c7c3df8": "2026-12-08",
   "2531719b3ebd550a": "2026-12-17",
   "256419306859208a": "2026-12-06",
-  "25832694682fe3cc": "2026-12-03",
   "25acdf5eceb8dc1d": "2026-12-24",
   "26260ff919e21e85": "2026-12-21",
   "267e8c370666bd36": "2026-12-12",
@@ -8898,6 +8729,7 @@
   "29faab914122a892": "2026-12-12",
   "2a274d15ff6dd291": "2026-12-16",
   "2b61cb7c24e1eee0": "2026-12-08",
+  "2bc653ef4dddfbd7": "2026-12-25",
   "2c0e712b44e5787d": "2026-12-22",
   "2c5eff4a1093de93": "2026-12-07",
   "2c6e940355758f3e": "2026-12-18",
@@ -8908,7 +8740,6 @@
   "2dcea3452db61f0b": "2026-12-16",
   "2e42b90dc685c398": "2026-12-18",
   "2ec4fe86c1d0b755": "2026-12-16",
-  "2fcff4c80f3e8119": "2026-12-03",
   "300a716e2bfc85e9": "2026-12-15",
   "304a5f6a9c6b9e6f": "2026-12-05",
   "309f5c099e05e36d": "2026-12-15",
@@ -8931,6 +8762,8 @@
   "3a7f556b66288217": "2026-12-22",
   "3b7f8640b24acdf4": "2026-12-15",
   "3c1cf55937877948": "2026-12-04",
+  "3c85f185beadb39c": "2026-12-25",
+  "3d024b220e63cbee": "2026-12-25",
   "3d3e13e0da606c12": "2026-12-21",
   "3d930777b74676e5": "2026-12-09",
   "3deb4702086e2cbd": "2026-12-18",
@@ -8941,11 +8774,9 @@
   "3fb5e55cf48d40d5": "2026-12-06",
   "403c3006df1608fb": "2026-12-22",
   "4072fa258d4cf6fb": "2026-12-07",
-  "408e34ea7e7f5a65": "2026-12-03",
   "40a665b651caa92c": "2026-12-08",
   "416015a4df742137": "2026-12-04",
   "4216ecf8fae65e40": "2026-12-20",
-  "4220ab6db23fc095": "2026-12-03",
   "4229f531f6a9f01b": "2026-12-13",
   "424b4fd29e251bb7": "2026-12-22",
   "4292ab1b15c57bc5": "2026-12-13",
@@ -8961,7 +8792,6 @@
   "47ee5c7a801b4c8d": "2026-12-22",
   "4802e16531eabf86": "2026-12-06",
   "480a0368e37e074d": "2026-12-16",
-  "48223dd9cc86bc34": "2026-12-03",
   "4831507f512536af": "2026-12-18",
   "4889ad4e5a3e7b34": "2026-12-06",
   "491549770c6bc8f7": "2026-12-13",
@@ -8974,9 +8804,10 @@
   "4b5c1c2c0e64a230": "2026-12-04",
   "4ba1099e8c12c901": "2026-12-22",
   "4c017fc11b2b7938": "2026-12-22",
-  "4c8d9d0c1fcbd1d0": "2026-12-03",
   "4c90ac35ab11ac5b": "2026-12-07",
   "4ccb4f90f9527e98": "2026-12-23",
+  "4d07a2b252804079": "2026-12-25",
+  "4d3dc5939037cfaa": "2026-12-25",
   "4d5832bf47ab4efc": "2026-12-15",
   "4d6465fcf69d4bfa": "2026-12-21",
   "4e8f98a12373330c": "2026-12-15",
@@ -9003,7 +8834,6 @@
   "574bc948d616324b": "2026-12-22",
   "5796f869764844d2": "2026-12-15",
   "583b4a3e6fbd54c2": "2026-12-24",
-  "58cdfb00c2222015": "2026-12-03",
   "58fc91d865e83da1": "2026-12-19",
   "5970a1448d161566": "2026-12-13",
   "597141b7e5cc75ae": "2026-12-07",
@@ -9016,7 +8846,6 @@
   "5a7bd89e2f582f52": "2026-12-05",
   "5b184e61f1053cf2": "2026-12-12",
   "5bdc46f36c4abc08": "2026-12-06",
-  "5c770522801698f6": "2026-12-03",
   "5cc76b6f6547d2f5": "2026-12-06",
   "5d403551b5491b8e": "2026-12-22",
   "5d9bec64fa723b16": "2026-12-10",
@@ -9025,6 +8854,7 @@
   "601dff1d24ddb560": "2026-12-15",
   "606349267fad2b65": "2026-12-19",
   "6069fd69d7bed046": "2026-12-18",
+  "60bc9f5795072ee3": "2026-12-25",
   "60c0e7ed2f2474ba": "2026-12-21",
   "6144131aa17a05cd": "2026-12-07",
   "61bdd9df8765af1b": "2026-12-11",
@@ -9048,9 +8878,9 @@
   "6919c9aee6665ec3": "2026-12-21",
   "69585bba21ecf2d0": "2026-12-23",
   "69b7f697b4c08b91": "2026-12-10",
-  "69be80e069f95793": "2026-12-03",
   "6ae4970a13e52c2d": "2026-12-06",
   "6b6c5f88db60b00f": "2026-12-17",
+  "6b9ea489624d0e94": "2026-12-25",
   "6bea825364c4ba1b": "2026-12-15",
   "6c6ca7701bfbf26a": "2026-12-13",
   "6d60b04abca42447": "2026-12-07",
@@ -9064,7 +8894,6 @@
   "6f16eb4eb1a50153": "2026-12-18",
   "6f4d3f224d773447": "2026-12-23",
   "6f7f24996da01336": "2026-12-17",
-  "705808f624b7cdec": "2026-12-03",
   "70cc2a0a6c118a2d": "2026-12-11",
   "71268658245a28c1": "2026-12-19",
   "71764760ee5e080d": "2026-12-22",
@@ -9073,6 +8902,8 @@
   "72623fe1941334da": "2026-12-21",
   "727ba521d56f1110": "2026-12-16",
   "7359e1e07ed0d979": "2026-12-06",
+  "740b7040a5f7bded": "2026-12-25",
+  "744ea34796e7d9d5": "2026-12-25",
   "7457a51ecfd8e312": "2026-12-08",
   "74710c2e888cfd60": "2026-12-10",
   "74e4decdf08cfdb5": "2026-12-22",
@@ -9088,7 +8919,6 @@
   "7887a50cfe26f2fc": "2026-12-15",
   "78cbb23ae43aab9f": "2026-12-07",
   "79405cc53c1a7f18": "2026-12-22",
-  "79ba6ee54a20a2fa": "2026-12-03",
   "79c6d718eca76e7a": "2026-12-09",
   "79cee14296f683c6": "2026-12-18",
   "7a28292acf8c1432": "2026-12-15",
@@ -9103,7 +8933,6 @@
   "7ccb26af2e5c3e57": "2026-12-13",
   "7d68c429bde9628d": "2026-12-08",
   "7ef66ed8ecfee744": "2026-12-15",
-  "7f7efdabac2f019d": "2026-12-03",
   "7f97f4e3e420d71b": "2026-12-15",
   "7fe2891c5ffabd32": "2026-12-24",
   "80436552f5dcedeb": "2026-12-10",
@@ -9111,21 +8940,21 @@
   "8099db8747d14e77": "2026-12-05",
   "809cf9ad5ca22a35": "2026-12-20",
   "811fc8f66fd5d61c": "2026-12-19",
-  "81b772761ea6f931": "2026-12-03",
   "81b7bc2ff08e1b9f": "2026-12-08",
   "81cb72167bc29a1e": "2026-12-16",
   "8336fd152ab954e7": "2026-12-18",
   "8392378e243b1f48": "2026-12-15",
   "845cebba0bd75abb": "2026-12-17",
+  "8607fb6a99201399": "2026-12-25",
   "864a8e4b8a732818": "2026-12-22",
   "86761cf8babbdff4": "2026-12-10",
   "869f8a1965f3bea1": "2026-12-17",
   "86e4014134fe51c2": "2026-12-08",
   "87e4f8ddaf066c8c": "2026-12-04",
+  "87f835027a0e1b15": "2026-12-25",
   "883d468a91081744": "2026-12-17",
   "889eea4075189bb2": "2026-12-08",
   "88febcf3d0bc3093": "2026-12-23",
-  "893f08f6f2faf765": "2026-12-03",
   "899f26401e4ed668": "2026-12-09",
   "8a663291f2a4ca66": "2026-12-04",
   "8b6eeb66d84b569e": "2026-12-10",
@@ -9147,7 +8976,6 @@
   "919d2eb6bf3f738c": "2026-12-23",
   "929ca59774a8908c": "2026-12-15",
   "93338548f1bf0497": "2026-12-22",
-  "945a856223dbe30a": "2026-12-03",
   "9508af48cb0dcca4": "2026-12-15",
   "9543d80ad6b6cd53": "2026-12-19",
   "9705c15bfffbd113": "2026-12-21",
@@ -9169,7 +8997,6 @@
   "a00424816379f695": "2026-12-22",
   "a09b322ced234e93": "2026-12-17",
   "a0d34b2f1b977cb7": "2026-12-21",
-  "a1ddfe4906925957": "2026-12-03",
   "a2c3dadb72db8e36": "2026-12-05",
   "a32d39abb7d49c7c": "2026-12-24",
   "a32de4f51bf1ef82": "2026-12-09",
@@ -9182,9 +9009,7 @@
   "a4c15aecb6fe2588": "2026-12-08",
   "a580ceccb67c785b": "2026-12-22",
   "a5fde8598d165508": "2026-12-08",
-  "a6f64d03a8775c60": "2026-12-03",
   "a7bb64b9ca89453e": "2026-12-13",
-  "a8c929ed7c9560a3": "2026-12-03",
   "a9208ddaee4ade6a": "2026-12-23",
   "a97865139701d1ef": "2026-12-15",
   "aa094c6772274c77": "2026-12-05",
@@ -9215,7 +9040,6 @@
   "b509f35957469fe5": "2026-12-21",
   "b56ddf9d9efbddf8": "2026-12-11",
   "b571e9e8a730db0c": "2026-12-05",
-  "b579231f83c49fbe": "2026-12-03",
   "b58f395e0bf10354": "2026-12-16",
   "b67916905a43aaf3": "2026-12-05",
   "b7804f40c809e947": "2026-12-13",
@@ -9228,6 +9052,7 @@
   "b92221d49b5db082": "2026-12-18",
   "b950ac4e99ebaca7": "2026-12-12",
   "b96fbd80a59faf1d": "2026-12-17",
+  "b9af4141dcc06615": "2026-12-25",
   "baa2613111b0f553": "2026-12-20",
   "baac0e432306c582": "2026-12-20",
   "baca12967446e75b": "2026-12-05",
@@ -9250,6 +9075,7 @@
   "bf066db5dfbc711e": "2026-12-24",
   "bf2cfc9bf99be018": "2026-12-08",
   "c0903cdb16c2a2ca": "2026-12-08",
+  "c1091c55604d60f6": "2026-12-25",
   "c197ae6b42116641": "2026-12-05",
   "c1ccadc60b0c37b9": "2026-12-24",
   "c1f06581091989c2": "2026-12-11",
@@ -9260,6 +9086,7 @@
   "c4d12c020c937e9f": "2026-12-09",
   "c4edc79ad00449d6": "2026-12-09",
   "c60fd9b9442b9da0": "2026-12-19",
+  "c61199643eed1223": "2026-12-25",
   "c639ed66c5aeafa6": "2026-12-15",
   "c7349c4ae0192d5f": "2026-12-10",
   "c7d59408c321d7e9": "2026-12-24",
@@ -9272,9 +9099,7 @@
   "c95f4427f0aecd10": "2026-12-19",
   "c97cc05af3892e5d": "2026-12-15",
   "c9a86904caeecb93": "2026-12-06",
-  "ca736531097e2947": "2026-12-03",
   "ca9cf22d69c459ac": "2026-12-21",
-  "caea71644864d252": "2026-12-03",
   "caf11fb46704aa2d": "2026-12-23",
   "cc1d0ba15be04a30": "2026-12-11",
   "cd14802f11d4d55a": "2026-12-07",
@@ -9284,7 +9109,6 @@
   "cf6d5288e36e947a": "2026-12-22",
   "cf7a2c5a2c392644": "2026-12-15",
   "cfe78c2c6226ff32": "2026-12-08",
-  "d023a133e71fcf4e": "2026-12-03",
   "d0f7a749be188b04": "2026-12-18",
   "d10f2456566b5edf": "2026-12-08",
   "d1946b8ed7fd6f27": "2026-12-05",
@@ -9303,7 +9127,6 @@
   "d65bf93f881535b3": "2026-12-18",
   "d662ec080d55e491": "2026-12-07",
   "d67ae97354a90f89": "2026-12-10",
-  "d6afc63d09d05c7d": "2026-12-03",
   "d6b94a3fa94c4056": "2026-12-04",
   "d6ede1bb534fade7": "2026-12-15",
   "d6ee4c6787fd9017": "2026-12-15",
@@ -9319,9 +9142,8 @@
   "dba75b9070ec22e4": "2026-12-15",
   "dc5b507735c8b3a5": "2026-12-20",
   "dc8bd3b21fea1656": "2026-12-09",
-  "ddca446dda758405": "2026-12-03",
+  "ddbaaa2beeb14136": "2026-12-25",
   "ddf319a549068e83": "2026-12-05",
-  "de23576704ff34f8": "2026-12-03",
   "de7de3995ac22724": "2026-12-18",
   "de9e873ad9967df9": "2026-12-06",
   "df22b0bd5ccb9550": "2026-12-16",
@@ -9330,10 +9152,8 @@
   "e08d45c80366773d": "2026-12-07",
   "e0fdb78615ed56f9": "2026-12-15",
   "e17ded7d12d8067f": "2026-12-18",
-  "e17fbc6728b0fed1": "2026-12-03",
   "e1b34cb7b142d3b5": "2026-12-09",
   "e1ed160b606cff29": "2026-12-18",
-  "e23951d3f9719960": "2026-12-03",
   "e2e4c1f1e6344863": "2026-12-05",
   "e2fb6a25258a8b2c": "2026-12-07",
   "e3023af9a920465b": "2026-12-23",
@@ -9369,6 +9189,7 @@
   "ed86357ab2650bef": "2026-12-15",
   "ee15c5b8f713bdb5": "2026-12-06",
   "ee80c8b267d0d138": "2026-12-15",
+  "eed303663640fe0c": "2026-12-25",
   "eedcfc101b434a80": "2026-12-10",
   "ef6c6116f78c07a6": "2026-12-20",
   "f2045e9afba31a82": "2026-12-13",
@@ -9384,11 +9205,10 @@
   "f8937822d5ed3bf8": "2026-12-06",
   "f8fa86859db5c7a1": "2026-12-19",
   "f929f8dd4b7c1262": "2026-12-11",
-  "f989fa6c89fc4074": "2026-12-03",
   "f99450d954293bb4": "2026-12-15",
   "fa3cb8f4cc193f30": "2026-12-17",
   "fa7ca76813d9ca30": "2026-12-17",
-  "fb43a4eabb04feba": "2026-12-03",
+  "fab3ef09401d6601": "2026-12-25",
   "fb700f57b1e5105c": "2026-12-20",
   "fb9ba942e81c1ff6": "2026-12-18",
   "fba660963eb558b6": "2026-12-16",
@@ -9421,9 +9241,9 @@
   "LLM reasoning & test-time compute": "2026-12-24",
   "LLM serving & ML infrastructure": "2026-12-23",
   "Multimodal & vision-language": "2026-12-06",
-  "On-device & efficient ML": "2026-12-22",
+  "On-device & efficient ML": "2026-12-25",
   "Recommendation & production ML": "2026-11-24",
-  "Training & scaling": "2026-11-20",
+  "Training & scaling": "2026-12-25",
   "Wireless & acoustic sensing": "2026-12-24"
  }
 }
