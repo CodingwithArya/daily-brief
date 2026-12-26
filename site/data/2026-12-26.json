@@ -1,0 +1,655 @@
+{
+ "ctx": {
+  "date_long": "Saturday, December 26, 2026",
+  "weekday": "Saturday",
+  "sections": [
+   {
+    "id": "world",
+    "title": "\ud83c\udf0d World \u2014 be the person who knows what's going on",
+    "items": [
+     {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-26 17:10:46+00:00",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 1.0684,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "f0fc83330f8b1f1b"
+     },
+     {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-26 16:48:08+00:00",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.1,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 1.0557,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "5ea93fea2dfbcddb"
+     },
+     {
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-26 17:13:16+00:00",
+      "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "just now"
+      },
+      "score": 0.9726,
+      "why": "",
+      "also_sections": [],
+      "ago": "just now",
+      "id": "996780c19602cffe"
+     },
+     {
+      "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+      "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+      "source": "NPR News",
+      "section": "world",
+      "kind": "article",
+      "published": "2026-12-26 15:10:21+00:00",
+      "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.0,
+      "extra": {
+       "ago": "2h ago"
+      },
+      "score": 0.912,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "1963134254e9073c"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "title": "\ud83d\udcf0 Tech & Seattle",
+    "items": [
+     {
+      "title": "Microsoft\u2019s buyouts, Zuck\u2019s superyacht, Seattle\u2019s \u2018third act,\u2019 and more of the year\u2019s top stories",
+      "url": "https://www.geekwire.com/2026/microsofts-buyouts-zucks-superyacht-seattles-third-act-and-more-of-the-years-top-stories/",
+      "source": "GeekWire",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-26 16:51:56+00:00",
+      "summary": "Todd Bishop and John Cook look back at GeekWire's top stories of 2026, from Microsoft's voluntary exit offer to Zuckerberg's superyacht arriving as Meta cut Seattle jobs. They also discuss the defense tech boom, taxes, departing founders and forward-deployed engineers. Read More",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.4,
+      "extra": {
+       "ago": "1h ago"
+      },
+      "score": 2.9618,
+      "why": "",
+      "also_sections": [],
+      "ago": "1h ago",
+      "id": "f19426b5469f0670"
+     },
+     {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-25 19:58:31+00:00",
+      "summary": "443 points \u00b7 281 comments on HN",
+      "duration_min": null,
+      "popularity": 443.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=51053188",
+       "ago": "22h ago"
+      },
+      "score": 1.5256,
+      "why": "",
+      "also_sections": [],
+      "ago": "22h ago",
+      "id": "ed76c0b96ecda009"
+     },
+     {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-25 15:49:54+00:00",
+      "summary": "419 points \u00b7 141 comments on HN",
+      "duration_min": null,
+      "popularity": 419.0,
+      "weight": 1.0,
+      "extra": {
+       "discussion": "https://news.ycombinator.com/item?id=51050669",
+       "ago": "26h ago"
+      },
+      "score": 1.4485,
+      "why": "",
+      "also_sections": [],
+      "ago": "26h ago",
+      "id": "bb1b0b527350b0e4"
+     },
+     {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-26 13:00:00+00:00",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "5h ago"
+      },
+      "score": 0.5125,
+      "why": "",
+      "also_sections": [],
+      "ago": "5h ago",
+      "id": "b53fef626f0302ad"
+     },
+     {
+      "title": "Europe finally builds world-class EVs \u2014 but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "source": "The Verge",
+      "section": "tech",
+      "kind": "article",
+      "published": "2026-12-26 12:00:00+00:00",
+      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC [\u2026]",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.6,
+      "extra": {
+       "ago": "6h ago"
+      },
+      "score": 0.4977,
+      "why": "",
+      "also_sections": [],
+      "ago": "6h ago",
+      "id": "588894669ce23ab8"
+     }
+    ]
+   },
+   {
+    "id": "ai",
+    "title": "\ud83e\udd16 AI / ML \u2014 news & analysis",
+    "items": [
+     {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-26 05:10:47+00:00",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "12h ago"
+      },
+      "score": 1.6169,
+      "why": "",
+      "also_sections": [],
+      "ago": "12h ago",
+      "id": "b3886b43aaf505c4"
+     },
+     {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison",
+      "section": "ai",
+      "kind": "article",
+      "published": "2026-12-25 11:31:54+00:00",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.3,
+      "extra": {
+       "ago": "30h ago"
+      },
+      "score": 0.6384,
+      "why": "",
+      "also_sections": [],
+      "ago": "30h ago",
+      "id": "3b132929b84c56e9"
+     }
+    ]
+   },
+   {
+    "id": "lab",
+    "title": "\ud83c\udfa7 Mobile Intelligence Lab radar (hearables \u00b7 sensing \u00b7 on-device)",
+    "items": [
+     {
+      "title": "Group-based WSN with the use of LoRa for long-range communications",
+      "url": "https://arxiv.org/abs/2612.38922",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-23 11:50:53+00:00",
+      "summary": "Wireless Sensor Networks (WSNs) are widely spread to monitor all type of parameters with the aim of improving our every-day lives. Typical WSN are networks on which only one wireless technology is used, so applicability and restrictions are determined by it. In this paper, a WSN of WSNs with the configuration of multiple wireless technologies is\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.38922",
+       "arxiv_id": "2612.38922",
+       "authors": "Jos\u00e9 Luis Garc\u00eda-Navas, Laura Garc\u00eda, Jaime Lloret, Oscar Romero et al.",
+       "ago": "3d ago"
+      },
+      "score": 2.2448,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "742d08954e34e4a6"
+     },
+     {
+      "title": "AI-Native Networks for the Intelligent Internet: Architecture, Key Technologies, and Future Directions",
+      "url": "https://arxiv.org/abs/2612.38674",
+      "source": "arXiv \u2014 your lab's area",
+      "section": "lab",
+      "kind": "paper",
+      "published": "2026-12-23 09:18:37+00:00",
+      "summary": "The development of the intelligent Internet and the Internet of Agents has created new requirements for network autonomy, deterministic transmission, and computing resource coordination in emerging workloads such as large-model training and inference and multi-agent collaboration. To address the limited integration of artificial intelligence (AI)\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 1.6,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.38674",
+       "arxiv_id": "2612.38674",
+       "authors": "Kexian Liu, Zhengjie Sun, Jiasen Wang, Shanqing Jiang et al.",
+       "ago": "3d ago"
+      },
+      "score": 2.2184,
+      "why": "",
+      "also_sections": [],
+      "ago": "3d ago",
+      "id": "af8c067bef66cbc4"
+     }
+    ]
+   },
+   {
+    "id": "swe",
+    "title": "\ud83d\udee0\ufe0f SWE & distributed systems",
+    "items": [
+     {
+      "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
+      "url": "https://arxiv.org/abs/2612.40988",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-24 13:46:23+00:00",
+      "summary": "Generative recommendation (GR) has emerged as a promising paradigm for ranking over long user interaction histories, but efficient serving still remains challenging. Existing systems mainly follow two paradigms: full recomputation incurs excessive online NPU computation, while full KV caching reduces computation at the cost of a prohibitive cache\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.40988",
+       "arxiv_id": "2612.40988",
+       "authors": "Ruiyang Chen, Pingyi Huo, Zhuoran Song, Yihan Lu et al.",
+       "ago": "2d ago"
+      },
+      "score": 1.1776,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "2386aa9345ad345b"
+     },
+     {
+      "title": "PanPipe: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training",
+      "url": "https://arxiv.org/abs/2612.40826",
+      "source": "arXiv \u2014 distributed systems",
+      "section": "swe",
+      "kind": "paper",
+      "published": "2026-12-24 11:36:50+00:00",
+      "summary": "Sequence pipeline parallelism (SPP) improves the efficiency of long-context LLM training by scheduling sequence chunks as pipeline micro-batches. Most existing SPP methods target dense attention models, modeling chunk cost with a single function and balancing it across chunks. However, as modern LLMs adopt sparse, linear, and hybrid attention\u2026",
+      "duration_min": null,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "pdf": "https://arxiv.org/pdf/2612.40826",
+       "arxiv_id": "2612.40826",
+       "authors": "Lingyun Zhang, Shixi Yang, Kaige Mao, Henghua Zhang et al.",
+       "ago": "2d ago"
+      },
+      "score": 1.1641,
+      "why": "",
+      "also_sections": [],
+      "ago": "2d ago",
+      "id": "87e178799b2e0a04"
+     }
+    ]
+   },
+   {
+    "id": "listen",
+    "title": "\ud83c\udf99\ufe0f Listen (runs + commute)",
+    "items": [
+     {
+      "title": "Congress Wraps Up, Education Department Future, Presidential Primaries Lookahead",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6091303/congress-wraps-up-education-department-future-presidential-primaries-lookahead",
+      "source": "Up First NPR",
+      "section": "listen",
+      "kind": "podcast",
+      "published": "2026-12-26 14:30:15+00:00",
+      "summary": "The 119th Congress went out with a bang, unanimously passing the Export Controls Modernization Act, while the next Congress looks to re-build the U.S. Department of Education in the new year. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to\u2026",
+      "duration_min": 17,
+      "popularity": 0.0,
+      "weight": 0.9,
+      "extra": {
+       "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/a55d1d06-79f2-42aa-ac6c-61696abac2c2/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=a55d1d06-79f2-42aa-ac6c-61696abac2c2&feed=HMwRVgVt&t=podcast&e=nx-s1-6091303&p=510318&d=1020&size=16320932",
+       "ago": "3h ago"
+      },
+      "score": 0.8042,
+      "why": "",
+      "also_sections": [],
+      "ago": "3h ago",
+      "id": "4d7a22743543486e"
+     }
+    ]
+   },
+   {
+    "id": "watch",
+    "title": "\ud83d\udcfa Watch (instead of Netflix)",
+    "items": [
+     {
+      "title": "Top 6 AI Agent Design Patterns",
+      "url": "https://www.youtube.com/watch?v=6dutPp422mE",
+      "source": "ByteByteGo",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-26 16:00:33+00:00",
+      "summary": "Visit https://antigravity.google to learn more and download today. Terms apply. When should one AI agent hand off a conversation to another? When should several agents work in parallel? We walk through six ways to coordinate AI agents, from a\u2026",
+      "duration_min": null,
+      "popularity": 1.989,
+      "weight": 1.3,
+      "extra": {
+       "thumb": "https://i3.ytimg.com/vi/6dutPp422mE/hqdefault.jpg",
+       "ago": "2h ago"
+      },
+      "score": 2.4236,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "8d7f0ea5922bdc18"
+     },
+     {
+      "title": "What We Can Learn from Parents with Disabilities | Marjorie Aunos | TED",
+      "url": "https://www.youtube.com/watch?v=0QrcuwdifT8",
+      "source": "TED",
+      "section": "watch",
+      "kind": "video",
+      "published": "2026-12-26 16:00:09+00:00",
+      "summary": "Many parents turn to best-selling books and popular blogs for advice on raising kids, but every expert seems to say something different. Disability researcher Marjorie Aunos believes that's because they're offering the right answers to the wrong\u2026",
+      "duration_min": null,
+      "popularity": 1.268,
+      "weight": 0.6,
+      "extra": {
+       "thumb": "https://i1.ytimg.com/vi/0QrcuwdifT8/hqdefault.jpg",
+       "ago": "2h ago"
+      },
+      "score": 0.6822,
+      "why": "",
+      "also_sections": [],
+      "ago": "2h ago",
+      "id": "34486f234696e0d6"
+     }
+    ]
+   }
+  ],
+  "queue": [],
+  "episodes": [
+   {
+    "key": "ep:2026-12-26:llm-serving-ml-infrastructure-3-new-papers-1-more",
+    "label": "Topic episode \u00b7 LLM serving & ML infrastructure",
+    "title": "LLM serving & ML infrastructure: 3 new papers + 1 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+      "url": "https://arxiv.org/abs/2612.39343",
+      "kind": "paper"
+     },
+     {
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "url": "https://arxiv.org/abs/2612.39729",
+      "kind": "paper"
+     },
+     {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "kind": "article"
+     },
+     {
+      "title": "RackRelay: Dynamic, High-Density Multi-LLM Serving on Rack-Scale GPUs",
+      "url": "https://arxiv.org/abs/2612.32713",
+      "kind": "paper"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   },
+   {
+    "key": "ep:2026-12-26:ai-agents-tool-use-3-new-papers-1-more",
+    "label": "Topic episode \u00b7 AI agents & tool use",
+    "title": "AI agents & tool use: 3 new papers + 1 more",
+    "url": null,
+    "sources": [
+     {
+      "title": "AI-Native Networks for the Intelligent Internet: Architecture, Key Technologies, and Future Directions",
+      "url": "https://arxiv.org/abs/2612.38674",
+      "kind": "paper"
+     },
+     {
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "url": "https://arxiv.org/abs/2612.39676",
+      "kind": "paper"
+     },
+     {
+      "title": "Small Language Models as Autonomous Operational Agents",
+      "url": "https://arxiv.org/abs/2612.38017",
+      "kind": "paper"
+     },
+     {
+      "title": "Top 6 AI Agent Design Patterns",
+      "url": "https://www.youtube.com/watch?v=6dutPp422mE",
+      "kind": "video"
+     }
+    ],
+    "note": "Audio appears here after the NotebookLM run"
+   }
+  ],
+  "tldr": [],
+  "opinions": [],
+  "n_items": 18,
+  "read_min": 45,
+  "listen_min": 47,
+  "generated": "10:04 AM PST",
+  "feed_url": "podcasts/feed.xml"
+ },
+ "jobs": [
+  {
+   "kind": "topic",
+   "topic": "LLM serving & ML infrastructure",
+   "title": "LLM serving & ML infrastructure: 3 new papers + 1 more",
+   "sources": [
+    {
+     "id": "arxiv:2612.39343",
+     "item_ids": [
+      "7dbb82f63ae8b76c"
+     ],
+     "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.39343",
+     "page": "https://arxiv.org/abs/2612.39343",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 4,
+     "score": 2.5056,
+     "added": "2026-12-24"
+    },
+    {
+     "id": "arxiv:2612.39729",
+     "item_ids": [
+      "dad19bc618a565ff"
+     ],
+     "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+     "kind": "paper",
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "url": "https://arxiv.org/pdf/2612.39729",
+     "page": "https://arxiv.org/abs/2612.39729",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 4,
+     "score": 1.9948,
+     "added": "2026-12-24"
+    },
+    {
+     "id": "004b0485ead9bebe",
+     "item_ids": [
+      "004b0485ead9bebe"
+     ],
+     "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+     "kind": "article",
+     "section": "swe",
+     "source": "Cloudflare blog",
+     "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+     "page": "https://blog.cloudflare.com/tepd-disaggregation/",
+     "topic": "LLM serving & ML infrastructure",
+     "hits": 2,
+     "score": 2.2354,
+     "added": "2026-12-24"
+    },
+    {
+     "added": "2026-12-22",
+     "hits": 4,
+     "id": "arxiv:2612.32713",
+     "item_ids": [
+      "a602d2292dfdc29f"
+     ],
+     "kind": "paper",
+     "page": "https://arxiv.org/abs/2612.32713",
+     "score": 1.825,
+     "section": "swe",
+     "source": "arXiv \u2014 distributed systems",
+     "title": "RackRelay: Dynamic, High-Density Multi-LLM Serving on Rack-Scale GPUs",
+     "topic": "LLM serving & ML infrastructure",
+     "url": "https://arxiv.org/pdf/2612.32713"
+    }
+   ],
+   "date": "2026-12-26",
+   "key": "ep:2026-12-26:llm-serving-ml-infrastructure-3-new-papers-1-more",
+   "item_ids": [
+    "7dbb82f63ae8b76c",
+    "dad19bc618a565ff",
+    "004b0485ead9bebe",
+    "a602d2292dfdc29f"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "AI agents & tool use",
+   "title": "AI agents & tool use: 3 new papers + 1 more",
+   "sources": [
+    {
+     "id": "arxiv:2612.38674",
+     "item_ids": [
+      "af8c067bef66cbc4"
+     ],
+     "title": "AI-Native Networks for the Intelligent Internet: Architecture, Key Technologies, and Future Directions",
+     "kind": "paper",
+     "section": "lab",
+     "source": "arXiv \u2014 your lab's area",
+     "url": "https://arxiv.org/pdf/2612.38674",
+     "page": "https://arxiv.org/abs/2612.38674",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 2.8342,
+     "added": "2026-12-24"
+    },
+    {
+     "id": "arxiv:2612.39676",
+     "item_ids": [
+      "b9d72d6594cd68f7"
+     ],
+     "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.39676",
+     "page": "https://arxiv.org/abs/2612.39676",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 2.5518,
+     "added": "2026-12-24"
+    },
+    {
+     "id": "arxiv:2612.38017",
+     "item_ids": [
+      "1ece060bb95295e1"
+     ],
+     "title": "Small Language Models as Autonomous Operational Agents",
+     "kind": "paper",
+     "section": "pool",
+     "source": "arXiv \u2014 efficient / on-device / audio ML",
+     "url": "https://arxiv.org/pdf/2612.38017",
+     "page": "https://arxiv.org/abs/2612.38017",
+     "topic": "AI agents & tool use",
+     "hits": 3,
+     "score": 2.2739,
+     "added": "2026-12-24"
+    },
+    {
+     "id": "8d7f0ea5922bdc18",
+     "item_ids": [
+      "8d7f0ea5922bdc18"
+     ],
+     "title": "Top 6 AI Agent Design Patterns",
+     "kind": "video",
+     "section": "watch",
+     "source": "ByteByteGo",
+     "url": "https://www.youtube.com/watch?v=6dutPp422mE",
+     "page": "https://www.youtube.com/watch?v=6dutPp422mE",
+     "topic": "AI agents & tool use",
+     "hits": 2,
+     "score": 2.4236,
+     "added": "2026-12-26"
+    }
+   ],
+   "date": "2026-12-26",
+   "key": "ep:2026-12-26:ai-agents-tool-use-3-new-papers-1-more",
+   "item_ids": [
+    "af8c067bef66cbc4",
+    "b9d72d6594cd68f7",
+    "1ece060bb95295e1",
+    "8d7f0ea5922bdc18"
+   ]
+  }
+ ]
+}
